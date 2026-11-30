@@ -1,3 +1,7 @@
+import { aiSecondBrainArticle } from "./aiSecondBrainArticle";
+import { liveRewindVsRecorderArticle } from "./liveRewindVsRecorderArticle";
+import { watchTranscriptionAppArticle } from "./watchTranscriptionAppArticle";
+import { watchVoiceNotesArticle } from "./watchVoiceNotesArticle";
 import { siriRecapNotWorkingArticle } from "./siriRecapNotWorkingArticle";
 import { bestRecorderArticle } from "./bestRecorderArticle";
 import { howToRecordArticle } from "./howToRecordArticle";
@@ -74,6 +78,10 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  watchVoiceNotesArticle,
+  liveRewindVsRecorderArticle,
+  aiSecondBrainArticle,
+  watchTranscriptionAppArticle,
   siriRecapNotWorkingArticle,
   watchVoiceMemosToIphoneArticle,
   aiConversationRecorderArticle,
