@@ -165,14 +165,36 @@ describe("production homepage", () => {
     expect(root.querySelector('#privacy-story-details')?.hasAttribute('hidden')).toBe(true);
     expect(root.querySelector('#privacy [aria-controls="privacy-story-details"]')?.getAttribute('aria-expanded')).toBe('false');
     expect(root.querySelector('#privacy .privacy-story-actions a')?.getAttribute('href')).toBe('/privacy/?lang=en');
-    expect(root.querySelector("#pro")?.textContent).toContain("US$39.99");
+    const pro = root.querySelector("#pro")!;
+    const pricingOptions = [...pro.querySelectorAll("button[aria-pressed]")];
+    for (const [name, pressed] of [
+      ["United States", "true"],
+      ["China mainland", "false"],
+      ["Monthly", "false"],
+      ["Yearly", "true"],
+    ]) {
+      const option = pricingOptions.find(button => button.textContent?.trim() === name);
+      expect(option?.getAttribute("aria-pressed"), name).toBe(pressed);
+    }
+    expect(pro.textContent).not.toContain("US$39.99");
     const cloudPlans = [...root.querySelectorAll(".pro-overview-cloud-plan")];
+    expect(cloudPlans.map(plan => plan.querySelector("h3")?.textContent))
+      .toEqual(["Free", "Memova Pro", "Memova Pro Unlimited"]);
+    expect(cloudPlans[1].textContent).toContain("US$39");
+    expect(cloudPlans[2].textContent).toContain("US$149");
+    expect(cloudPlans[2].textContent).toContain("Coming soon");
     expect(cloudPlans.map(plan => [...plan.querySelectorAll("dt")].map(cell => cell.textContent)))
-      .toEqual(Array(2).fill(["Cloud AI processing", "Cloud audio transcription"]));
+      .toEqual(Array(3).fill(["Cloud AI processing", "Cloud audio transcription"]));
     expect(cloudPlans.map(plan => [...plan.querySelectorAll("dd")].map(cell => cell.textContent)))
-      .toEqual([["One full day of access", "120 minutes included once"], ["Unlimited", "1,200 minutes per month"]]);
-    expect(root.querySelector("#faq")?.textContent).toContain("on-device transcription, and offline search are free");
-    expect(root.querySelector("#pro")?.textContent).toContain("Prices shown in USD. Confirm the price and auto-renewal terms in the app.");
+      .toEqual([
+        ["One full day of access", "120 minutes included once"],
+        ["Unlimited", "1,200 minutes per month"],
+        ["Unlimited", "Unlimited"],
+      ]);
+    const faq = root.querySelector("#faq")!;
+    expect(faq.textContent).toContain("on-device transcription, and offline search are free");
+    expect(faq.textContent).toContain("Memova Pro Unlimited");
+    expect(pro.textContent).toContain("auto-renewal terms in the app");
     expect(root.querySelector("#top video, #top iframe")).toBeNull();
     expect(root.querySelector("#download form, #download input")).toBeNull();
     expect(homepage).not.toContain('class="memova-seo-shell');
