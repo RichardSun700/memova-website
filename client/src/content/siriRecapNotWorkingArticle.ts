@@ -220,7 +220,7 @@ export const siriRecapNotWorkingArticle: JournalEntry = {
         },
         {
           type: "paragraph",
-          text: "Memova is also designing its own Rewind feature, which is coming soon and will require Memova Pro. Memova Pro costs US$4.99 a month or US$39.99 a year as of November 2026; confirm the current price in the app. See [How to Get Rewind Features on an Older Apple Watch](https://memova.ai/journal/rewind-on-an-older-apple-watch/).",
+          text: "Memova is also designing its own Rewind feature, which is coming soon and will require Memova Pro. For current Memova Pro pricing, see [Memova plans](https://memova.ai/#pro) or check in the app. See [How to Get Rewind Features on an Older Apple Watch](https://memova.ai/journal/rewind-on-an-older-apple-watch/).",
         },
         {
           type: "paragraph",

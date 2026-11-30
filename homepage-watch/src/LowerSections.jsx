@@ -159,20 +159,23 @@ const COPY = {
     freeFeatures: ["本地录音", "本地转写", "离线搜索"],
     freeBody:
       "先免费录音、转写和搜索原话。需要每日回顾、个人导师、Spark 或会议成果时，再选择 Pro。",
-    cloudPlansLabel: "免费版与 Pro 的云端权益",
+    cloudPlansLabel: "会员价格和云端权益",
     cloudProcessingLabel: "云端 AI 处理",
-    cloudTranscriptionLabel: "云端音频转录",
+    cloudTranscriptionLabel: "云端音频转写",
     cloudPlans: [
-      { name: "免费版", processing: "完整体验一天", transcription: "一次性赠送 120 分钟" },
-      { name: "Memova Pro", processing: "不限量", transcription: "每月赠送 1,200 分钟" },
+      { id: "free", name: "免费版", processing: "完整体验一天", transcription: "一次性赠送 120 分钟" },
+      { id: "pro", name: "Memova Pro", processing: "不限量", transcription: "每月 1,200 分钟" },
+      { id: "unlimited", name: "Memova Pro Unlimited", processing: "不限量", transcription: "不限量" },
     ],
+    regionLabel: "选择 App Store 地区",
+    regions: { us: "美国", cn: "中国大陆" },
     billingLabel: "选择订阅周期",
     monthly: "月付",
     annual: "年付",
     perMonth: "/ 月",
     perYear: "/ 年",
-    subscriptionNote: "订阅与自动续订条款在 App 内确认。",
-    proAction: "下载 Memova，查看 Pro",
+    subscriptionNote: "价格按所选 App Store 地区显示。实际价格与自动续订条款请在 App 内确认。",
+    comingSoon: "即将推出",
     faqLabel: "常见问题",
     faqTitle: "设备、离线与订阅。",
     faqs: [
@@ -202,9 +205,9 @@ const COPY = {
           "App 的转写、摘要、Ask、灵感和每日回顾保存在本机。云端音频转写、文字 AI 分析和配图均由微软 Azure 处理；上传的音频在转写完成后立即删除。其他任务内容与成果仅临时保存，最长 24 小时，以便 App 未打开时等待下载；下载到手机后立即删除。App 不提供云端资料同步。",
       },
       {
-        question: "免费版与 Pro 有什么不同？",
+        question: "免费版和两档会员有什么不同？",
         answer:
-          "录音、本地转写和离线搜索免费。免费版可完整体验一天云端 AI 处理，另获一次性 120 分钟云端音频转录。Pro 提供不限量的云端 AI 处理，每月另含 1,200 分钟云端音频转录。云端 AI 处理包括每日回顾、个人导师、Spark 和会议成果等功能。",
+          "录音、本地转写和离线搜索免费。免费版可完整体验一天云端 AI 处理，另含一次性 120 分钟云端转写。Memova Pro 提供无限云端 AI 处理，每月含 1,200 分钟云端转写。即将推出的 Memova Pro Unlimited 将提供无限云端转写和云端 AI 处理。",
       },
       {
         question: "今日观察和沟通建议从哪里来？",
@@ -293,20 +296,23 @@ const COPY = {
     freeFeatures: ["Local recording", "Local transcription", "Offline search"],
     freeBody:
       "Start with free recording, transcription and keyword search. Choose Pro for daily recaps, a personal mentor, Spark and meeting outcomes.",
-    cloudPlansLabel: "Cloud benefits for Free and Pro",
+    cloudPlansLabel: "Membership prices and cloud benefits",
     cloudProcessingLabel: "Cloud AI processing",
     cloudTranscriptionLabel: "Cloud audio transcription",
     cloudPlans: [
-      { name: "Free", processing: "One full day of access", transcription: "120 minutes included once" },
-      { name: "Memova Pro", processing: "Unlimited", transcription: "1,200 minutes per month" },
+      { id: "free", name: "Free", processing: "One full day of access", transcription: "120 minutes included once" },
+      { id: "pro", name: "Memova Pro", processing: "Unlimited", transcription: "1,200 minutes per month" },
+      { id: "unlimited", name: "Memova Pro Unlimited", processing: "Unlimited", transcription: "Unlimited" },
     ],
+    regionLabel: "Choose an App Store region",
+    regions: { us: "United States", cn: "China mainland" },
     billingLabel: "Choose a billing period",
     monthly: "Monthly",
     annual: "Yearly",
     perMonth: "/ month",
     perYear: "/ year",
-    subscriptionNote: "Review subscription and auto-renewal terms in the app.",
-    proAction: "Download Memova and view Pro",
+    subscriptionNote: "Prices are shown for the selected App Store region. Confirm the price and auto-renewal terms in the app.",
+    comingSoon: "Coming soon",
     faqLabel: "COMMON QUESTIONS",
     faqTitle: "Devices, offline use and Pro.",
     faqs: [
@@ -336,9 +342,9 @@ const COPY = {
           "App transcripts, summaries, Ask responses, ideas and daily recaps are saved on your phone. Cloud audio transcription, text AI analysis and illustrations use Microsoft Azure. Uploaded audio is deleted immediately after transcription. Other task content and results are held temporarily for up to 24 hours so you can download them when you open the app, and are deleted immediately once downloaded to your phone. The app does not provide cloud content sync.",
       },
       {
-        question: "What is included for free, and what does Pro add?",
+        question: "What is included in each plan?",
         answer:
-          "Recording, on-device transcription, and offline search are free. The free plan includes one full day of cloud AI processing and a one-time allowance of 120 minutes of cloud audio transcription. Pro includes unlimited cloud AI processing and 1,200 minutes of cloud audio transcription per month. Cloud AI processing includes features such as daily recaps, a personal mentor, Spark, and meeting outcomes.",
+          "Recording, on-device transcription, and offline search are free. The free plan includes one full day of cloud AI processing and a one-time allowance of 120 minutes of cloud audio transcription. Memova Pro includes unlimited cloud AI processing and 1,200 minutes of cloud audio transcription per month. Memova Pro Unlimited is coming soon and will include unlimited cloud transcription and cloud AI processing.",
       },
       {
         question:
@@ -398,9 +404,6 @@ function PrivacySection({ copy, lang }) {
 }
 
 function ProSection({ copy, lang, onOpenCase }) {
-  const [billing, setBilling] = useState("annual");
-  const price = billing === "annual" ? "US$39.99" : "US$4.99";
-
   return (
     <section
       className="lower-pro lower-pro-unified"
@@ -412,8 +415,7 @@ function ProSection({ copy, lang, onOpenCase }) {
       <div className="section-shell lower-shell">
         <ProOverview
           copy={copy} lang={lang}
-          billing={billing} setBilling={setBilling}
-          price={price} onOpenCase={onOpenCase}
+          onOpenCase={onOpenCase}
           appStoreUrl={APP_STORE}
         />
         <FaqSection copy={copy} />
