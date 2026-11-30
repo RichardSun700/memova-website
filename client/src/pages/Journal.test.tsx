@@ -57,7 +57,7 @@ describe("Memova Journal", () => {
   it("lists Avery’s Rewind preview without restoring retired entries", () => {
     const html = renderToStaticMarkup(<Journal />);
 
-    expect(journalEntries).toHaveLength(10);
+    expect(journalEntries).toHaveLength(14);
     for (const slug of ["best-voice-recorder-for-apple-watch", "how-to-record-audio-on-apple-watch"]) {
       const entry = journalEntries.find(entry => entry.slug === slug)!;
       expect(html).toContain(`href="/journal/${slug}/"`);
@@ -138,6 +138,35 @@ describe("Memova Journal", () => {
     for (const relatedSlug of ["best-voice-recorder-for-apple-watch", "how-to-record-audio-on-apple-watch"]) {
       expect(article.querySelector(`a[href="/journal/${relatedSlug}/"]`)).not.toBeNull();
     }
+  });
+
+  it.each([
+    ["apple-watch-transcription-app", "19-apple-watch-transcription-app-cover.webp", 3],
+    ["ai-second-brain", "21-ai-second-brain-cover.webp", 4],
+    ["live-rewind-vs-voice-recorder-app", "23-live-rewind-vs-recorder-cover.webp", 4],
+    ["apple-watch-voice-notes", "25-apple-watch-voice-notes-cover.webp", 4],
+  ])("lists %s and renders the final supplied figures in its article", (slug, cover, count) => {
+    const route = `/journal/${slug}/`;
+    const entry = journalEntries.find(item => item.slug === slug)!;
+    const { document: index } = parseHTML(renderToStaticMarkup(<Journal />));
+    const card = index.querySelector(`.memova-journal-entry > a[href="${route}"]`)!;
+    expect(card.textContent).toContain(entry.title);
+    expect(card.querySelector("time")?.outerHTML).toMatch(/datetime="2026-11-30"/i);
+
+    const { document } = parseHTML(renderToStaticMarkup(<JournalArticle slug={slug} />));
+    const article = document.querySelector("article")!;
+    expect(article.querySelectorAll("h1")).toHaveLength(1);
+    expect(article.querySelector("h1")?.textContent).toBe(entry.title);
+    const byline = article.querySelector(".memova-article-byline")!;
+    expect(byline.querySelector("strong")?.textContent).toBe("Avery");
+    expect(byline.textContent).toContain("GTM at Memova");
+    expect(article.querySelector("time")?.outerHTML).toMatch(/datetime="2026-11-30"/i);
+    expect(article.querySelector('a[href^="https://memova.ai"]')).toBeNull();
+    const figures = Array.from(article.querySelectorAll("figure > button > img"));
+    expect(figures).toHaveLength(count);
+    expect(figures[0].getAttribute("src")).toBe(route + cover);
+    expect(new Set(figures.map(image => image.getAttribute("src"))).size).toBe(count);
+    for (const figure of figures) expect(figure.getAttribute("alt")?.trim()).toBeTruthy();
   });
 
   it("lists Ada’s Recap article and preserves its authored structure", () => {
