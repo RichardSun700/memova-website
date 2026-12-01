@@ -1,3 +1,4 @@
+import { conversationTranscriptionAppArticle } from "./conversationTranscriptionAppArticle";
 import { aiSecondBrainArticle } from "./aiSecondBrainArticle";
 import { liveRewindVsRecorderArticle } from "./liveRewindVsRecorderArticle";
 import { watchTranscriptionAppArticle } from "./watchTranscriptionAppArticle";
@@ -78,6 +79,7 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  conversationTranscriptionAppArticle,
   watchVoiceNotesArticle,
   liveRewindVsRecorderArticle,
   aiSecondBrainArticle,
