@@ -1,3 +1,6 @@
+import { bestAiVoiceRecorderArticle } from "./bestAiVoiceRecorderArticle";
+import { freeTranscriptionNoUploadArticle } from "./freeTranscriptionNoUploadArticle";
+import { howLongWatchRecordArticle } from "./howLongWatchRecordArticle";
 import { conversationTranscriptionAppArticle } from "./conversationTranscriptionAppArticle";
 import { aiSecondBrainArticle } from "./aiSecondBrainArticle";
 import { liveRewindVsRecorderArticle } from "./liveRewindVsRecorderArticle";
@@ -79,6 +82,9 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  bestAiVoiceRecorderArticle,
+  freeTranscriptionNoUploadArticle,
+  howLongWatchRecordArticle,
   conversationTranscriptionAppArticle,
   watchVoiceNotesArticle,
   liveRewindVsRecorderArticle,

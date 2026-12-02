@@ -57,7 +57,7 @@ describe("Memova Journal", () => {
   it("lists Avery’s Rewind preview without restoring retired entries", () => {
     const html = renderToStaticMarkup(<Journal />);
 
-    expect(journalEntries).toHaveLength(15);
+    expect(journalEntries).toHaveLength(18);
     for (const slug of ["best-voice-recorder-for-apple-watch", "how-to-record-audio-on-apple-watch"]) {
       const entry = journalEntries.find(entry => entry.slug === slug)!;
       expect(html).toContain(`href="/journal/${slug}/"`);
@@ -141,6 +141,9 @@ describe("Memova Journal", () => {
   });
 
   it.each([
+    ["best-ai-voice-recorder", "33-best-ai-voice-recorder-cover.webp", 4, "2026-12-02"],
+    ["free-ai-transcription-without-uploading", "31-free-transcription-no-upload-cover.webp", 4, "2026-12-02"],
+    ["how-long-can-apple-watch-record", "29-how-long-can-apple-watch-record-cover.webp", 4, "2026-12-02"],
     ["conversation-transcription-app", "27-conversation-transcription-cover.webp", 4, "2026-12-01"],
     ["apple-watch-transcription-app", "19-apple-watch-transcription-app-cover.webp", 3, "2026-11-30"],
     ["ai-second-brain", "21-ai-second-brain-cover.webp", 4, "2026-11-30"],
