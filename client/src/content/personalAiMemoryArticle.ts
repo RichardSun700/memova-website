@@ -217,10 +217,10 @@ export const personalAiMemoryArticle: JournalEntry = {
         {
           type: "list",
           items: [
-            "**Small details about people.** In an [r/salestechniques thread asking for an AI that remembers everything about people](https://www.reddit.com/r/salestechniques/comments/1mq9qvy/ai_that_remembers_everything_about_people_does_it/), the poster wanted to recall birthdays, favorite drinks, and what they last talked about, and found a sales CRM too much work to update after every chat. Others said a simple document with search was enough.",
-            "**Summaries can get the point wrong.** In an [r/adhdwomen thread about meeting transcripts](https://www.reddit.com/r/adhdwomen/comments/1kayh1k/ai_made_me_realize_the_extent_of_my_inattention/), the poster found whole stretches of a meeting they had missed in the transcript. A commenter described a generated summary that treated small talk at the start of a meeting as its main topic.",
+            "**Small details about people.** In an [r/salestechniques thread asking for an AI that remembers everything about people](https://www.reddit.com/r/salestechniques/comments/1mq9qvy/ai_that_remembers_everything_about_people_does_it/), the poster wanted to recall birthdays, favorite drinks, and what they last talked about, and found a sales CRM too much work to update after every chat. A commenter suggested using a searchable document.",
+            "**A transcript can recover missed details.** In an [r/adhdwomen thread about meeting transcripts](https://www.reddit.com/r/adhdwomen/comments/1kayh1k/ai_made_me_realize_the_extent_of_my_inattention/), the poster found whole stretches of a meeting they had missed in the transcript. A coworker confirmed that the transcript was accurate in that instance.",
             "**Control over what is remembered.** In an [r/ChatGPT thread about memory settings](https://www.reddit.com/r/ChatGPT/comments/1uh2tb5/just_why_chatgpt_took_away_this_simple_feature/), the poster wanted ChatGPT to remember only what they chose, and said the automatic memory summary missed details they wanted while keeping ones they did not.",
-            "**The people being recorded.** In an [r/privacy thread about coworkers wearing AI devices](https://www.reddit.com/r/privacy/comments/1v0q3h4/ai_wearables_situation/), the poster said only one of three colleagues using a wearable had told them, and worried that people would stop talking freely at work.",
+            "**The people being recorded.** In an [r/privacy thread about coworkers wearing AI devices](https://www.reddit.com/r/privacy/comments/1v0q3h4/ai_wearables_situation/), the poster said only one of three colleagues using a wearable had told them, and asked how to tell when they were being recorded.",
           ],
         },
         {
@@ -278,7 +278,7 @@ export const personalAiMemoryArticle: JournalEntry = {
         },
         {
           type: "paragraph",
-          text: "Recording, on-device transcription, and offline search are free and work without a Memova account. Optional cloud transcription and AI features also work without an account. If you choose cloud processing, Microsoft Azure processes selected content. Uploaded audio is deleted when transcription completes. Other task content and results are deleted after the results download to your phone or after at most 24 hours. The app saves results on your phone. MCP is a separate service that requires an account and authorization. App records do not sync to it automatically. Memova does not use your recordings or transcripts to train general-purpose AI models. Pro features are listed on [Memova plans](https://memova.ai/#pro).",
+          text: "Recording, on-device transcription, and offline search are free and work without a Memova account. Optional cloud transcription and AI features also work without an account. If you choose cloud processing, Microsoft Azure processes selected content. Uploaded audio is deleted when transcription completes. Other task content and results are deleted after the results download to your phone or after at most 24 hours. The app saves results on your phone and does not offer cloud content sync. MCP is a separate service that requires an account and authorization. Memova does not use your recordings or transcripts to train general-purpose AI models. Pro features are listed on [Memova plans](https://memova.ai/#pro).",
         },
         {
           type: "paragraph",
