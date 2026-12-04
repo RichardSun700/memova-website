@@ -1,3 +1,6 @@
+import { watchVoiceJournalArticle } from "./watchVoiceJournalArticle";
+import { watchVsPersonalRecorderArticle } from "./watchVsPersonalRecorderArticle";
+import { inPersonMeetingNotesArticle } from "./inPersonMeetingNotesArticle";
 import { personalKnowledgeBaseArticle } from "./personalKnowledgeBaseArticle";
 import { personalAiMemoryArticle } from "./personalAiMemoryArticle";
 import { bestAiVoiceRecorderArticle } from "./bestAiVoiceRecorderArticle";
@@ -84,6 +87,9 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  watchVoiceJournalArticle,
+  watchVsPersonalRecorderArticle,
+  inPersonMeetingNotesArticle,
   personalKnowledgeBaseArticle,
   personalAiMemoryArticle,
   bestAiVoiceRecorderArticle,
