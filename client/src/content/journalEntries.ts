@@ -1,3 +1,6 @@
+import { watchos27AudioFeaturesArticle } from "./watchos27AudioFeaturesArticle";
+import { plaudAlternativeArticle } from "./plaudAlternativeArticle";
+import { watchDictationVsRecordingArticle } from "./watchDictationVsRecordingArticle";
 import { watchVoiceJournalArticle } from "./watchVoiceJournalArticle";
 import { watchVsPersonalRecorderArticle } from "./watchVsPersonalRecorderArticle";
 import { inPersonMeetingNotesArticle } from "./inPersonMeetingNotesArticle";
@@ -87,6 +90,9 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  watchos27AudioFeaturesArticle,
+  plaudAlternativeArticle,
+  watchDictationVsRecordingArticle,
   watchVoiceJournalArticle,
   watchVsPersonalRecorderArticle,
   inPersonMeetingNotesArticle,
