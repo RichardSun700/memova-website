@@ -57,7 +57,7 @@ describe("Memova Journal", () => {
   it("lists Avery’s Rewind preview without restoring retired entries", () => {
     const html = renderToStaticMarkup(<Journal />);
 
-    expect(journalEntries).toHaveLength(26);
+    expect(journalEntries).toHaveLength(28);
     for (const slug of ["best-voice-recorder-for-apple-watch", "how-to-record-audio-on-apple-watch"]) {
       const entry = journalEntries.find(entry => entry.slug === slug)!;
       expect(html).toContain(`href="/journal/${slug}/"`);
@@ -141,6 +141,8 @@ describe("Memova Journal", () => {
   });
 
   it.each([
+    ["granola-alternative", "53-granola-alternative-cover.webp", 4, "2026-12-08"],
+    ["otter-alternative-in-person", "51-otter-alternative-in-person-cover.webp", 4, "2026-12-08"],
     ["watchos-27-audio-features", "49-watchos-27-audio-features-cover.webp", 5, "2026-12-07"],
     ["plaud-alternative-apple-watch", "47-plaud-alternative-cover.webp", 4, "2026-12-07"],
     ["apple-watch-dictation-vs-recording", "45-dictation-vs-recording-cover.webp", 4, "2026-12-07"],

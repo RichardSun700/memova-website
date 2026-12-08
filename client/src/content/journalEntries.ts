@@ -1,3 +1,5 @@
+import { granolaAlternativeArticle } from "./granolaAlternativeArticle";
+import { otterAlternativeArticle } from "./otterAlternativeArticle";
 import { watchos27AudioFeaturesArticle } from "./watchos27AudioFeaturesArticle";
 import { plaudAlternativeArticle } from "./plaudAlternativeArticle";
 import { watchDictationVsRecordingArticle } from "./watchDictationVsRecordingArticle";
@@ -90,6 +92,8 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  granolaAlternativeArticle,
+  otterAlternativeArticle,
   watchos27AudioFeaturesArticle,
   plaudAlternativeArticle,
   watchDictationVsRecordingArticle,
