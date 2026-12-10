@@ -57,7 +57,7 @@ describe("Memova Journal", () => {
   it("lists Avery’s Rewind preview without restoring retired entries", () => {
     const html = renderToStaticMarkup(<Journal />);
 
-    expect(journalEntries).toHaveLength(30);
+    expect(journalEntries).toHaveLength(32);
     for (const slug of ["best-voice-recorder-for-apple-watch", "how-to-record-audio-on-apple-watch"]) {
       const entry = journalEntries.find(entry => entry.slug === slug)!;
       expect(html).toContain(`href="/journal/${slug}/"`);
@@ -141,6 +141,8 @@ describe("Memova Journal", () => {
   });
 
   it.each([
+    ["ai-necklace-recorder-vs-apple-watch", "59-ai-necklace-vs-watch-cover.webp", 4, "2026-12-10"],
+    ["remember-names-and-details", "61-remember-names-cover.webp", 3, "2026-12-10"],
     ["lifelogging-apple-watch", "55-lifelogging-apple-watch-cover.webp", 5, "2026-12-09"],
     ["lecture-recording-app-apple-watch", "57-lecture-recording-cover.webp", 5, "2026-12-09"],
     ["granola-alternative", "53-granola-alternative-cover.webp", 4, "2026-12-08"],
@@ -183,6 +185,31 @@ describe("Memova Journal", () => {
     expect(figures[0].getAttribute("src")).toBe(route + cover);
     expect(new Set(figures.map(image => image.getAttribute("src"))).size).toBe(count);
     for (const figure of figures) expect(figure.getAttribute("alt")?.trim()).toBeTruthy();
+  });
+
+  it("preserves the new articles' reviewed figure order and native image proportions", () => {
+    const necklace = "ai-necklace-recorder-vs-apple-watch";
+    const names = "remember-names-and-details";
+    const necklaceDoc = parseHTML(renderToStaticMarkup(<JournalArticle slug={necklace} />)).document;
+    const namesDoc = parseHTML(renderToStaticMarkup(<JournalArticle slug={names} />)).document;
+    const images = (doc: typeof necklaceDoc) =>
+      Array.from(doc.querySelectorAll("article figure > button > img"));
+    expect(images(necklaceDoc).map(image => image.getAttribute("src")?.split("/").pop())).toEqual([
+      "59-ai-necklace-vs-watch-cover.webp",
+      "60-necklace-or-watch.webp",
+      "12-ai-conversation-recorder-cover.webp",
+      "10-where-your-audio-goes.webp",
+    ]);
+    const namesImages = images(namesDoc);
+    expect(namesImages.map(image => image.getAttribute("src")?.split("/").pop())).toEqual([
+      "61-remember-names-cover.webp",
+      "62-three-line-note.webp",
+      "03-memova-search-english-v8.png",
+    ]);
+    expect(namesImages[2].getAttribute("width")).toBe("980");
+    expect(namesImages[2].getAttribute("height")).toBe("2000");
+    expect(namesImages[2].closest("figure")?.querySelector("figcaption")?.textContent)
+      .toBe("Memova · Prototype preview · Sample content");
   });
 
   it("lists Ada’s Recap article and preserves its authored structure", () => {
