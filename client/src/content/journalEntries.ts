@@ -1,3 +1,5 @@
+import { aiNecklaceRecorderArticle } from "./aiNecklaceRecorderArticle";
+import { rememberNamesArticle } from "./rememberNamesArticle";
 import { lifeloggingWatchArticle } from "./lifeloggingWatchArticle";
 import { lectureRecordingWatchArticle } from "./lectureRecordingWatchArticle";
 import { granolaAlternativeArticle } from "./granolaAlternativeArticle";
@@ -94,6 +96,8 @@ export type JournalEntry = {
 };
 
 export const journalEntries: readonly JournalEntry[] = [
+  aiNecklaceRecorderArticle,
+  rememberNamesArticle,
   lifeloggingWatchArticle,
   lectureRecordingWatchArticle,
   granolaAlternativeArticle,
