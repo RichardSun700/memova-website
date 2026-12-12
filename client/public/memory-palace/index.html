@@ -1,0 +1,1265 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#162e2c"><link rel="icon" href="data:image/png;base64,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">
+<title>Memory Palace · Stanford Walk · Memova</title>
+<meta name="description" content="Explore Stanford’s Main Quad, library and church in 3D, discover 20 stories, and place memories of your own.">
+<meta property="og:title" content="Memory Palace · Stanford Walk · Memova">
+<meta property="og:description" content="A walk through Stanford, twenty stories and a place for your own memories.">
+<meta property="og:image" content="https://memova.ai/memory-palace/preview.jpg">
+<style>*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--gold:#fbdd97;--ink:#152e2b;--edge:clamp(22px,3.35vw,62px);font:15px/1.55 system-ui,-apple-system,"PingFang SC",sans-serif;color:#fffdf6}
+body{margin:0;overflow:hidden;background:#172f2d;user-select:none}
+#world,#shade,#splash,#fade{inset:0;position:fixed;width:100%;height:100%;display:block;touch-action:none}
+#world{cursor:grab}#world:active{cursor:grabbing}
+#shade,#fade{pointer-events:none}
+#shade{background:linear-gradient(180deg,#0d252962,transparent 24%,transparent 73%,#131d2096),radial-gradient(ellipse at 55% 45%,transparent 47%,#111e2528)}
+#fade{background:#fff1cb;opacity:0;transition:opacity .28s}
+#splash{display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(ellipse at top,#35635b,#162f2f 75%);transition:opacity .42s}
+.beam{width:168px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:32px;animation:shine 1.5s infinite alternate}
+@keyframes shine{to{transform:scaleX(.52);opacity:.65}}
+header{position:fixed;top:max(30px,env(safe-area-inset-top));left:var(--edge);text-shadow:0 2px 14px #1732317a;pointer-events:none}
+.brand{font:650 11px/1.6 system-ui;letter-spacing:.39em;padding-left:3px}
+h1{font:italic 600 clamp(34px,3.15vw,57px)/1.15 Georgia,"Times New Roman",serif;margin:3px 0 10px;letter-spacing:-.04em}
+#location{display:flex;align-items:center;gap:10px;font:16px Georgia,serif;letter-spacing:.03em}
+#location i,#focus b{display:block;width:9px;height:9px;transform:rotate(45deg);border:1.5px solid var(--gold);margin-left:4px;box-shadow:0 0 11px #e8a144}
+button,a{color:inherit;touch-action:manipulation;cursor:pointer}
+button{font:550 14px/1.25 system-ui;border:1px solid #fcf8de61;border-radius:40px;padding:0 18px;min-height:44px;background:#132e2dcc;box-shadow:0 3px 14px #09180817;backdrop-filter:blur(13px);display:inline-flex;gap:8px;align-items:center;justify-content:center;transition:background .17s,transform .17s,border .17s}
+button:disabled{opacity:.47;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #fdc669;outline-offset:2px}
+@media(hover:hover){button:hover:enabled{background:#274e48;border-color:#ffe8a5;transform:translateY(-1px)}button.light:hover:enabled{background:#fff8df}}
+button.light{background:linear-gradient(115deg,#fff1c8,#f3d69b);color:#24332c;border-color:#fae9b9}
+button svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+nav{position:fixed;right:var(--edge);top:max(36px,env(safe-area-inset-top));display:flex;gap:10px}
+#count{font:14px Georgia;color:var(--gold)}
+#doorback{position:fixed;right:var(--edge);top:max(93px,calc(env(safe-area-inset-top) + 55px));min-height:36px;font-size:13px}
+#focus{position:fixed;display:flex;align-items:center;gap:6px;transform:translate(-50%,calc(-100% - 19px));white-space:nowrap}
+#focus b{position:absolute;top:calc(100% + 15px);left:calc(50% - 9px);background:#ffde82;border:1.5px solid #fffce3;box-shadow:0 0 7px #ffcf6a,0 0 18px 5px #f09d2c96;width:11px;height:11px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 10px #fff9d3,0 0 22px 8px #ffc449a1}}
+#focus button{min-height:41px;padding:0 15px;border-color:#ffe3a5a8}
+kbd{font:500 12px/1.1 system-ui;border:1px solid #fffa;border-radius:5px;padding:3px 5px;color:#fffbeb}
+#focus kbd{background:#ffe6aa;color:#213934;border:0;padding:4px 7px;font-weight:700}
+footer{position:fixed;bottom:30px;left:var(--edge);display:flex;gap:17px;align-items:center;font-size:13px;letter-spacing:.04em;text-shadow:0 1px 5px #0d1412}
+#help,#close{width:38px;min-height:38px;padding:0;font:18px Georgia}
+.credits{position:fixed;bottom:7px;right:15px;padding:2px 5px;color:#fffc;font:10px/1.22 system-ui;text-decoration:none;text-shadow:0 1px 3px #000}
+#editor,#toast{position:fixed;left:50%;transform:translateX(-50%);text-align:center;max-width:96vw}
+#editor{bottom:53px;white-space:nowrap}
+#where,#toast{padding:9px 17px;background:#112b28ea;border-radius:15px;font-size:14px;color:#fff5d7;box-shadow:0 5px 22px #0a171629}
+#where{display:inline-block;margin-bottom:12px}
+#toast{top:23%;width:max-content;pointer-events:none}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.working #keys,.working #focus,.working nav,.working #doorback{display:none}
+dialog{position:fixed;inset:0;max-height:90dvh;max-width:min(94vw,496px);width:100%;border-radius:24px;border:1px solid #f9e7c344;padding:32px;background:linear-gradient(140deg,#203f3dfa,#122d2cfc 70%);color:#fffaf1;box-shadow:0 30px 90px #0004;overscroll-behavior:contain;scrollbar-width:thin}
+dialog::backdrop{background:#0a161947;backdrop-filter:blur(5px)}
+#close{position:absolute;right:20px;top:20px;font:300 24px system-ui;background:transparent;border-color:#fff3}
+#content{user-select:text;overflow-wrap:anywhere}
+.eyebrow{color:var(--gold);font:600 11px/1.6 system-ui;letter-spacing:.23em;text-transform:uppercase;padding-right:32px}
+h2{font:550 26px/1.3 "Songti SC",Georgia,serif;margin:8px 25px 19px 0}
+p{font-size:14px;line-height:1.78;color:#e2eae2;margin:11px 0 17px}
+.small,small{color:#c2d3cb;font-size:12px;line-height:1.63}
+a{color:var(--gold);text-underline-offset:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grid button,.row{border-radius:13px;background:#eff6df0a;border-color:#ffeac128;backdrop-filter:none;box-shadow:none}
+.grid button{flex-direction:column;gap:5px;padding:9px 0 13px;font-size:13px}
+.grid img{width:100%;max-height:83px;object-fit:contain;filter:drop-shadow(0 5px 7px #070f0c50)}
+.row{display:flex;justify-content:flex-start;width:100%;padding:10px 14px;margin:8px 0;text-align:left;gap:15px;min-height:62px}
+.row img,.num{width:49px;height:47px;object-fit:contain}
+.num{font:italic 25px/47px Georgia;color:var(--gold);text-align:center;width:38px}
+.row em{font-style:normal;margin-left:auto;color:var(--gold);font-size:18px}
+.row small{display:block;margin-top:3px;font-weight:400}
+.list{max-height:40vh;overflow:auto}
+#content .actions{margin-top:18px}
+#content .actions button{font-size:13px;min-height:40px;padding:0 14px}
+#content .actions button:not(.light){background:#ffffff08;border-color:#fff4}
+#content .actions button.danger{color:#ffb9aa;margin-left:auto}
+label{display:block;font-size:13px;color:#ffe5a9;margin:15px 0 5px}
+textarea,input{border-radius:11px;background:#f8edcf10;border:1px solid #fffffe42;display:block;width:100%;padding:11px 13px;color:white;font:15px/1.6 system-ui;outline:none;resize:vertical;user-select:text}
+textarea:focus,input:focus{border-color:var(--gold)}
+::placeholder{color:#d9dece88}
+.hero{display:flex;align-items:center;gap:16px;margin-bottom:10px}
+.hero img{width:105px;max-height:112px;object-fit:contain}
+.quote{white-space:pre-wrap;color:#fff3ce;line-height:1.86;background:#ffdc810d;padding:16px;border-radius:12px}
+.reply{font-size:17px;color:white}
+.chart{display:block;width:100%;border-radius:14px;background:#fcf0cd0a;margin-bottom:16px}
+#joystick{display:none;position:fixed;left:26px;bottom:65px;width:106px;height:106px;background:#15352f45;border-radius:50%;border:1px solid #fffffc82;touch-action:none;backdrop-filter:blur(3px)}
+#joystick div{margin:31px;width:42px;height:42px;border-radius:50%;background:#fff5d9b8;box-shadow:0 2px 10px #0004}
+@media(pointer:coarse),(max-width:710px){
+ #joystick{display:block}#keys,#focus kbd{display:none}
+ footer{bottom:25px;left:auto;right:20px}.working footer{display:none}
+ #editor{bottom:max(26px,env(safe-area-inset-bottom))}
+ .working #joystick{bottom:135px}
+ .credits{font-size:8px;bottom:3px;right:5px;max-width:97%}
+}
+@media(max-width:710px){
+ :root{--edge:18px}header{top:max(21px,env(safe-area-inset-top))}.brand{font-size:9px}
+ h1{font-size:29px;margin:2px 0 6px}#location{font-size:13px}
+ nav{gap:7px;top:max(25px,env(safe-area-inset-top))}
+ nav button{padding:0 12px;min-height:39px;font-size:13px;gap:5px}nav svg{display:none!important}
+ #add{position:absolute;right:0;top:48px;white-space:nowrap}#add svg{display:block!important;width:16px}
+ #doorback{top:max(119px,calc(env(safe-area-inset-top) + 94px))}
+ .actions{gap:6px}#editor button{padding:0 13px;font-size:13px}
+ dialog{padding:24px}#close{top:15px;right:15px}.grid button{font-size:12px}
+ #focus button{font-size:13px}
+}
+@media(max-height:510px){#joystick{width:84px;height:84px;bottom:35px}#joystick div{margin:20px}.working #joystick{bottom:36px}#editor{left:60%}header{top:15px}nav{top:15px}#doorback{top:68px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#editor{width:max-content}#editor .actions{flex-wrap:nowrap;justify-content:center}
+@media(max-width:710px){.working #joystick{bottom:156px}#editor button{padding:0 clamp(9px,3.2vw,15px)}}
+@media(max-width:360px){h1{font-size:24px}nav button{padding:0 9px}#editor button{padding:0 9px}}
+@media(max-height:510px){.working #joystick{bottom:36px}#editor{bottom:28px}}
+/* The audio stories and personal collection have separate storage and controls. */
+#serial{position:fixed;overflow:hidden;right:var(--edge);bottom:32px;gap:12px;min-height:62px;border-radius:17px;padding:9px 17px 9px 11px;text-align:left;letter-spacing:.04em;border-color:#faeac381;background:linear-gradient(120deg,#142e2df2,#23463ecf)}
+#serial::before{content:'';height:2px;width:var(--progress);position:absolute;left:0;bottom:0;background:#f4d595}
+#serial .cover{width:38px;height:38px;display:grid;place-items:center;background:repeating-radial-gradient(#162d29 0 2px,#fff1ba51 3px 3.4px);border-radius:50%;color:#fee1a3;font:20px Georgia;border:1px solid #ead6a3}
+#serial b{font:25px Georgia;color:var(--gold);margin-left:8px}
+#serial small{font-size:11px;display:block;color:#ffe0a6;letter-spacing:.12em;margin-top:3px}
+#serial.off{opacity:.78}#serial.off small:before{content:'已隐藏 · '}
+.working #serial{display:none}
+dialog.wide{max-width:min(94vw,720px)}
+dialog.pick{max-width:min(94vw,612px)}
+dialog.reader{max-width:min(94vw,546px)}
+h3{font:600 16px/1.5 system-ui;margin:20px 0 9px;display:flex;gap:9px;align-items:baseline}
+h3 small{margin-left:auto;letter-spacing:.06em;font-weight:400}
+h3 i{font:italic 18px Georgia;color:var(--gold)}
+.synopsis{margin:0;color:#e4e5d9}
+.bar{height:3px;margin:15px 0;background:#fff2;border-radius:3px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--gold)}
+.guideActions,.catnav{display:flex;align-items:center;gap:9px}
+.guideActions button,.catnav button{font-size:13px;min-height:37px;padding:0 14px}
+.catnav{position:sticky;top:-33px;background:#1e3d3bfd;z-index:2;padding:13px 0;border-bottom:1px solid #ffd68433}
+.catnav button{flex:1;font-weight:500;color:var(--gold);background:transparent;border-color:#ffd68455}
+.typeGroup{scroll-margin-top:50px}
+.pick .grid{grid-template-columns:repeat(4,1fr)}
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.gallery button{display:flex;position:relative;flex-direction:column;padding:16px 2px 10px;border-radius:14px;gap:3px;background:radial-gradient(ellipse at top,#c4e3d321,#487c7418);border-color:#c2d7b929;backdrop-filter:none}
+.gallery button.person{background:radial-gradient(ellipse at top,#ebb87836,#bd8d6712);border-color:#d8b98650}
+.gallery .ordinal,.gallery em{position:absolute;left:9px;top:7px;font:italic 13px Georgia;color:#f4da9c}
+.gallery em{right:9px;left:auto}
+.gallery img{width:100%;height:75px;object-fit:contain;filter:drop-shadow(0 5px 6px #0d201c62)}
+.gallery strong{font-size:13px;font-weight:550}
+.gallery small{font-size:11px;line-height:1.45}
+.storyHead{display:flex;align-items:center;gap:18px;margin-bottom:16px}
+.storyHead img{background:radial-gradient(ellipse at top,#53736777,#294c403d);box-shadow:inset 0 0 0 1px #ffe9ab29;width:132px;max-width:34%;object-fit:contain;border-radius:20px;padding:3px}
+.storyHead.profile img{background:radial-gradient(ellipse at top,#f3dcb3,#b48e58)}
+.storyHead strong{display:block;font-weight:570;color:#fff0c9}
+.storyHead small{font-size:13px;line-height:1.6;display:block;margin:3px 0 10px}
+.reader h2{margin-bottom:16px;font-size:29px;letter-spacing:.01em}
+.byline{font-size:12px;color:var(--gold);letter-spacing:.055em}
+.storyText p{line-height:1.95;font-size:16px;letter-spacing:.025em;color:#fff8e9;font-family:"Songti SC","Noto Serif CJK SC",serif;margin:12px 0}
+button.cue{background:#ffffff09;font-size:12px;border-color:#fff3;padding:0 12px;min-height:32px;font-weight:500}
+.cue i{display:inline-block;width:2px;height:13px;background:var(--gold);box-shadow:-4px 0 0 -.3px var(--gold),4px 0 0 -.3px var(--gold),-8px 0 0 -.6px var(--gold),8px 0 0 -.6px var(--gold);margin:0 9px}
+.cue.playing i{animation:wave .34s ease-in-out infinite alternate}
+@keyframes wave{to{transform:scaleY(.24)}}
+.question{padding:16px;border-radius:13px;background:#fedd850f;font:18px/1.65 "Songti SC",serif;color:#fff0cc}
+.question small{display:block;color:var(--gold);margin-bottom:4px}
+.reader summary,.answer{color:#ffde9c;cursor:pointer;font-size:14px;margin:14px 0}
+.reader .actions button:last-child.light{margin-left:auto}
+@media(max-width:710px){
+ #serial{right:var(--edge);bottom:75px;gap:8px;padding:8px 12px 8px 9px;font-size:13px;min-height:48px;border-radius:14px}
+ #serial .cover{width:30px;height:30px;font-size:15px}#serial small{margin-top:2px;font-size:10px}#serial b{margin:0}
+ .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.gallery strong{font-size:12px}
+ .pick .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gallery img{height:66px}.synopsis{font-size:13px}
+ .guideActions button,.catnav button{padding:0 10px;font-size:12px}
+ .catnav{top:-25px;gap:6px}
+ .reader h2{font-size:23px}.storyHead{gap:12px}.storyHead small{font-size:12px}
+ .storyText p{font-size:15px;line-height:1.85}
+ #content .actions button{padding:0 10px;font-size:12px}
+}
+@media(max-height:490px){#serial{bottom:24px;right:72px}}
+button{ -webkit-tap-highlight-color:transparent }
+.nameRow{display:grid;grid-template-columns:1fr 2fr;gap:9px}
+.nameRow input{font-size:14px;margin-top:4px;min-width:0;padding:9px 10px}
+.relation{margin:5px 0;color:#ffe4a6}
+@media(max-width:470px){
+ #content .actions{gap:5px}
+ .reader #content .actions button{font-size:12px;padding:0 9px;min-height:39px}
+ .reader #content .actions button:last-child.light{padding:0 11px}
+}
+/* The same speed control is accessible by keyboard or touch in every room. */
+#pace{position:fixed;left:calc(var(--edge) + 54px);bottom:31px;min-height:36px;min-width:45px;padding:0 9px;font-variant-numeric:tabular-nums}
+#pace.fast{color:#253735;background:#f8df9f}
+#keys{margin-left:60px}
+.working #pace{display:none}
+.anchorName{font-size:12px;color:#f6d694;line-height:1.65}
+.music{margin:12px 0 16px;background:#f5e0a309;padding:9px 11px 10px;border-radius:10px;position:relative;overflow:hidden}
+.music:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--gold);transform-origin:left;transform:scaleX(var(--elapsed,0));transition:transform .22s linear}
+.music>div{display:flex;align-items:center;gap:10px}
+.music span{flex:1;color:#f9e8be;font-size:13px;line-height:1.45}
+.music small{font-size:11px;white-space:nowrap}
+.music button{min-height:30px;padding:0 12px;border-color:#d5e3cc55;font-size:12px;flex-shrink:0}
+.equalizer{height:22px;display:flex;gap:3px;align-items:center;padding-left:3px}
+.equalizer b{width:2px;background:#fbde98;height:14px;transform:scaleY(.26)}
+.playing .equalizer b{animation:levels .71s ease-in-out infinite alternate}
+.playing .equalizer b:nth-child(2){animation-delay:-.53s;height:20px}
+.playing .equalizer b:nth-child(3){animation-delay:-.32s}
+.playing .equalizer b:nth-child(4){animation-delay:-.07s;height:18px}
+@keyframes levels{0%{transform:scaleY(.17)}70%{transform:scaleY(1)}100%{transform:scaleY(.59)}}
+.gallery small{font-size:11px;max-width:100%;padding:0 3px;white-space:normal}
+@media(pointer:coarse),(max-width:710px){
+ #pace{left:56px;bottom:21px}
+ .music{margin-top:9px;padding:8px}
+ .music>div{gap:8px}.music span{font-size:12px}.music button{padding:0 9px}
+ .storyHead{margin-bottom:9px}.storyHead small{margin-bottom:5px}
+ .gallery small{font-size:10px}
+}
+@media(max-height:490px){#pace{left:118px;bottom:39px}}
+
+.chart [data-destination]{cursor:pointer}
+.chart [data-destination]:hover circle{fill:#a44f32}
+.destinations .directions{display:grid;gap:6px}
+.directions .row{padding:5px 10px;gap:9px;margin:0;min-height:52px}
+.directions .num{font-size:21px;width:30px}
+.directions .row small{font-size:11px}
+@media(min-width:670px){
+ dialog.destinations{max-width:min(94vw,660px);padding:25px 30px}
+ .destinations .directions{grid-template-columns:1fr 1fr}
+ .destinations .chart{max-height:27dvh}
+ .directions .row:last-child{grid-column:1 / -1}
+}
+
+/* Always distinguish the included tour from the owner's own memories. */
+#hereCount{font:500 13px system-ui;color:#fff8d9;text-shadow:0 1px 5px #162e2d}
+#serial{border-color:#ffe6a8e6;background:linear-gradient(125deg,#172f2cf5,#21493ff5)}
+#serial .cover{background:#fff0b814}
+#serial .cover svg{width:19px;height:19px}
+#serialTitle{font-size:15px;font-weight:650}
+#serial.off{opacity:1}#serial.off small:before{content:'本次隐藏 · '}
+.shelfGuide{margin:12px 0 0;display:flex;justify-content:center;width:100%;color:var(--gold);background:#fadd9810;border-color:#fadd9855;border-radius:12px;font-size:13px}
+#pins{position:fixed;inset:0;pointer-events:none}
+.pin{pointer-events:auto;position:absolute;left:0;top:0;min-height:34px;padding:1px 10px 1px 3px;gap:5px;border-color:#fee7adbd;background:#15332ef0;box-shadow:0 3px 9px #061b2440;font-size:11px;white-space:nowrap;transition:background .15s}
+.pin img{width:30px;height:30px;object-fit:contain}
+.pin small{font:12px Georgia;color:#ffe5a6}
+.pin:after{content:'';position:absolute;top:100%;height:17px;width:1px;left:50%;background:linear-gradient(#ffe199,#fff4ce70)}
+.pin:before{content:'';position:absolute;top:calc(100% + 15px);left:calc(50% - 3px);width:6px;height:6px;background:#ffdf8d;transform:rotate(45deg);box-shadow:0 0 6px 2px #de9635}
+.catalog.wide{max-width:min(94vw,750px);padding:24px 28px}
+.catalog h2{margin:3px 0 14px;font-size:25px}
+.roomTabs,.guideActions{display:flex;gap:7px}
+.roomTabs button{font-size:13px;min-height:33px;padding:0 15px}
+.guideNote{font-size:13px;margin:10px 0;color:#daddd2}
+.catalog .gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.catalog .gallery button{padding:5px 3px 7px;gap:2px;overflow:hidden;min-height:0}
+.catalog .gallery img{height:clamp(46px,7.1dvh,72px);max-width:78%}
+.catalog .gallery strong{font-size:13px}
+.catalog .gallery small{display:block;white-space:nowrap;font-size:11px;line-height:1.3;overflow:hidden;text-overflow:ellipsis}
+.catalog .guideActions{justify-content:space-between;margin-top:15px}
+#splash{overflow-y:auto;justify-content:flex-start;touch-action:pan-y;background:radial-gradient(ellipse at 50% 8%,#34594e 0,#1a3b36 46%,#102925 100%)}
+.boot{margin:auto;width:min(680px,94vw);padding:22px 0;text-align:center}
+.boot h1{font-size:clamp(29px,5dvh,48px)}
+#progress,#bootChoice{font-size:13px;line-height:1.55}
+#progress{color:#cadcd4}
+#loadbar{margin:12px auto 15px;height:3px;width:210px;border-radius:3px;background:#fef0cf21;overflow:hidden}
+#loadbar i{display:block;width:var(--loaded,5%);height:100%;border-radius:3px;background:#f6d48b;transition:width .2s}
+#bootChoice{color:#f7dfab}
+#bootGrid h3{font:600 13px/1.6 system-ui;margin:10px 0 5px;display:flex;gap:8px;align-items:center}
+#bootGrid h3:after{content:'';border-bottom:1px solid #eee9d224;flex:1}
+#bootGrid section>div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#bootGrid button{background:#ffffff08;border:1px solid #ffffff24;padding:3px 0 7px;gap:1px;display:flex;flex-direction:column;box-shadow:none;border-radius:12px;backdrop-filter:none;font-size:12px;white-space:nowrap;font-weight:500}
+#bootGrid button:hover,#bootGrid button[aria-pressed=true]{border-color:var(--gold);background:#ffdf981c}
+#bootGrid img{width:88%;height:clamp(42px,8.3dvh,76px);object-fit:contain}
+#bootStory{white-space:pre-line;text-align:left;padding:15px}
+@media(max-width:710px){
+ #hereCount{font-size:11px}#location{gap:7px}
+ #serialTitle{font-size:13px}
+ .pin{padding:0 5px;min-height:35px}
+ .pin img{width:31px;height:31px}.pin span,.pin small{display:none}
+ .catalog.wide{padding:20px 14px}
+ .catalog h2{font-size:21px}
+ .roomTabs{gap:4px}
+ .roomTabs button{font-size:12px;flex:auto;padding:0 4px;white-space:nowrap;min-height:34px}
+ .guideNote{font-size:12px;line-height:1.5}
+ .catalog .gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .catalog .gallery button{border-radius:10px;padding:7px 1px 6px}
+ .catalog .gallery .ordinal,.catalog .gallery em{font-size:10px;top:3px;left:5px}
+ .catalog .gallery em{left:auto;right:5px}
+ .catalog .gallery strong{font-size:11px;letter-spacing:-.03em}
+ .catalog .gallery img{height:clamp(40px,6.1dvh,62px)}
+ .catalog .gallery small{font-size:10px}
+ #bootGrid button{font-size:clamp(9px,2.6vw,12px);letter-spacing:-.05em}
+ #bootGrid img{height:clamp(43px,6.7dvh,62px)}
+ #bootGrid section>div{gap:4px}
+ .shelfGuide{font-size:12px;padding:6px 4px}
+}
+@media(max-width:365px){header h1{font-size:24px}nav button{padding:0 8px}.catalog .gallery strong{font-size:10px}}
+
+/* Memova's official blue lockup sits on a light plate for both scenes. */
+.brand{height:31px;width:109px;background:#fffefa url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNzguMzgwMzY4IiBoZWlnaHQ9Ijk2IiB2aWV3Qm94PSIwIDAgMzc4LjM4MDM2OCA5NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9Im1lbW92YS1sb2NrdXAtdGl0bGUiPgogIDx0aXRsZSBpZD0ibWVtb3ZhLWxvY2t1cC10aXRsZSI+TWVtb3ZhPC90aXRsZT4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHg9IjAiIHk9IjAiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJhY2tncm91bmQiIHgxPSI1MTIiIHkxPSIwIiB4Mj0iNTEyIiB5Mj0iMTAyNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM0NTVFOTMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjU2IiBzdG9wLWNvbG9yPSIjNkI4NkU4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Q2RTBGMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2xhc3MtYm9keSIgeDE9IjUxMiIgeTE9IjIzMCIgeDI9IjUxMiIgeTI9IjcyMCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRkZGRkYiIHN0b3Atb3BhY2l0eT0iMC45OCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNDgiIHN0b3AtY29sb3I9IiNGQUZDRkYiIHN0b3Atb3BhY2l0eT0iMC45NCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNFMkVCRkYiIHN0b3Atb3BhY2l0eT0iMC44OCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgZmlsbD0idXJsKCNiYWNrZ3JvdW5kKSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzMS41MDAwIDMwMi42MzYyKSBzY2FsZSgwLjI5NjU0OTI1KSIgZmlsbD0idXJsKCNnbGFzcy1ib2R5KSI+CiAgICA8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTIzMy4wMTggMS4zNjEzOUMyMjkuNzIyIDIuMDgwMzkgMjIyLjUyMiAyLjk2ODM5IDIxNy4wMTggMy4zMzUzOUMyMTEuMjY4IDMuNzE5MzkgMjA0Ljc2MiA0LjgyMTM5IDIwMS43MjMgNS45MjYzOUMxOTguODE1IDYuOTg0MzkgMTk0LjgxMiA3Ljg0OTM5IDE5Mi44MjYgNy44NDkzOUMxOTAuODQxIDcuODQ5MzkgMTg2LjY5NSA4LjcwMDM5IDE4My42MTQgOS43MzkzOUMxODAuNTMyIDEwLjc3OTQgMTc0LjA2NCAxMi44NzM0IDE2OS4yNDEgMTQuMzkzNEMxNjQuNDE3IDE1LjkxNDQgMTU5LjY5MiAxNy43NDk0IDE1OC43NDEgMTguNDcyNEMxNTcuNzg5IDE5LjE5NDQgMTU2LjQ2MSAxOS44MDA0IDE1NS43ODkgMTkuODE3NEMxNTQuNjg0IDE5Ljg0NjQgMTQwLjA2NSAyNi40MTA0IDEzMS42NTQgMzAuNjU1NEMxMjkuODA3IDMxLjU4NzQgMTI3LjMzMiAzMy4zNTQ0IDEyNi4xNTQgMzQuNTgyNEMxMjQuOTc1IDM1LjgxMDQgMTIzLjI1OCAzNi44MjI0IDEyMi4zMzggMzYuODMyNEMxMjEuNDE3IDM2Ljg0MTQgMTE5LjM5MiAzNy45MTM0IDExNy44MzggMzkuMjEyNEMxMTYuMjgzIDQwLjUxMjQgMTEzLjIxMSA0Mi40OTM0IDExMS4wMTEgNDMuNjE0NEMxMDguODExIDQ0LjczNTQgMTA0Ljg3OSA0Ny42MDk0IDEwMi4yNzQgNTAuMDAwNEM5OS42NjggNTIuMzkyNCA5NS4wOTUgNTYuMDc4NCA5Mi4xMTIgNTguMTkyNEM4NS4wMTIgNjMuMjIxNCA1OS4wMzUgODkuNjc1NCA1My42NiA5Ny4zNDk0QzUxLjM0OSAxMDAuNjQ5IDQ4LjAwNyAxMDUuMiA0Ni4yMzQgMTA3LjQ2MkM0NC40NjEgMTA5LjcyNSA0Mi4yMjIgMTEyLjg3NSA0MS4yNTggMTE0LjQ2MkM0MC4yOTQgMTE2LjA1IDM3LjY4MiAxMjAuMjc0IDM1LjQ1MyAxMjMuODQ5QzMyLjA1OSAxMjkuMjkyIDI1LjYxMyAxNDEuODI5IDE4LjA3OSAxNTcuNjRDMTcuMjE3IDE1OS40NSAxNi41MTEgMTYyLjQ3MiAxNi41MTEgMTY0LjM1NUMxNi41MTEgMTY2LjY0IDE1LjkwNyAxNjguMTAyIDE0LjY5NCAxNjguNzUxQzEzLjY5NCAxNjkuMjg2IDEyLjM2OCAxNzEuNjY0IDExLjc0NyAxNzQuMDM2QzkuMDk2IDE4NC4xNiA3LjM0NiAxOTAuNzc5IDUuNTgzIDE5Ny4zNDlDLTAuNTA3OTk4IDIyMC4wNDQgMC4wMTEwMDI5IDE2NS43MzMgMC4wMTEwMDI5IDc4MC4zNDlDMC4wMTEwMDI5IDEzMDguNDkgMC4xMDIwMDMgMTMzNy41OCAxLjc2MSAxMzQxLjczQzIuNzI0IDEzNDQuMTMgMy41MTEgMTM0Ny4xOSAzLjUxMSAxMzQ4LjUyQzMuNTExIDEzNDkuODUgNC42MzYgMTM1Mi4wNyA2LjAxMSAxMzUzLjQ0QzcuMzg2IDEzNTQuODIgOC41MTEgMTM1Ni45MSA4LjUxMSAxMzU4LjA5QzguNTExIDEzNjUuMjEgMzEuODA1IDEzOTIuMTcgNDMuNDQ2IDEzOTguNTJDNDYuMyAxNDAwLjA4IDUwLjUwMyAxNDAyLjM2IDUyLjc4NSAxNDAzLjZDNTUuMDY3IDE0MDQuODQgNTcuOTgyIDE0MDUuODUgNTkuMjYzIDE0MDUuODVDNjAuNTQzIDE0MDUuODUgNjMuNDg1IDE0MDYuODYgNjUuODAxIDE0MDguMUM3Ni40OTMgMTQxMy44MSAxMjcuNjE1IDE0MTAuNTEgMTMzLjY3MSAxNDAzLjcxQzEzNC41ODQgMTQwMi42OSAxMzYuMjUgMTQwMS44NSAxMzcuMzczIDE0MDEuODVDMTQyLjYwMyAxNDAxLjg1IDE2Ny42MTQgMTM4MC4zIDE3My45MjkgMTM3MC4zNUMxODAuMTIyIDEzNjAuNTkgMTg1LjgxIDEzNDguMSAxODUuMTY2IDEzNDUuNjZDMTg0LjcyMSAxMzQzLjk4IDE4NS4xNjIgMTM0Mi44OSAxODYuNzgzIDEzNDEuNjZDMTg5LjAxMSAxMzM5Ljk2IDE4OS4wMTEgMTMzOS45NiAxODkuNTExIDgwMy42NTZDMTg5Ljk4NSAyOTUuNTcxIDE5MC4xMDMgMjY3LjE1MyAxOTEuNzYxIDI2My42MzFDMTkyLjcyMyAyNjEuNTg2IDE5My41MTEgMjU3Ljg5IDE5My41MTEgMjU1LjQxNkMxOTMuNTExIDI1Mi4wMzQgMTkzLjk3OCAyNTAuNjY5IDE5NS4zOTYgMjQ5LjkxMUMxOTYuNDMzIDI0OS4zNTYgMTk3LjU1OSAyNDcuNzk0IDE5Ny44OTkgMjQ2LjQ0MUMxOTkuNjUxIDIzOS40NiAyMTYuMzAyIDIyMC43MzQgMjI0LjM1NSAyMTYuNjg4QzIyNi45MTYgMjE1LjQwMiAyMzAuMDg0IDIxMy41NjIgMjMxLjM5NiAyMTIuNTk5QzIzMi43MDggMjExLjYzNyAyMzQuOTcgMjEwLjg0OSAyMzYuNDIzIDIxMC44NDlDMjM3Ljg3NyAyMTAuODQ5IDI0MC4xNzkgMjEwLjA2MiAyNDEuNTM4IDIwOS4wOTlDMjQ4Ljk0OSAyMDMuODU0IDI5MC42OTYgMjA2Ljk2MiAyOTkuOTU3IDIxMy40NDlDMzAxLjA1NiAyMTQuMjE5IDMwMi42NDMgMjE0Ljg1MyAzMDMuNDg0IDIxNC44NThDMzA0LjMyNCAyMTQuODYzIDMwOS4zNTQgMjE3LjkwMSAzMTQuNjYzIDIyMS42MDhDMzIzLjU1NiAyMjcuODIgMzMwLjI0NCAyMzMuMzYzIDM1MS43NDkgMjUyLjM0OUMzNTYuMTEgMjU2LjE5OSAzNjQuMDg5IDI2Mi43MjQgMzY5LjQ4IDI2Ni44NDlDMzc0Ljg3MSAyNzAuOTc0IDM4MS40OTMgMjc2LjM3NCAzODQuMTk1IDI3OC44NDlDMzg4Ljg4OCAyODMuMTQ3IDQwOS4zOTMgMzAwLjg1MiA0MzMuMDExIDMyMS4wMDFDNDM5LjA2MSAzMjYuMTYyIDQ0Ni45MDYgMzMyLjYwNCA0NTAuNDQ1IDMzNS4zMTdDNDU2LjI4NCAzMzkuNzkzIDQ2MS44MjMgMzQ0LjQ4MiA0ODkuODc1IDM2OC42OTdDNDk0Ljc1IDM3Mi45MDYgNTAyLjA2MiAzNzguNzYyIDUwNi4xMjUgMzgxLjcxMUM1MTAuMTg3IDM4NC42NiA1MTMuNTExIDM4Ny40NDggNTEzLjUxMSAzODcuOTA2QzUxMy41MTEgMzg4LjM2NSA1MTcuNDQ5IDM5MS43NzggNTIyLjI2MSAzOTUuNDkxQzUyNy4wNzQgMzk5LjIwNCA1MzQuNzg4IDQwNS42NDEgNTM5LjQwNCA0MDkuNzk2QzU0NC4wMiA0MTMuOTUgNTUwLjU0NSA0MTkuNTYxIDU1My45MDQgNDIyLjI2NUM1NTcuMjYzIDQyNC45NjkgNTY0LjM1NCA0MzEuMDQ0IDU2OS42NjMgNDM1Ljc2NUM1NzQuOTcxIDQ0MC40ODYgNTgxLjM5NSA0NDUuODczIDU4My45MzkgNDQ3LjczNkM1ODYuNDgyIDQ0OS41OTggNTkxLjU4OSA0NTMuOTA2IDU5NS4yODcgNDU3LjMwOUM1OTguOTg1IDQ2MC43MTIgNjA2LjEwMyA0NjYuODM4IDYxMS4xMDUgNDcwLjkyM0M2MjYuOTY0IDQ4My44NzQgNjU2LjY4NSA1MDkuMDg0IDY5Ny4wNzkgNTQzLjg0OUM3MDUuNzA2IDU1MS4yNzQgNzE2LjcxNyA1NjAuNDk5IDcyMS41NDYgNTY0LjM0OUM3MjYuMzc2IDU2OC4xOTkgNzM5LjUyMiA1NzkuMzMxIDc1MC43NTggNTg5LjA4NkM3NjEuOTk1IDU5OC44NDEgNzczLjM5OSA2MDguNDY5IDc3Ni4xIDYxMC40ODFDNzc4LjgwMSA2MTIuNDkzIDc4My4yNjEgNjE2LjI4OCA3ODYuMDExIDYxOC45MTRDNzg4Ljc2MSA2MjEuNTQgNzk0LjAxMiA2MjYuMDg3IDc5Ny42ODEgNjI5LjAxOUM4MDUuMDEzIDYzNC44NzkgODMzLjA2NiA2NTguOTM0IDg0My40MzkgNjY4LjI1NUM4NDcuMDU0IDY3MS41MDQgODUyLjQ2MyA2NzUuNzM3IDg1NS40NTkgNjc3LjY2MkM4NTguNDU1IDY3OS41ODggODY0Ljc1NSA2ODQuODMzIDg2OS40NTkgNjg5LjMxOEM4NzguODY0IDY5OC4yODUgODk4LjEyOCA3MTQuNzE1IDkwNy44MTMgNzIyLjAyOUM5MTEuMjIyIDcyNC42MDQgOTE3LjYxMSA3MjkuODY0IDkyMi4wMTEgNzMzLjcxOEM5MjYuNDExIDczNy41NzMgOTM0LjA2MSA3NDQuMTE3IDkzOS4wMTEgNzQ4LjI2Qzk0My45NjEgNzUyLjQwMyA5NTIuNzM2IDc1OS44MzEgOTU4LjUxMSA3NjQuNzY1Qzk2NC4yODYgNzY5LjcgOTcwLjEzNiA3NzQuMzA0IDk3MS41MTEgNzc0Ljk5N0M5NzIuODg2IDc3NS42OTEgOTc1LjAyIDc3Ny4xNDEgOTc2LjI1MyA3NzguMjIxQzk3OC40OTYgNzgwLjE4MyA5NzguNDk2IDc4MC4xODMgMTA0NC41OCA3MTQuMjY2QzEwODAuOTMgNjc4LjAxMiAxMTExLjI5IDY0Ny4xNzEgMTExMi4wNSA2NDUuNzMxQzExMTMuNDEgNjQzLjEzNCAxMTEzLjMzIDY0My4wMzEgMTEwMS4yOCA2MzMuMjMxQzEwOTQuNTkgNjI3Ljc5NiAxMDg2LjE3IDYyMC42MjEgMTA4Mi41NyA2MTcuMjg3QzEwNzguOTYgNjEzLjk1NCAxMDczLjk5IDYwOS42OTkgMTA3MS41MSA2MDcuODMzQzEwNjkuMDQgNjA1Ljk2NiAxMDYyLjA2IDYwMC4xMzEgMTA1Ni4wMSA1OTQuODY2QzEwNDkuOTYgNTg5LjYgMTA0MS4wMSA1ODEuOTMgMTAzNi4xMyA1NzcuODJDMTAzMS4yNSA1NzMuNzExIDEwMjEuOCA1NjUuNzQgMTAxNS4xMyA1NjAuMTA2QzEwMDguNDYgNTU0LjQ3MiA5OTkuMjAzIDU0Ni44MjIgOTk0LjU0OCA1NDMuMTA2Qzk4OS44OTQgNTM5LjM5IDk4My44MTkgNTM0LjI3NyA5ODEuMDQ4IDUzMS43NDVDOTc4LjI3OCA1MjkuMjEzIDk2Ni41NjEgNTE5LjQwNCA5NTUuMDExIDUwOS45NDdDOTQzLjQ2MSA1MDAuNDkgOTMwLjg2MSA0ODkuODcgOTI3LjAxMSA0ODYuMzQ3QzkyMy4xNjEgNDgyLjgyNCA5MTcuNzYxIDQ3OC4yNzYgOTE1LjAxMSA0NzYuMjQxQzkxMi4yNjEgNDc0LjIwNiA5MDYuNjM2IDQ2OS41NDIgOTAyLjUxMSA0NjUuODc2Qzg5OC4zODYgNDYyLjIxIDg5MS4xODYgNDU2LjEyOCA4ODYuNTExIDQ1Mi4zNjFDODgxLjgzNiA0NDguNTkzIDg3NS43MjYgNDQzLjQ1IDg3Mi45MzQgNDQwLjkzQzg3MC4xNDEgNDM4LjQxIDg2NS41OTIgNDM0LjU0OSA4NjIuODI1IDQzMi4zNDlDODYwLjA1NyA0MzAuMTQ5IDg1NC42NTQgNDI1LjY0OSA4NTAuODE3IDQyMi4zNDlDODQ2Ljk4IDQxOS4wNDkgODQxLjIxMyA0MTQuNTQ5IDgzOC4wMDEgNDEyLjM0OUM4MzQuNzg4IDQxMC4xNDkgODMwLjU1MSA0MDYuNTk2IDgyOC41ODUgNDA0LjQ1M0M4MjYuNjIgNDAyLjMxMSA4MTkuODM2IDM5Ni4zMzkgODEzLjUxMSAzOTEuMTgzQzgwMi43MzEgMzgyLjM5NSA3ODkuOTU1IDM3MS43MDYgNzY4Ljc1MiAzNTMuNzM2Qzc2My44MTIgMzQ5LjU0OSA3NTcuNjg2IDM0NC42OSA3NTUuMTQgMzQyLjkzOEM3NTIuNTk0IDM0MS4xODYgNzUwLjUxMSAzMzkuMzkyIDc1MC41MTEgMzM4Ljk1Qzc1MC41MTEgMzM4LjA4NyA3MjYuNDkgMzE3LjUwOCA3MTMuMDQgMzA2Ljg0OUM3MDguNTI5IDMwMy4yNzQgNzAwLjYwMiAyOTYuNDk0IDY5NS40MjUgMjkxLjc4M0M2OTAuMjQ3IDI4Ny4wNzEgNjgzLjA4NiAyODEuMDA1IDY3OS41MTEgMjc4LjMwMUM2NzUuOTM2IDI3NS41OTggNjcwLjI2NiAyNzAuOTAzIDY2Ni45MTEgMjY3Ljg2N0M2NjMuNTU2IDI2NC44MzIgNjU0LjU3NiAyNTcuMTc0IDY0Ni45NTcgMjUwLjg0OUM2MzkuMzM3IDI0NC41MjQgNjI5LjAzMiAyMzUuODcxIDYyNC4wNTcgMjMxLjYxOUM2MTkuMDgyIDIyNy4zNjggNjEwLjczNiAyMjAuNDM1IDYwNS41MTEgMjE2LjIxM0M2MDAuMjg2IDIxMS45OTEgNTkzLjk4NiAyMDYuNjQyIDU5MS41MTEgMjA0LjMyN0M1ODkuMDM2IDIwMi4wMTIgNTgzLjg2MSAxOTcuNzI1IDU4MC4wMTEgMTk0LjgwMUM1NzYuMTYxIDE5MS44NzcgNTY5LjE4NiAxODYuMDUzIDU2NC41MTEgMTgxLjg1OEM1NTkuODM2IDE3Ny42NjMgNTUzLjk4NiAxNzIuNzA2IDU1MS41MTEgMTcwLjg0MkM1NDkuMDM2IDE2OC45NzggNTQzLjQxMSAxNjQuMjUyIDUzOS4wMTEgMTYwLjMzOUM1MzQuNjExIDE1Ni40MjcgNTI4Ljk2OCAxNTEuNjc5IDUyNi40NzEgMTQ5Ljc4OEM1MjAuMDI4IDE0NC45MDggNTAxLjU0NyAxMjkuNjA3IDQ5Mi4wNjEgMTIxLjNDNDg3LjYzMyAxMTcuNDIyIDQ4MS45NjMgMTEyLjg1IDQ3OS40NiAxMTEuMTM4QzQ3Ni45NTYgMTA5LjQyNyA0NzEuOTk2IDEwNS4zODcgNDY4LjQzNiAxMDIuMTYxQzQ2NC44NzYgOTguOTM1NCA0NTguNTk5IDkzLjYzNTQgNDU0LjQ4NyA5MC4zODI0QzQ1MC4zNzUgODcuMTMwNCA0NDQuNzYxIDgyLjQ2ODQgNDQyLjAxMSA4MC4wMjI0QzQzOS4yNjEgNzcuNTc1NCA0MzUuNDM2IDc0LjU3MTQgNDMzLjUxMSA3My4zNDY0QzQzMS41ODYgNzIuMTIxNCA0MjUuNzM2IDY3LjMzOTQgNDIwLjUxMSA2Mi43MTk0QzQxNS4yODYgNTguMTAwNCA0MDguNTM2IDUyLjY0NjQgNDA1LjUxMSA1MC41OTk0QzQwMi40ODYgNDguNTUyNCAzOTkuMTExIDQ2LjI1NTQgMzk4LjAxMSA0NS40OTU0QzM4OS45NzYgMzkuOTQyNCAzODQuNDk2IDM2Ljg0OTQgMzgyLjY5MyAzNi44NDk0QzM4MS41MzEgMzYuODQ5NCAzODAuMSAzNS45NDk0IDM3OS41MTEgMzQuODQ5NEMzNzguOTE1IDMzLjczNTQgMzc3LjQxNyAzMi44NDk0IDM3Ni4xMzEgMzIuODQ5NEMzNzQuODYgMzIuODQ5NCAzNzMuMDQ3IDMxLjk5NDQgMzcyLjEwMSAzMC45NDg0QzM3MS4xNTQgMjkuOTAyNCAzNjguODM1IDI4Ljc1NzQgMzY2Ljk0NiAyOC40MDM0QzM2NS4wNTcgMjguMDQ4NCAzNjMuNTExIDI3LjM0MjQgMzYzLjUxMSAyNi44MzM0QzM2My41MTEgMjUuNzUyNCAzNTQuMzc1IDIxLjMwNTQgMzUwLjAxMSAyMC4yNjI0QzM0OC4zNjEgMTkuODY3NCAzNDUuOTM4IDE4LjcxMzQgMzQ0LjYyNiAxNy42OTc0QzM0My4zMTQgMTYuNjgwNCAzNDEuMTU5IDE1Ljg0OTQgMzM5LjgzNiAxNS44NDk0QzMzOC41MTQgMTUuODQ5NCAzMzUuNjY3IDE0Ljk0OTQgMzMzLjUxMSAxMy44NDk0QzMzMS4zNTUgMTIuNzQ5NCAzMjguMzM1IDExLjgzOTQgMzI2LjgwMSAxMS44Mjc0QzMyNS4yNjYgMTEuODE1NCAzMjIuMDQ5IDEwLjkxNTQgMzE5LjY1MiA5LjgyNzM5QzMxNy4yNTQgOC43MzkzOSAzMTMuNTQ0IDcuODQ5MzkgMzExLjQwNiA3Ljg0OTM5QzMwOS4yNjggNy44NDkzOSAzMDQuOTMgNi45ODczOSAzMDEuNzY1IDUuOTMzMzlDMjk4LjYgNC44NzkzOSAyOTIuMTg3IDMuNzEzMzkgMjg3LjUxMyAzLjM0MjM5QzI4Mi44MzkgMi45NzIzOSAyNzUuNDE0IDIuMDM1MzkgMjcxLjAxMyAxLjI2MDM5QzI2MS4yMjIgLTAuNDYyNjE1IDI0MS4xMzcgLTAuNDA5NjEzIDIzMy4wMTggMS4zNjEzOVpNMjA3OC4wMSAzMy41MDU0QzIwNzYuMzYgMzMuNzAyNCAyMDcxLjY0IDM0LjMwNTQgMjA2Ny41MSAzNC44NDY0QzIwNjMuMzkgMzUuMzg3NCAyMDUzLjI0IDM2LjI3MzQgMjA0NC45NiAzNi44MTQ0QzIwMzYuNjMgMzcuMzU4NCAyMDI3Ljk4IDM4LjQ3ODQgMjAyNS41OCAzOS4zMjM0QzIwMjMuMjEgNDAuMTYyNCAyMDE3Ljk1IDQwLjg0OTQgMjAxMy45IDQwLjg0OTRDMjAwOC45NSA0MC44NDk0IDIwMDQuOCA0MS41MDY0IDIwMDEuMjcgNDIuODQ4NEMxOTk4LjM4IDQzLjk0ODQgMTk5NC4xIDQ0Ljg0ODQgMTk5MS43NyA0NC44NDg0QzE5ODkuNDMgNDQuODQ5NCAxOTg0LjkzIDQ1LjcxNzQgMTk4MS43NyA0Ni43Nzg0QzE5NzguNiA0Ny44Mzk0IDE5NzMuNTQgNDkuMDE2NCAxOTcwLjUxIDQ5LjM5NTRDMTk2Ny40OSA0OS43NzQ0IDE5NjMuODQgNTAuNjgxNCAxOTYyLjQyIDUxLjQxMTRDMTk2MC45OSA1Mi4xNDE0IDE5NTcuMzkgNTMuMDYxNCAxOTU0LjQyIDUzLjQ1NTRDMTk1MS40NCA1My44NDk0IDE5NDcuMjEgNTQuOTg5NCAxOTQ1LjAxIDU1Ljk4ODRDMTk0Mi44MSA1Ni45ODg0IDE5MzkuNjYgNTcuODE3NCAxOTM4LjAxIDU3LjgzMTRDMTkzNi4zNiA1Ny44NDU0IDE5MzMuNTQgNTguNzU1NCAxOTMxLjc0IDU5Ljg1MzRDMTkyOS45NCA2MC45NTE0IDE5MjcuMTYgNjEuODQ5NCAxOTI1LjU3IDYxLjg0OTRDMTkyMy45OCA2MS44NDk0IDE5MjAuNTggNjIuNzQ5NCAxOTE4LjAxIDYzLjg0OTRDMTkxNS40NCA2NC45NDk0IDE5MTIuNDIgNjUuODQ5NCAxOTExLjMgNjUuODQ5NEMxOTEwLjE3IDY1Ljg0OTQgMTkwNy44NCA2Ni42OTQ0IDE5MDYuMTMgNjcuNzI3NEMxOTA0LjQxIDY4Ljc2MDQgMTkwMS40MSA2OS44ODk0IDE4OTkuNDUgNzAuMjM2NEMxODk3LjUgNzAuNTgzNCAxODk0LjE0IDcxLjc2MzQgMTg5MS45OSA3Mi44NTg0QzE4ODkuODUgNzMuOTUzNCAxODg3LjUxIDc0Ljg0OTQgMTg4Ni44IDc0Ljg0OTRDMTg4Ni4wOSA3NC44NDk0IDE4ODMuODIgNzUuNzQ5NCAxODgxLjc3IDc2Ljg0OTRDMTg3OS43MiA3Ny45NDk0IDE4NzcuNDcgNzguODQ5NCAxODc2Ljc3IDc4Ljg0OTRDMTg3Ni4wNyA3OC44NDk0IDE4NzMuODIgNzkuNzQ5NCAxODcxLjc3IDgwLjg0OTRDMTg2OS43MiA4MS45NDk0IDE4NjcuMjMgODIuODQ5NCAxODY2LjI0IDgyLjg0OTRDMTg2NS4yNSA4Mi44NDk0IDE4NjMuMjQgODMuNjM2NCAxODYxLjc3IDg0LjU5ODRDMTg1OS4xNiA4Ni4zMDk0IDE4NTcuNjkgODYuOTQ3NCAxODQ4LjUxIDkwLjM0MDRDMTg0Ni4wNCA5MS4yNTU0IDE4NDMuMyA5Mi42NDQ0IDE4NDIuNDMgOTMuNDI2NEMxODQxLjU2IDk0LjIwOTQgMTg0MC4zNSA5NC44NDk0IDE4MzkuNzMgOTQuODQ5NEMxODM5LjEyIDk0Ljg0OTQgMTgzNi41IDk1Ljk3NDQgMTgzMy45MiA5Ny4zNDk0QzE4MzEuMzMgOTguNzI0NCAxODI4LjU5IDk5Ljg0OTQgMTgyNy44MyA5OS44NDk0QzE4MjcuMDcgOTkuODQ5NCAxODI2LjE5IDEwMC41MTIgMTgyNS44OCAxMDEuMzIyQzE4MjUuNTcgMTAyLjEzMiAxODIzLjc3IDEwMy4wODQgMTgyMS44OSAxMDMuNDM4QzE4MjAgMTAzLjc5MiAxODE4IDEwNC45MjkgMTgxNy40NSAxMDUuOTY1QzE4MTYuODMgMTA3LjEyNCAxODE1LjM2IDEwNy44NDkgMTgxMy42MyAxMDcuODQ5QzE4MTIuMDggMTA3Ljg0OSAxODEwLjAxIDEwOC43NDkgMTgwOS4wMSAxMDkuODQ5QzE4MDguMDIgMTEwLjk0OSAxODA2LjM0IDExMS44NDkgMTgwNS4yOSAxMTEuODQ5QzE4MDQuMjQgMTExLjg0OSAxODAxLjk0IDExMi45MjMgMTgwMC4xOSAxMTQuMjM1QzE3OTguNDQgMTE1LjU0NyAxNzk1LjIxIDExNy41OTQgMTc5My4wMSAxMTguNzg0QzE3ODUuMzQgMTIyLjkzMSAxNzgyLjk2IDEyNC4zNjkgMTc3NC42OCAxMjkuODQxQzE3NzAuMDkgMTMyLjg3MSAxNzY0LjkyIDEzNi4yMiAxNzYzLjE4IDEzNy4yODRDMTc1Mi42MiAxNDMuNzM4IDE3NDIuOSAxNTAuMzI1IDE3NDIuMjEgMTUxLjUwM0MxNzQxLjc2IDE1Mi4yNTQgMTczOS45NSAxNTMuNDczIDE3MzguMTggMTU0LjIxM0MxNzM2LjQxIDE1NC45NTIgMTczMi4yOCAxNTcuNzg0IDE3MjguOTkgMTYwLjUwNUMxNzI1LjcgMTYzLjIyNyAxNzIwLjc2IDE2Ni45ODcgMTcxOC4wMSAxNjguODZDMTcxNS4yNiAxNzAuNzMzIDE3MTAuOTkgMTc0LjExOSAxNzA4LjUxIDE3Ni4zODVDMTcwNi4wNCAxNzguNjUgMTcwMS44NiAxODIuMTIxIDE2OTkuMjIgMTg0LjA5N0MxNjk0LjM0IDE4Ny43NTcgMTY3My45MSAyMDUuNTA4IDE2NTQuMzMgMjIzLjEwOUMxNjQ4LjM1IDIyOC40NzggMTY0MC4yMSAyMzUuMjgxIDE2MzYuMjQgMjM4LjIyOUMxNjMxLjg2IDI0MS40NzQgMTUyNi40NyAzNDYuMjc3IDEzNjkuMDEgNTAzLjk2OEMxMTIwLjM0IDc1Mi45OTYgMTA5Mi4zMSA3ODAuNzUyIDEwNTQuMjIgODE1LjY1OEMxMDQ1LjAzIDgyNC4wNzcgMTAzNy41MSA4MzEuNDEgMTAzNy41MSA4MzEuOTUzQzEwMzcuNTEgODM2LjIwNCAxMDczLjI5IDg2Ni45MjcgMTA4MC4wMSA4NjguNDQxQzEwODEuNjYgODY4LjgxMyAxMDgzLjYgODY5Ljk1NyAxMDg0LjMyIDg3MC45ODNDMTA4NS4wNCA4NzIuMDA5IDEwODYuNDEgODcyLjg0OSAxMDg3LjM3IDg3Mi44NDlDMTA4OC4zNCA4NzIuODQ5IDEwOTAuNjUgODczLjk3NCAxMDkyLjUxIDg3NS4zNDlDMTA5NC4zNyA4NzYuNzI0IDEwOTYuNTUgODc3Ljg0OSAxMDk3LjM0IDg3Ny44NDlDMTA5OC4xMyA4NzcuODQ5IDExMDAuMyA4NzguNzk0IDExMDIuMTcgODc5Ljk1QzExMDQuMzggODgxLjMxNSAxMTA2LjQyIDg4MS44MzggMTEwNy45OCA4ODEuNDQ1QzExMDkuNzMgODgxLjAwNiAxMTExLjE0IDg4MS41MyAxMTEzLjEgODgzLjM0NEMxMTE0Ljk5IDg4NS4wOTcgMTExNi45NCA4ODUuODQ5IDExMTkuNTcgODg1Ljg0OUMxMTIxLjY1IDg4NS44NDkgMTEyNS4yOSA4ODYuNjgzIDExMjcuNjggODg3LjcwMkMxMTMyLjMyIDg4OS42ODggMTE3Mi4wOCA4OTEuODQ5IDExNzQuNjYgODkwLjI1NUMxMTc1LjMzIDg4OS44NDEgMTE4MC43IDg4OS42MTMgMTE4Ni41OSA4ODkuNzQ5QzExOTYuNzkgODg5Ljk4NSAxMTk3LjM3IDg4OS44ODggMTE5OC45MiA4ODcuNjczQzEyMDAuMjkgODg1LjcxNSAxMjAxLjQzIDg4NS4zNDkgMTIwNi4xMSA4ODUuMzQ5QzEyMTAuMDQgODg1LjM0OSAxMjEyLjAxIDg4NC44ODIgMTIxMi44NCA4ODMuNzU1QzEyMTMuNDggODgyLjg3OSAxMjE1LjgxIDg4MS44MzcgMTIxOC4wMSA4ODEuNDQxQzEyMjEuNzggODgwLjc2IDEyMjkuMiA4NzcuODU2IDEyMzIuNTEgODc1Ljc1OEMxMjMzLjM0IDg3NS4yMzYgMTIzNS4zNiA4NzQuMTgyIDEyMzcuMDEgODczLjQxNUMxMjQxLjkgODcxLjE0NSAxMjUyLjUxIDg2NC42NjUgMTI2MC4wMSA4NTkuMzczQzEyNjQuNjIgODU2LjExOSAxMzI0LjkgNzk2LjY4MSAxNDM2LjUxIDY4NS4zMzVDMTc4Mi4xNiAzNDAuNTA0IDE3ODUuNTEgMzM3LjIzOCAxODEzLjM1IDMxOC4xNTZDMTgxNS45MSAzMTYuMzk5IDE4MTkuMzYgMzEzLjg4OCAxODIxLjAxIDMxMi41NzZDMTgyMi42NiAzMTEuMjYzIDE4MjcuMjcgMzA4LjA5NiAxODMxLjI2IDMwNS41MzlDMTgzNS4yNSAzMDIuOTgyIDE4MzguNTEgMzAwLjUxNyAxODM4LjUxIDMwMC4wNjJDMTgzOC41MSAyOTkuNjA2IDE4NDAuMjkgMjk4LjQ1IDE4NDIuNDYgMjk3LjQ5M0MxODQ0LjYzIDI5Ni41MzUgMTg0Ny44MiAyOTQuNDI0IDE4NDkuNTYgMjkyLjhDMTg1MS4zIDI5MS4xNzcgMTg1My40MyAyODkuODQ5IDE4NTQuMjkgMjg5Ljg0OUMxODU1LjE1IDI4OS44NDkgMTg1Ni41OCAyODkuMTg5IDE4NTcuNDcgMjg4LjM4M0MxODU5LjMgMjg2LjczNSAxODcwLjE4IDI4MC41OTggMTg3NS41MSAyNzguMjE1QzE4NzcuNDQgMjc3LjM1NCAxODc5LjY5IDI3Ni4wNzMgMTg4MC41MSAyNzUuMzY4QzE4ODEuMzQgMjc0LjY2MyAxODgzLjA3IDI3My43NjMgMTg4NC4zNiAyNzMuMzY5QzE4ODUuNjUgMjcyLjk3NCAxODg3LjU2IDI3MS43OTYgMTg4OC42MSAyNzAuNzVDMTg4OS42NSAyNjkuNzA1IDE4OTEuNTMgMjY4Ljg0OSAxODkyLjc3IDI2OC44NDlDMTg5NC4wMSAyNjguODQ5IDE4OTUuNTkgMjY3Ljk0OSAxODk2LjI4IDI2Ni44NDlDMTg5Ny4wNyAyNjUuNTc1IDE4OTguNjEgMjY0Ljg0OSAxOTAwLjUxIDI2NC44NDlDMTkwMi40MSAyNjQuODQ5IDE5MDMuOTUgMjY0LjEyMyAxOTA0Ljc0IDI2Mi44NDlDMTkwNS40NSAyNjEuNzE1IDE5MDcuMDggMjYwLjg0NyAxOTA4LjUgMjYwLjg0NUMxOTA5Ljg4IDI2MC44NDMgMTkxMi40IDI1OS45OTUgMTkxNC4wOSAyNTguOTYxQzE5MTUuNzkgMjU3LjkyNyAxOTE4LjU3IDI1Ni43NzUgMTkyMC4yOCAyNTYuNDAxQzE5MjEuOTggMjU2LjAyNyAxOTIzLjkgMjU1LjA4NiAxOTI0LjU0IDI1NC4zMTFDMTkyNS4xOSAyNTMuNTM2IDE5MjcuMzUgMjUyLjY0NCAxOTI5LjM2IDI1Mi4zMjlDMTkzMS4zNyAyNTIuMDE0IDE5MzQuMzYgMjUxLjE0NiAxOTM2LjAxIDI1MC40QzE5MzkuNDQgMjQ4Ljg1MSAxOTQ2Ljg3IDI0Ni4zMDMgMTk1My42NCAyNDQuMzU2QzE5NTYuMTkgMjQzLjYyMyAxOTU5LjY1IDI0Mi4zMSAxOTYxLjM0IDI0MS40MzdDMTk2My4wMyAyNDAuNTYzIDE5NjUuMzUgMjM5Ljg0OSAxOTY2LjUgMjM5Ljg0OUMxOTY3LjY1IDIzOS44NDkgMTk3MC4zNSAyMzguOTQ5IDE5NzIuNTEgMjM3Ljg0OUMxOTc0LjY3IDIzNi43NDkgMTk3OC4xNiAyMzUuODQ5IDE5ODAuMjggMjM1Ljg0OUMxOTgyLjQyIDIzNS44NDkgMTk4Ni40NCAyMzQuNjkgMTk4OS4zNyAyMzMuMjM0QzE5OTMuMTIgMjMxLjM2MiAxOTk1LjQ3IDIzMC43OTIgMTk5Ny42NSAyMzEuMjI2QzE5OTkuNTggMjMxLjYxNCAyMDAyLjM2IDIzMS4xMzkgMjAwNS4zNCAyMjkuOTEyQzIwMDcuOTEgMjI4Ljg1NiAyMDEyLjYzIDIyNy42OTkgMjAxNS44MyAyMjcuMzRDMjAxOS4wMyAyMjYuOTgxIDIwMjMuMDggMjI2LjA5NCAyMDI0LjgzIDIyNS4zN0MyMDI2LjU4IDIyNC42NDUgMjAzMy42NCAyMjMuNTQzIDIwNDAuNTEgMjIyLjkyMUMyMDQ3LjM5IDIyMi4yOTkgMjA1NC44MSAyMjEuMjQxIDIwNTcuMDEgMjIwLjU3QzIwNjMuNSAyMTguNTg5IDIxNTguNTUgMjE5LjIzNiAyMTY0LjM5IDIyMS4zQzIxNjYuOTggMjIyLjIxOCAyMTcyLjExIDIyMi44NDkgMjE3Ni45OCAyMjIuODQ5QzIxODIuNDYgMjIyLjg0OSAyMTg3LjA1IDIyMy40ODQgMjE5MC43NSAyMjQuNzU4QzIxOTMuOCAyMjUuODA4IDIxOTkuMzggMjI2Ljk3OSAyMjAzLjE1IDIyNy4zNkMyMjA2LjkzIDIyNy43NDEgMjIxMS4zNiAyMjguNzExIDIyMTMuMDEgMjI5LjUxNUMyMjE0LjY2IDIzMC4zMTkgMjIxOC4yNiAyMzEuMjM3IDIyMjEuMDEgMjMxLjU1NEMyMjIzLjc2IDIzMS44NzIgMjIyNy42OCAyMzIuOTY4IDIyMjkuNzIgMjMzLjk5QzIyMzEuNzYgMjM1LjAxMyAyMjM1LjA0IDIzNS44NDkgMjIzNy4wMSAyMzUuODQ5QzIyMzguOTggMjM1Ljg0OSAyMjQyLjM1IDIzNi43NDkgMjI0NC41MSAyMzcuODQ5QzIyNDYuNjcgMjM4Ljk0OSAyMjQ5LjQ2IDIzOS44NTEgMjI1MC43MiAyMzkuODUzQzIyNTEuOTggMjM5Ljg1NSAyMjU0LjQ4IDI0MC43NTUgMjI1Ni4yOCAyNDEuODUzQzIyNTguMDkgMjQyLjk1MSAyMjYwLjc5IDI0My44NTEgMjI2Mi4yOCAyNDMuODU0QzIyNjMuNzggMjQzLjg1NyAyMjY2LjgxIDI0NC45NjggMjI2OS4wMSAyNDYuMzIzQzIyNzEuMjEgMjQ3LjY3OCAyMjc0LjM5IDI0OC44MDEgMjI3Ni4wNyAyNDguODE4QzIyNzcuNzUgMjQ4LjgzNSAyMjgwIDI0OS41MSAyMjgxLjA3IDI1MC4zMTdDMjI4Mi4xNCAyNTEuMTI1IDIyODMuNyAyNTEuOCAyMjg0LjU1IDI1MS44MTdDMjI4NS40IDI1MS44MzUgMjI4Ny44NSAyNTIuNzQ1IDIyODkuOTkgMjUzLjg0QzIyOTIuMTQgMjU0LjkzNSAyMjk1LjM1IDI1Ni4xMDQgMjI5Ny4xNCAyNTYuNDM4QzIyOTguOTIgMjU2Ljc3MiAyMzAwLjU5IDI1Ny42MiAyMzAwLjg2IDI1OC4zMjFDMjMwMS4xMyAyNTkuMDIzIDIzMDIuOSAyNTkuODg3IDIzMDQuNzkgMjYwLjI0MkMyMzA2LjY5IDI2MC41OTcgMjMwOS4wNCAyNjEuNzc5IDIzMTAuMDMgMjYyLjg2OUMyMzExLjAxIDI2My45NTggMjMxMi44NSAyNjQuODQ5IDIzMTQuMTEgMjY0Ljg0OUMyMzE1LjM2IDI2NC44NDkgMjMxNi42NiAyNjUuMjg3IDIzMTYuOTkgMjY1LjgyMUMyMzE3LjMyIDI2Ni4zNTYgMjMyMS4yOSAyNjguNjA1IDIzMjUuOCAyNzAuODE5QzIzMzAuMzIgMjczLjAzMyAyMzM0LjY5IDI3NS4yOTYgMjMzNS41MSAyNzUuODQ3QzIzMzYuMzQgMjc2LjM5OSAyMzM4LjE0IDI3Ny4zMjMgMjMzOS41MSAyNzcuOTAxQzIzNDAuODkgMjc4LjQ3OSAyMzQzLjY0IDI3OS45NDEgMjM0NS42MiAyODEuMTVDMjM0Ny42MSAyODIuMzYgMjM1MS40MyAyODQuNjQzIDIzNTQuMTIgMjg2LjIyNUMyMzU2LjgxIDI4Ny44MDYgMjM2MC4xNCAyODkuOTQyIDIzNjEuNTEgMjkwLjk3QzIzNjIuODkgMjkxLjk5OSAyMzY1LjY5IDI5My43NDUgMjM2Ny43MyAyOTQuODUxQzIzNjkuNzggMjk1Ljk1NyAyMzcyLjkzIDI5OC4xMjMgMjM3NC43MyAyOTkuNjY1QzIzNzYuNTQgMzAxLjIwNyAyMzc5Ljc0IDMwMy40NjYgMjM4MS44NiAzMDQuNjg1QzIzODMuOTggMzA1LjkwNCAyMzg3LjgxIDMwOC42MTkgMjM5MC4zNiAzMTAuNzE4QzIzOTIuOTIgMzEyLjgxNyAyMzk2LjQ0IDMxNS4zOTMgMjM5OC4xOSAzMTYuNDQyQzI0MDYuNDMgMzIxLjM4OCAyNDI5LjIzIDM0MS44ODUgMjQ1MS4xIDM2My45OTRDMjQ4MC4zNyAzOTMuNTc4IDI0OTEuMjcgNDA2LjYzNCAyNTA5LjQ0IDQzMy44NDlDMjUxMy4yOSA0MzkuNjI0IDI1MTcuMzggNDQ1LjY5OSAyNTE4LjUyIDQ0Ny4zNDlDMjUyMC45OSA0NTAuOTEyIDI1MjcuMzIgNDYxLjUxNSAyNTI4LjY2IDQ2NC4zNDlDMjUyOS4xOSA0NjUuNDQ5IDI1MzAuNjggNDY4LjE0OSAyNTMxLjk5IDQ3MC4zNDlDMjUzNi41OCA0NzguMDU5IDI1NDkuNTEgNTAzLjkyNSAyNTQ5LjUxIDUwNS4zOUMyNTQ5LjUxIDUwNi4yMDMgMjU1MC40MSA1MDcuNjM5IDI1NTEuNTEgNTA4LjU4MUMyNTUyLjYxIDUwOS41MjMgMjU1My41MSA1MTEuNTIgMjU1My41MSA1MTMuMDE4QzI1NTMuNTEgNTE0LjUxNyAyNTU0LjY0IDUxNy44NTkgMjU1Ni4wMSA1MjAuNDQ1QzI1NTcuMzkgNTIzLjAzMSAyNTU4LjUxIDUyNS43MzkgMjU1OC41MSA1MjYuNDYzQzI1NTguNTEgNTI3LjE4NiAyNTU5LjQ2IDUyOC4yODQgMjU2MC42MSA1MjguOTAzQzI1NjIuMjUgNTI5Ljc4MiAyNTYyLjYxIDUzMC43MTUgMjU2Mi4yNSA1MzMuMTg4QzI1NjEuOTggNTM1LjAyOCAyNTYyLjUzIDUzOC4wMjEgMjU2My41OCA1NDAuMzQ5QzI1NjUuNzkgNTQ1LjI2OSAyNTY4LjI5IDU1Mi44NzEgMjU2OS42OCA1NTguODQ5QzI1NzAuMjYgNTYxLjMyNCAyNTcxLjU4IDU2NC4yNzggMjU3Mi42MiA1NjUuNDEzQzI1NzMuNzkgNTY2LjY4OCAyNTc0LjUyIDU2OC45ODQgMjU3NC41NCA1NzEuNDEzQzI1NzQuNTYgNTczLjU3OCAyNTc1LjQ1IDU3Ny44MjQgMjU3Ni41MSA1ODAuODQ5QzI1NzcuNTcgNTgzLjg3NCAyNTc4LjQ2IDU4Ny42MDQgMjU3OC40OCA1ODkuMTM5QzI1NzguNSA1OTAuNjczIDI1NzkuNDEgNTkzLjY5MyAyNTgwLjUxIDU5NS44NDlDMjU4MS42MSA1OTguMDA1IDI1ODIuNTEgNjAxLjU4NSAyNTgyLjUxIDYwMy44MDVDMjU4Mi41MSA2MDYuMDI1IDI1ODMuNCA2MTAuNDMgMjU4NC40OSA2MTMuNTk1QzI1ODUuNTggNjE2Ljc2IDI1ODYuOTEgNjI0LjMxMyAyNTg3LjQ0IDYzMC4zODFDMjU4Ny45NiA2MzYuNDQ4IDI1ODguOTggNjQyLjc0OCAyNTg5LjY5IDY0NC4zODFDMjU5Mi4zOCA2NTAuNTgxIDI1OTIuMSA3NjAuNTggMjU4OS4zNyA3NjguNjY1QzI1ODcuODQgNzczLjE4NCAyNTg3LjA1IDc3OC4xMiAyNTg2LjkxIDc4My45MDFDMjU4Ni43OSA3ODguOTAyIDI1ODYuMDYgNzkzLjk5MSAyNTg1LjE2IDc5Ni4xNTZDMjU4NC4zMSA3OTguMTkyIDI1ODMuMyA4MDIuNjY4IDI1ODIuOTMgODA2LjEwM0MyNTgyLjU2IDgwOS41MzkgMjU4MS40MSA4MTQuNTk5IDI1ODAuMzggODE3LjM0OUMyNTc5LjM1IDgyMC4wOTkgMjU3OC41MSA4MjMuOTQxIDI1NzguNTEgODI1Ljg4OEMyNTc4LjUxIDgyNy44MzQgMjU3Ny42MSA4MzEuMTkxIDI1NzYuNTEgODMzLjM0OUMyNTc1LjQxIDgzNS41MDcgMjU3NC41IDgzOS4wODkgMjU3NC40OSA4NDEuMzFDMjU3NC40OCA4NDMuNzcxIDI1NzMuNyA4NDYuMzI2IDI1NzIuNTEgODQ3Ljg0OUMyNTcxLjI4IDg0OS40MiAyNTcwLjU1IDg1MS45MjggMjU3MC41MyA4NTQuNTk5QzI1NzAuNTIgODU3LjQ5NCAyNTY5Ljg3IDg1OS40ODcgMjU2OC41MSA4NjAuODQ5QzI1NjcuMTYgODYyLjE5OSAyNTY2LjUxIDg2NC4xODIgMjU2Ni41MSA4NjYuOTU1QzI1NjYuNTEgODY5Ljg3NSAyNTY1Ljc5IDg3MS45MTggMjU2NC4wMSA4NzQuMDMxQzI1NjIuNDUgODc1Ljg4NyAyNTYxLjUxIDg3OC4yNDEgMjU2MS41MSA4ODAuMzAzQzI1NjEuNTEgODgyLjExOSAyNTYwLjg2IDg4NC4xNDUgMjU2MC4wNiA4ODQuODA3QzI1NTkuMjcgODg1LjQ2OCAyNTU4LjA5IDg4Ny42NiAyNTU3LjQ1IDg4OS42NzlDMjU1Ni44MSA4OTEuNjk3IDI1NTUuNjcgODk0LjMzMSAyNTU0LjkyIDg5NS41MzJDMjU1NC4xNyA4OTYuNzMyIDI1NTMuNDUgODk5LjIwNyAyNTUzLjMyIDkwMS4wMzJDMjU1My4yIDkwMi44NTYgMjU1Mi4yOSA5MDQuOTM3IDI1NTEuMyA5MDUuNjU2QzI1NTAuMjkgOTA2LjM5NCAyNTQ5LjUxIDkwOC4yMjcgMjU0OS41MSA5MDkuODcxQzI1NDkuNTEgOTExLjc1NSAyNTQ4LjgxIDkxMy4xNTUgMjU0Ny41MSA5MTMuODQ5QzI1NDYuNDEgOTE0LjQzOCAyNTQ1LjUxIDkxNS42OTEgMjU0NS41MSA5MTYuNjM0QzI1NDUuNSA5MTcuNTc3IDI1NDQuMzkgOTIwLjE0OSAyNTQzLjA0IDkyMi4zNDlDMjU0MS42OCA5MjQuNTQ5IDI1NDAuNTYgOTI2Ljk1MyAyNTQwLjU0IDkyNy42OTFDMjU0MC41MiA5MjguNDMgMjUzOS42MSA5MzAuMTc4IDI1MzguNTEgOTMxLjU3NkMyNTM3LjQxIDkzMi45NzUgMjUzNi41MSA5MzQuOTAzIDI1MzYuNTEgOTM1Ljg2MUMyNTM2LjUxIDkzNi44MiAyNTM1Ljg0IDkzOC4xNjQgMjUzNS4wMSA5MzguODQ5QzI1MzQuMTkgOTM5LjUzNCAyNTMzLjUxIDk0MS4xNTMgMjUzMy41MSA5NDIuNDQ4QzI1MzMuNTEgOTQzLjg1NiAyNTMyLjUxIDk0NS40NjEgMjUzMS4wMSA5NDYuNDQxQzI1MjkuNjQgOTQ3LjM0MiAyNTI4LjUxIDk0OC42IDI1MjguNTEgOTQ5LjIzN0MyNTI4LjUxIDk0OS44NzQgMjUyNi45OCA5NTIuNzI0IDI1MjUuMSA5NTUuNTcyQzI1MjMuMjMgOTU4LjQxOSAyNTIxLjM4IDk2Mi4xNTIgMjUyMS4wMSA5NjMuODY3QzI1MjAuNjMgOTY1LjU4MSAyNTE5LjY3IDk2Ny4yMzYgMjUxOC44NiA5NjcuNTQ1QzI1MTguMDYgOTY3Ljg1MyAyNTEzLjYgOTczLjc4NSAyNTA4Ljk2IDk4MC43MjdDMjQ5Ny40MSA5OTcuOTggMjQ5MS44MyAxMDA1LjgxIDI0ODguNTUgMTAwOS4zNUMyNDg3LjAyIDEwMTEgMjQ4My4zIDEwMTUuNzIgMjQ4MC4yOCAxMDE5Ljg1QzI0NzcuMjcgMTAyMy45NyAyNDY4LjE2IDEwMzMuODcgMjQ2MC4wMyAxMDQxLjg1QzI0NTEuOTEgMTA0OS44MiAyNDM5LjczIDEwNjEuODIgMjQzMi45NyAxMDY4LjVDMjQyNi4yIDEwNzUuMTggMjQxOC40OSAxMDgyLjEgMjQxNS44NCAxMDgzLjg3QzI0MTMuMTggMTA4NS42NCAyNDA5LjIxIDEwODguODUgMjQwNy4wMSAxMDkwLjk5QzI0MDIuNSAxMDk1LjM4IDIzOTMuOTEgMTEwMS42MyAyMzc4LjUxIDExMTEuNzJDMjM3Mi43NCAxMTE1LjUxIDIzNjYuNTEgMTEyMC4wMSAyMzY0LjY4IDExMjEuNzNDMjM2Mi44NCAxMTIzLjQ1IDIzNjAuNTIgMTEyNC44NSAyMzU5LjUxIDExMjQuODVDMjM1OC41MSAxMTI0Ljg1IDIzNTUuMjkgMTEyNi40MiAyMzUyLjM3IDExMjguMzVDMjM0OS40NSAxMTMwLjI3IDIzNDYuNTIgMTEzMS44NSAyMzQ1Ljg2IDExMzEuODVDMjM0NS4yIDExMzEuODUgMjM0My4zOSAxMTMyLjkxIDIzNDEuODQgMTEzNC4yMUMyMzQwLjI4IDExMzUuNTEgMjMzOCAxMTM2Ljg5IDIzMzYuNzYgMTEzNy4yOEMyMzM1LjUyIDExMzcuNjcgMjMzNC4wNCAxMTM4Ljg1IDIzMzMuNDggMTEzOS45MkMyMzMyLjgxIDExNDEuMTUgMjMzMS4zOCAxMTQxLjg1IDIzMjkuNTEgMTE0MS44NUMyMzI3LjU3IDExNDEuODUgMjMyNi4yMSAxMTQyLjU1IDIzMjUuNDggMTE0My45MUMyMzI0LjYgMTE0NS41NCAyMzIzLjc3IDExNDUuODQgMjMyMS40OSAxMTQ1LjM1QzIzMTkuMjQgMTE0NC44NSAyMzE4LjMzIDExNDUuMTcgMjMxNy4zMiAxMTQ2Ljc4QzIzMTYuNjEgMTE0Ny45MiAyMzE0Ljk5IDExNDguODUgMjMxMy43MiAxMTQ4Ljg1QzIzMTIuNDUgMTE0OC44NSAyMzA5Ljc0IDExNDkuNzIgMjMwNy43MSAxMTUwLjc5QzIyOTkuMzUgMTE1NS4xOCAyMjkzLjQ3IDExNTcuODUgMjI5Mi4xNCAxMTU3Ljg1QzIyOTEuMzcgMTE1Ny44NSAyMjkwLjA1IDExNTguOSAyMjg5LjIxIDExNjAuMTlDMjI4OC4wMSAxMTYyLjAxIDIyODcuMDEgMTE2Mi40MyAyMjg0LjY0IDExNjIuMDhDMjI4Mi42NiAxMTYxLjc5IDIyODAuNDEgMTE2Mi4zNyAyMjc4LjE5IDExNjMuNzRDMjI3Ni4zMSAxMTY0LjkgMjI3My43IDExNjUuODUgMjI3Mi4zOSAxMTY1Ljg2QzIyNzEuMDggMTE2NS44NiAyMjY4LjY2IDExNjYuNzYgMjI2Ny4wMSAxMTY3Ljg1QzIyNjUuMzYgMTE2OC45NCAyMjYyLjg5IDExNjkuODQgMjI2MS41MSAxMTY5Ljg1QzIyNjAuMTQgMTE2OS44NiAyMjU3LjY2IDExNzAuNTggMjI1Ni4wMSAxMTcxLjQ3QzIyNTQuMzYgMTE3Mi4zNSAyMjUwLjU0IDExNzMuNjUgMjI0Ny41MSAxMTc0LjM2QzIyNDQuNDkgMTE3NS4wNyAyMjQwLjIxIDExNzYuMzUgMjIzOC4wMSAxMTc3LjIxQzIyMzUuODEgMTE3OC4wNiAyMjMyLjY0IDExNzguNzggMjIzMC45NyAxMTc4LjgxQzIyMjkuMyAxMTc4LjgzIDIyMjYuMTcgMTE3OS43NSAyMjI0LjAxIDExODAuODVDMjIyMS41MSAxMTgyLjEzIDIyMTguMTEgMTE4Mi44NSAyMjE0LjYzIDExODIuODVDMjIxMC44MyAxMTgyLjg1IDIyMDguNTggMTE4My4zOCAyMjA3LjI0IDExODQuNkMyMjA1LjgxIDExODUuODkgMjIwMi44MSAxMTg2LjUxIDIxOTUuODQgMTE4Ni45NkMyMTg4LjU4IDExODcuNDMgMjE4NS43NSAxMTg4LjA0IDIxODMuNjQgMTE4OS41OUMyMTgxLjIzIDExOTEuMzggMjE3OS44NSAxMTkxLjU2IDIxNzEuOTYgMTE5MS4xMkMyMTY0LjQzIDExOTAuNjkgMjE2MS4yNyAxMTkxLjA1IDIxNTIuMDEgMTE5My4zNUMyMTM3Ljk0IDExOTYuODYgMjA4Ni44MyAxMTk2LjU1IDIwNjcuNzMgMTE5Mi44NUMyMDYxLjk5IDExOTEuNzMgMjA1My4zMyAxMTkwLjg1IDIwNDguMTYgMTE5MC44NUMyMDQyLjA5IDExOTAuODUgMjAzNi4zIDExOTAuMTcgMjAzMS40NCAxMTg4Ljg3QzIwMjcuMzYgMTE4Ny43OSAyMDIxLjg5IDExODYuODkgMjAxOS4zIDExODYuODdDMjAxNi43MSAxMTg2Ljg2IDIwMTIuMyAxMTg1Ljk1IDIwMDkuNTEgMTE4NC44NUMyMDA2LjU3IDExODMuNjkgMjAwMi4wMyAxMTgyLjg0IDE5OTguNzIgMTE4Mi44M0MxOTk1LjIxIDExODIuODEgMTk5MS4zMyAxMTgyLjA0IDE5ODguNjUgMTE4MC44M0MxOTg2LjI1IDExNzkuNzQgMTk4Mi44NyAxMTc4Ljg1IDE5ODEuMTQgMTE3OC44NUMxOTc5LjQgMTE3OC44NSAxOTc2LjMgMTE3Ny45NSAxOTc0LjI1IDExNzYuODVDMTk3Mi4wNyAxMTc1LjY4IDE5NjguNjEgMTE3NC44NSAxOTY1LjkxIDExNzQuODVDMTk2Mi40IDExNzQuODUgMTk2MC41NiAxMTc0LjIzIDE5NTguMiAxMTcyLjI0QzE5NTUuNTYgMTE3MC4wMiAxOTU0LjQ2IDExNjkuNzIgMTk1MC44MSAxMTcwLjIyQzE5NDcuMzkgMTE3MC42OSAxOTQ2LjUxIDExNzAuNSAxOTQ2LjUxIDExNjkuMzFDMTk0Ni41MSAxMTY3LjQ2IDE5NDIuNTQgMTE2NS44NSAxOTM3Ljk4IDExNjUuODVDMTkzNS42IDExNjUuODUgMTkzNC4yNiAxMTY1LjI1IDE5MzMuNTEgMTE2My44NUMxOTMyLjkyIDExNjIuNzUgMTkzMS40NCAxMTYxLjg1IDE5MzAuMjEgMTE2MS44NUMxOTI4Ljk4IDExNjEuODUgMTkyNi4zIDExNjAuOTUgMTkyNC4yNSAxMTU5Ljg1QzE5MjIuMiAxMTU4Ljc1IDE5MTguOTMgMTE1Ny44NSAxOTE2Ljk4IDExNTcuODVDMTkxNC44MiAxMTU3Ljg1IDE5MTMuMjMgMTE1Ny4yOSAxOTEyLjg5IDExNTYuNEMxOTEyLjU4IDExNTUuNiAxOTEwLjY5IDExNTQuNDIgMTkwOC42NyAxMTUzLjc3QzE5MDYuNjYgMTE1My4xMyAxOTA0LjM0IDExNTIuMDMgMTkwMy41MSAxMTUxLjM0QzE5MDIuNjkgMTE1MC42NSAxOTAwLjg5IDExNDkuNzUgMTg5OS41MSAxMTQ5LjM0QzE4OTYuODkgMTE0OC41NSAxODgxLjEgMTE0MS4zNCAxODc4LjUxIDExMzkuNzVDMTg3Ny42OSAxMTM5LjI0IDE4NzUuMjEgMTEzNy45MyAxODczLjAxIDExMzYuODRDMTg2Ny4xMiAxMTMzLjkxIDE4NTUuOTYgMTEyNy41MyAxODU0LjM3IDExMjYuMThDMTg1My42MiAxMTI1LjU0IDE4NTEuNzYgMTEyNC43IDE4NTAuMjQgMTEyNC4zMkMxODQ4LjczIDExMjMuOTQgMTg0Ny4xNSAxMTIzLjA2IDE4NDYuNzUgMTEyMi4zN0MxODQ2LjM0IDExMjEuNjggMTg0NC42MSAxMTIwLjQgMTg0Mi45IDExMTkuNTNDMTgzNi41OCAxMTE2LjMgMTgxNS44OSAxMTAyLjk0IDE4MTIuMDEgMTA5OS41OEMxODA5LjgxIDEwOTcuNjcgMTgwNi42MSAxMDk1LjQgMTgwNC45IDEwOTQuNTNDMTgwMy4xOSAxMDkzLjY2IDE3OTguNjkgMTA5MC40IDE3OTQuOSAxMDg3LjI5QzE3OTEuMTEgMTA4NC4xOCAxNzg2LjQ0IDEwODAuODQgMTc4NC41MSAxMDc5Ljg1QzE3ODIuNTkgMTA3OC44NyAxNzgwLjExIDEwNzcuMDUgMTc3OS4wMSAxMDc1LjgxQzE3NzcuOTEgMTA3NC41NyAxNzczLjc5IDEwNzEuMTYgMTc2OS44NCAxMDY4LjIyQzE3NTMuOTcgMTA1Ni40MiAxNjk3LjA5IDk5OS41MjQgMTY2Ny45OSA5NjYuMzQ5QzE2NjMuNjUgOTYxLjM5OSAxNjUzLjc4IDk1MC44MiAxNjQ2LjA1IDk0Mi44MzlDMTYzOC4zMyA5MzQuODU5IDE2MjUuNzEgOTIxLjM3NyAxNjE4LjAxIDkxMi44OEMxNjEwLjMxIDkwNC4zODMgMTU5OC44OCA4OTIuMDEyIDE1OTIuNiA4ODUuMzlDMTU4Ni4zMyA4NzguNzY3IDE1NzguMDEgODY5LjUyNCAxNTc0LjEyIDg2NC44NDlDMTU3MC4yMyA4NjAuMTc0IDE1NjEuOTEgODUwLjk0OSAxNTU1LjYyIDg0NC4zNDlDMTU0OS4zNCA4MzcuNzQ5IDE1MzkuNjcgODI3LjE3NCAxNTM0LjE1IDgyMC44NDlDMTUyOC42MyA4MTQuNTI0IDE1MjEuMzkgODA2LjQyIDE1MTguMDYgODAyLjg0QzE1MTQuNzMgNzk5LjI1OSAxNTA0LjYzIDc4Ny44OTcgMTQ5NS42MSA3NzcuNTlDMTQ4Ni41OSA3NjcuMjgyIDE0NzguNjcgNzU4Ljg0OSAxNDc4LjAxIDc1OC44NDlDMTQ3Ni42NiA3NTguODQ5IDE0NjAuNDUgNzczLjg5NyAxNDM1LjAxIDc5OC43NzFDMTM3Mi4xMSA4NjAuMjY5IDEzNDcuNTEgODg0Ljk2NCAxMzQ3LjUxIDg4Ni42MTlDMTM0Ny41MSA4ODcuNjM2IDEzNDkuNiA4OTAuOTE3IDEzNTIuMTYgODkzLjkwOUMxMzU0LjcyIDg5Ni45MDEgMTM1OS45NiA5MDMuMTA4IDEzNjMuOCA5MDcuNzAzQzEzNjcuNjQgOTEyLjI5OCAxMzc4LjM2IDkyMy44NzkgMTM4Ny42MyA5MzMuNDM5QzEzOTYuODkgOTQyLjk5OSAxNDA1LjYgOTUyLjYxMiAxNDA2Ljk4IDk1NC44MDFDMTQwOC4zNiA5NTYuOTkgMTQxNC45NiA5NjQuNTMzIDE0MjEuNjUgOTcxLjU2NUMxNDI4LjM0IDk3OC41OTYgMTQzOC4zMiA5ODkuNzQ5IDE0NDMuODIgOTk2LjM0OUMxNDQ5LjMzIDEwMDIuOTUgMTQ1OC42IDEwMTMuMDkgMTQ2NC40MiAxMDE4Ljg4QzE0NzAuMjUgMTAyNC42NyAxNDc5LjY1IDEwMzQuNjkgMTQ4NS4zMyAxMDQxLjE0QzE0OTEgMTA0Ny41OSAxNTAyLjY1IDEwNjAuMTggMTUxMS4yMSAxMDY5LjExQzE1MTkuNzYgMTA3OC4wNCAxNTMxLjk2IDEwOTEuMiAxNTM4LjMyIDEwOTguMzVDMTU1NC4yNiAxMTE2LjI5IDE2MjcuNjYgMTE4OS42IDE2MzUuMDEgMTE5NC45M0MxNjM4LjMxIDExOTcuMzIgMTY0My43NyAxMjAxLjc3IDE2NDcuMTUgMTIwNC44MUMxNjUwLjUzIDEyMDcuODYgMTY1NS43MSAxMjEyLjA0IDE2NTguNjUgMTIxNC4xMUMxNjYxLjYgMTIxNi4xOCAxNjY3Ljg0IDEyMjEuMDcgMTY3Mi41MSAxMjI0Ljk2QzE2ODkuOTQgMTIzOS41IDE3MzEuNjkgMTI2OC44NSAxNzM0LjkzIDEyNjguODVDMTczNS4yNCAxMjY4Ljg1IDE3MzcuNTYgMTI3MC40MiAxNzQwLjA4IDEyNzIuMzVDMTc0Mi42IDEyNzQuMjcgMTc0NS4yNyAxMjc1Ljg1IDE3NDYuMDEgMTI3NS44NUMxNzQ2Ljc1IDEyNzUuODUgMTc0OC42MyAxMjc2LjkgMTc1MC4xOCAxMjc4LjE4QzE3NTEuNzQgMTI3OS40NiAxNzU1Ljk0IDEyODIuMjIgMTc1OS41MSAxMjg0LjMzQzE3NjMuMDkgMTI4Ni40MyAxNzY4LjE4IDEyODkuNDMgMTc3MC44MyAxMjkxQzE3NzMuNDggMTI5Mi41NyAxNzc2LjQxIDEyOTMuODUgMTc3Ny4zNCAxMjkzLjg1QzE3NzguMjcgMTI5My44NSAxNzc5LjU3IDEyOTQuNzEgMTc4MC4yMiAxMjk1Ljc2QzE3ODAuODggMTI5Ni44MSAxNzgyLjc4IDEyOTcuOTcgMTc4NC40NSAxMjk4LjM0QzE3ODYuMTIgMTI5OC43IDE3ODcuNzYgMTI5OS40NCAxNzg4LjA4IDEyOTkuOTZDMTc4OS4wMiAxMzAxLjQ4IDE4MjUuMDYgMTMxOC44NSAxODI3LjI4IDEzMTguODVDMTgyOC4zNyAxMzE4Ljg1IDE4MjkuODEgMTMxOS41IDE4MzAuNDcgMTMyMC4zQzE4MzEuMTMgMTMyMS4xIDE4MzMuMzIgMTMyMi4yOCAxODM1LjM0IDEzMjIuOTNDMTgzNy4zNiAxMzIzLjU4IDE4MzkuNDYgMTMyNC40NSAxODQwLjAxIDEzMjQuODZDMTg0Mi43NiAxMzI2LjkzIDE4NjIuNSAxMzM0LjEzIDE4NjguNDQgMTMzNS4yNEMxODcwLjMzIDEzMzUuNTkgMTg3Mi41OCAxMzM2LjQ2IDE4NzMuNDQgMTMzNy4xOEMxODc1LjI4IDEzMzguNzEgMTg4NS4zNyAxMzQyLjQ2IDE4OTguMDEgMTM0Ni4zMkMxOTAyLjk2IDEzNDcuODQgMTkwOSAxMzQ5LjcgMTkxMS40NCAxMzUwLjQ2QzE5MTMuODcgMTM1MS4yMiAxOTE3LjE1IDEzNTEuODUgMTkxOC43MiAxMzUxLjg1QzE5MjAuMyAxMzUxLjg1IDE5MjIuNTggMTM1Mi40OSAxOTIzLjggMTM1My4yN0MxOTI1LjAxIDEzNTQuMDYgMTkyOC41NiAxMzU1LjE2IDE5MzEuNjcgMTM1NS43MkMxOTM0Ljc5IDEzNTYuMjkgMTkzOSAxMzU3LjQ1IDE5NDEuMDUgMTM1OC4zQzE5NDMuMDkgMTM1OS4xNSAxOTQ2LjM5IDEzNTkuODcgMTk0OC4zOCAxMzU5Ljg5QzE5NTAuMzggMTM1OS45MiAxOTUzLjgxIDEzNjAuNjMgMTk1Ni4wMSAxMzYxLjQ4QzE5NTguMjEgMTM2Mi4zMyAxOTYyLjI2IDEzNjMuNDQgMTk2NS4wMSAxMzYzLjk2QzE5NjcuNzYgMTM2NC40OCAxOTcyLjk0IDEzNjUuNTcgMTk3Ni41MSAxMzY2LjM3QzE5ODAuMDkgMTM2Ny4xOCAxOTg2LjYzIDEzNjguMjcgMTk5MS4wNSAxMzY4Ljc5QzE5OTUuNDggMTM2OS4zMSAyMDAwLjQxIDEzNzAuMjQgMjAwMi4wMiAxMzcwLjg1QzIwMDMuNjMgMTM3MS40NyAyMDA5LjkxIDEzNzIuNCAyMDE1Ljk4IDEzNzIuOTNDMjAyMi4wNSAxMzczLjQ1IDIwMzAuNjEgMTM3NC41OCAyMDM1LjAxIDEzNzUuNDNDMjA1Mi45MSAxMzc4Ljg5IDIxNjkuNTIgMTM3OC4xIDIxODUuNTEgMTM3NC40MkMyMTg5LjA5IDEzNzMuNTkgMjE5NS4xNiAxMzcyLjkgMjE5OS4wMiAxMzcyLjg4QzIyMDIuODcgMTM3Mi44NyAyMjA3LjYgMTM3Mi4zOSAyMjA5LjUyIDEzNzEuODNDMjIxMS40NCAxMzcxLjI3IDIyMTcuMzkgMTM3MC4xNCAyMjIyLjc0IDEzNjkuMzNDMjIyOC4wOSAxMzY4LjUyIDIyMzQuMzkgMTM2Ny4xOCAyMjM2Ljc0IDEzNjYuMzdDMjIzOS4wOSAxMzY1LjU1IDIyNDMuMjggMTM2NC44NyAyMjQ2LjA1IDEzNjQuODZDMjI0OS4xNyAxMzY0Ljg2IDIyNTIuNTkgMTM2NC4wNiAyMjU1LjA1IDEzNjIuNzhDMjI1Ny40NSAxMzYxLjUzIDIyNjEuMjcgMTM2MC42MyAyMjY0LjcyIDEzNjAuNUMyMjY4LjggMTM2MC4zNSAyMjcxLjI5IDEzNTkuNjUgMjI3My40MyAxMzU4LjA3QzIyNzUuMjYgMTM1Ni43MSAyMjc3Ljg4IDEzNTUuODUgMjI4MC4xNSAxMzU1Ljg1QzIyODMuNzQgMTM1NS44NSAyMjkxLjU2IDEzNTMuNzEgMjMwMi4wMSAxMzQ5Ljg2QzIzMDQuNzYgMTM0OC44NSAyMzA4Ljc5IDEzNDcuNzIgMjMxMC45NiAxMzQ3LjM1QzIzMTMuMTMgMTM0Ni45OSAyMzE1LjgyIDEzNDYuMDUgMjMxNi45MyAxMzQ1LjI3QzIzMTguMDQgMTM0NC40OSAyMzE5Ljk5IDEzNDMuODUgMjMyMS4yNyAxMzQzLjg1QzIzMjIuNTQgMTM0My44NSAyMzI1LjI1IDEzNDMuMSAyMzI3LjI5IDEzNDIuMThDMjMyOS4zNCAxMzQxLjI3IDIzMzIuODEgMTMzOS45NiAyMzM1LjAxIDEzMzkuMjdDMjM0NC4wMSAxMzM2LjQ2IDIzNDkuMSAxMzM0LjQ3IDIzNTAuNTkgMTMzMy4yQzIzNTEuNDYgMTMzMi40NiAyMzUyLjY2IDEzMzEuODUgMjM1My4yNyAxMzMxLjg1QzIzNTUuMzIgMTMzMS44NSAyMzY4LjQ3IDEzMjYuMTkgMjM3MC4zMyAxMzI0LjUxQzIzNzEuMzQgMTMyMy42IDIzNzMuMDkgMTMyMi44NSAyMzc0LjIyIDEzMjIuODVDMjM3NS4zNCAxMzIyLjg1IDIzNzkuOCAxMzIxLjE5IDIzODQuMTQgMTMxOS4xN0MyMzg4LjQ3IDEzMTcuMTUgMjM5My4zNiAxMzE0Ljk4IDIzOTUuMDEgMTMxNC4zNUMyMzk2LjY2IDEzMTMuNzIgMjQwMi43NCAxMzEwLjU4IDI0MDguNTEgMTMwNy4zN0MyNDE0LjI5IDEzMDQuMTYgMjQyMSAxMzAwLjQ3IDI0MjMuNDQgMTI5OS4xOUMyNDI1Ljg3IDEyOTcuOSAyNDI4LjYgMTI5Ni4xNyAyNDI5LjUxIDEyOTUuMzVDMjQzMC40MiAxMjk0LjUyIDI0MzEuODIgMTI5My44NSAyNDMyLjYxIDEyOTMuODVDMjQzMy40IDEyOTMuODUgMjQzNS42MSAxMjkyLjgxIDI0MzcuNTMgMTI5MS41M0MyNDM5LjQ0IDEyOTAuMjYgMjQ0NC4zOSAxMjg3LjM4IDI0NDguNTEgMTI4NS4xNEMyNDY3LjYgMTI3NC43NyAyNTEzLjA0IDEyNDIuODggMjUzMy4wMSAxMjI1LjgzQzI1MzguNTEgMTIyMS4xMyAyNTQ1LjcxIDEyMTUuMjEgMjU0OS4wMSAxMjEyLjY3QzI1NTcuODUgMTIwNS44OCAyNjEyLjI3IDExNTAuNTggMjYxOC43MiAxMTQxLjg1QzI2MjEuNzYgMTEzNy43MiAyNjI1LjI4IDExMzMuNDUgMjYyNi41MyAxMTMyLjM1QzI2MjcuNzggMTEzMS4yNSAyNjMxLjE1IDExMjcuMiAyNjM0LjAxIDExMjMuMzVDMjYzNi44OCAxMTE5LjUgMjY0MS4zNiAxMTEzLjg3IDI2NDMuOTcgMTExMC44NUMyNjQ2LjU4IDExMDcuODIgMjY0OS40NCAxMTAzLjc3IDI2NTAuMzQgMTEwMS44NUMyNjUxLjIzIDEwOTkuOTIgMjY1My40MiAxMDk2LjY3IDI2NTUuMjEgMTA5NC42MkMyNjU3IDEwOTIuNTggMjY1OC43NiAxMDg5LjY5IDI2NTkuMTQgMTA4OC4yMUMyNjU5LjUxIDEwODYuNzQgMjY2MS4yNCAxMDg0LjI3IDI2NjIuOTkgMTA4Mi43NEMyNjY0LjczIDEwODEuMiAyNjY2Ljk5IDEwNzguMTMgMjY2Ny45OSAxMDc1LjlDMjY2OC45OSAxMDczLjY3IDI2NzAuMTggMTA3MS44NSAyNjcwLjYyIDEwNzEuODVDMjY3MS4wNiAxMDcxLjg1IDI2NzIuNjYgMTA2OS43MSAyNjc0LjE2IDEwNjcuMUMyNjc1LjY2IDEwNjQuNDkgMjY3Ny45MyAxMDYxLjA4IDI2NzkuMiAxMDU5LjUyQzI2ODAuNDcgMTA1Ny45NyAyNjgxLjUxIDEwNTYuMjEgMjY4MS41MSAxMDU1LjYzQzI2ODEuNTEgMTA1NS4wNCAyNjgzLjAzIDEwNTIuMjYgMjY4NC45IDEwNDkuNDVDMjY4Ni43NiAxMDQ2LjY1IDI2ODguOTYgMTA0Mi43MiAyNjg5Ljc5IDEwNDAuNzJDMjY5MC42MyAxMDM4LjczIDI2OTEuOCAxMDM2Ljc5IDI2OTIuNDEgMTAzNi40MUMyNjkzLjAxIDEwMzYuMDQgMjY5My41MSAxMDM0LjY1IDI2OTMuNTEgMTAzMy4zM0MyNjkzLjUxIDEwMzEuOTUgMjY5NC4zNiAxMDMwLjQ3IDI2OTUuNSAxMDI5Ljg2QzI2OTYuNTkgMTAyOS4yNyAyNjk3Ljc4IDEwMjcuNTcgMjY5OC4xMyAxMDI2LjA3QzI2OTguNDkgMTAyNC41NyAyNjk5LjMyIDEwMjIuNjcgMjY5OS45OSAxMDIxLjg1QzI3MDEuMDcgMTAyMC41MiAyNzAzLjc4IDEwMTUuNzQgMjcwOC43OCAxMDA2LjM1QzI3MTMuNjYgOTk3LjE4IDI3MTkuNTYgOTgzLjQxMyAyNzE5LjExIDk4Mi4yMzhDMjcxOC44MiA5ODEuNDkxIDI3MTkuNDcgOTgwLjQwNyAyNzIwLjU1IDk3OS44MjlDMjcyMS44OSA5NzkuMTEgMjcyMi41MSA5NzcuNzM0IDI3MjIuNTEgOTc1LjQ2OUMyNzIyLjUxIDk3My40NjEgMjcyMy4yOCA5NzEuNDY3IDI3MjQuNDUgOTcwLjRDMjcyNS41MiA5NjkuNDMzIDI3MjYuNzEgOTY3LjIyNiAyNzI3LjA4IDk2NS40OTVDMjcyNy40NiA5NjMuNzY1IDI3MjguNTggOTYxLjMxNiAyNzI5LjU3IDk2MC4wNTNDMjczMC44MyA5NTguNDQ0IDI3MzEuMjEgOTU2Ljc1NiAyNzMwLjgzIDk1NC40MDdDMjczMC4zNyA5NTEuNjE3IDI3MzAuNjQgOTUwLjk0NCAyNzMyLjQgOTUwLjM4NkMyNzMzLjYyIDk0OS45OTggMjczNC43MyA5NDguNTg1IDI3MzUuMDUgOTQ3LjAzMkMyNzM1LjM0IDk0NS41NTcgMjczNi40NyA5NDIuNjg1IDI3MzcuNTUgOTQwLjY1MUMyNzM4LjYzIDkzOC42MTcgMjczOS41MSA5MzUuNTE5IDI3MzkuNTEgOTMzLjc2NkMyNzM5LjUxIDkzMS42NDUgMjc0MC4zNSA5MjkuNzk4IDI3NDIuMDMgOTI4LjI0NkMyNzQ0LjE4IDkyNi4yNTMgMjc0NC40NSA5MjUuMzQyIDI3NDMuOTIgOTIxLjk5MUMyNzQzLjQxIDkxOC44MDkgMjc0My42OSA5MTcuNjcxIDI3NDUuNCA5MTUuOTU5QzI3NDYuOSA5MTQuNDYgMjc0Ny41MSA5MTIuNTkxIDI3NDcuNTEgOTA5LjUwNEMyNzQ3LjUxIDkwNi40NjIgMjc0OC4xIDkwNC42MjggMjc0OS40NyA5MDMuMzg5QzI3NTAuNTYgOTAyLjM5NyAyNzUxLjczIDg5OS41OTYgMjc1Mi4xMSA4OTcuMDE4QzI3NTIuNDkgODk0LjQ4OCAyNzUzLjY0IDg5MS4wNTIgMjc1NC42NSA4ODkuMzgzQzI3NTUuNjcgODg3LjcxNCAyNzU2LjUxIDg4NS4yNTYgMjc1Ni41MSA4ODMuOTJDMjc1Ni41MSA4ODIuNTg0IDI3NTcuMzcgODc4LjUzNCAyNzU4LjQyIDg3NC45MkMyNzYyLjExIDg2Mi4xODUgMjc2My44NiA4NTQuMjg3IDI3NjQuMjggODQ4LjQ2NkMyNzY0LjUyIDg0NS4xMjUgMjc2NS41MiA4NDEuMjM3IDI3NjYuNiA4MzkuNDY2QzI3NjcuOTYgODM3LjI0NSAyNzY4LjUxIDgzNC40NyAyNzY4LjUxIDgyOS44MUMyNzY4LjUxIDgyNS4yNTIgMjc2OS4xMiA4MjIuMDg0IDI3NzAuNTEgODE5LjM0OUMyNzcyLjA3IDgxNi4yODMgMjc3Mi41MSA4MTMuNDUxIDI3NzIuNTEgODA2LjM4OEMyNzcyLjUxIDc5OS40NjYgMjc3My4wMiA3OTYuMDYxIDI3NzQuNjggNzkxLjg0OUMyNzc2LjUxIDc4Ny4yMTUgMjc3Ni44OCA3ODQuMTQ1IDI3NzcgNzcyLjM0OUMyNzc3LjEgNzYyLjYwOCAyNzc3LjY3IDc1Ni4zNzIgMjc3OC44OCA3NTEuODQ5QzI3ODIuNyA3MzcuNTE3IDI3ODIuMDUgNjczLjg5NiAyNzc3Ljg4IDY1NS41NzJDMjc3Ni42NyA2NTAuMjQ3IDI3NzYuNDMgNjQ2LjE2MiAyNzc2LjkzIDYzOS41MUMyNzc3LjQ2IDYzMi41MyAyNzc3LjE3IDYyOC4zODUgMjc3NS42IDYyMC40NjlDMjc3NC41MSA2MTQuOTAzIDI3NzMuMiA2MDYuMTggMjc3Mi43IDYwMS4wODRDMjc3Mi4xIDU5NC45MzcgMjc3MS4yNCA1OTEuMjA4IDI3NzAuMTUgNTkwLjAwNUMyNzY4Ljk4IDU4OC43MTQgMjc2OC41MSA1ODYuMzEzIDI3NjguNTEgNTgxLjY2OUMyNzY4LjUxIDU3NC45OTYgMjc2Ny4wMyA1NjguODQ5IDI3NjUuNDEgNTY4Ljg0OUMyNzY0LjkyIDU2OC44NDkgMjc2NC41MSA1NjUuNjc3IDI3NjQuNTEgNTYxLjc5OUMyNzY0LjUxIDU1Ny4zODEgMjc2My45MyA1NTMuNjI4IDI3NjIuOTYgNTUxLjc0NkMyNzYyLjEgNTUwLjA5MyAyNzYxLjEzIDU0Ni40NjkgMjc2MC44MSA1NDMuNjkyQzI3NjAuNDMgNTQwLjUwNCAyNzU5LjMzIDUzNy42MDMgMjc1Ny44MyA1MzUuODIzQzI3NTUuODggNTMzLjUwNSAyNzU1LjU3IDUzMi4zMDYgMjc1Ni4wOSA1MjkuMDg2QzI3NTYuNTUgNTI2LjIyIDI3NTYuMTkgNTI0LjEyMiAyNzU0Ljc0IDUyMS4yNTlDMjc1My42NiA1MTkuMTA5IDI3NTIuNDcgNTE1LjI2MyAyNzUyLjEgNTEyLjcxNEMyNzUxLjcxIDUxMC4wODIgMjc1MC41OCA1MDcuMzE0IDI3NDkuNDcgNTA2LjMwOUMyNzQ4LjA5IDUwNS4wNjQgMjc0Ny41MSA1MDMuMjM2IDI3NDcuNTEgNTAwLjE0NEMyNzQ3LjUxIDQ5Ny43MjcgMjc0Ni44OCA0OTQuNTI5IDI3NDYuMTEgNDkzLjAzNkMyNzQ1LjM0IDQ5MS41NDQgMjc0NC4zOSA0ODguMjIxIDI3NDQgNDg1LjY1M0MyNzQzLjYyIDQ4My4wODUgMjc0Mi43IDQ4MC43NTIgMjc0MS45NiA0ODAuNDY5QzI3NDEuMjIgNDgwLjE4NiAyNzQwLjMxIDQ3OC4yNzMgMjczOS45MiA0NzYuMjE5QzI3MzkuMSA0NzEuODY5IDI3MzQuMDMgNDYwLjI4NyAyNzMyLjUzIDQ1OS4zNjNDMjczMS45NyA0NTkuMDE2IDI3MzEuNTEgNDU3LjU1IDI3MzEuNTEgNDU2LjEwNkMyNzMxLjUxIDQ1My41OTcgMjczMC4yOSA0NTAuNDk2IDI3MjQuOTIgNDM5LjMzNUMyNzIzLjYgNDM2LjU3NyAyNzIyLjUxIDQzMy44MzQgMjcyMi41MSA0MzMuMjRDMjcyMi41MSA0MzIuNjQ1IDI3MjEuNjEgNDMxLjM0NCAyNzIwLjUxIDQzMC4zNDlDMjcxOS40MSA0MjkuMzU0IDI3MTguNTEgNDI3LjM3MSAyNzE4LjUgNDI1Ljk0NEMyNzE4LjUgNDIzLjYzNiAyNzE0LjcxIDQxNS41NDEgMjcwNC42NCAzOTYuMzQ5QzI3MDIuOTEgMzkzLjA0OSAyNzAwLjYgMzg5LjYwMiAyNjk5LjUgMzg4LjY4OUMyNjk4LjQxIDM4Ny43NzYgMjY5Ny41MSAzODUuOTI0IDI2OTcuNTEgMzg0LjU3NEMyNjk3LjUxIDM4My4yMjMgMjY5Ni42MSAzODAuOTc1IDI2OTUuNTEgMzc5LjU3NkMyNjk0LjQxIDM3OC4xNzggMjY5My41MSAzNzYuNzQ1IDI2OTMuNTEgMzc2LjM5M0MyNjkzLjUxIDM3Ni4wNDEgMjY5MS45OSAzNzMuMzc2IDI2OTAuMTMgMzcwLjQ3MkMyNjg4LjI3IDM2Ny41NjcgMjY4Ni40NCAzNjQuMjAxIDI2ODYuMDYgMzYyLjk5M0MyNjg1LjY3IDM2MS43ODQgMjY4NC4yNyAzNjAuMDgxIDI2ODIuOTQgMzU5LjIwN0MyNjgxLjYgMzU4LjMzNCAyNjgwLjUxIDM1Ni43NTMgMjY4MC41MSAzNTUuNjk1QzI2ODAuNTEgMzU0LjYzNiAyNjc4Ljk0IDM1MS40MzEgMjY3Ny4wMSAzNDguNTczQzI2NzUuMDkgMzQ1LjcxNCAyNjczLjUxIDM0Mi44NjIgMjY3My41MSAzNDIuMjM1QzI2NzMuNTEgMzQxLjYwNyAyNjcyLjg1IDM0MC41NDMgMjY3Mi4wNCAzMzkuODdDMjY3MS4yMiAzMzkuMTk2IDI2NjggMzM0Ljc1NCAyNjY0Ljg3IDMyOS45OTdDMjY1OC41NiAzMjAuNDAzIDI2NDMuMTUgMjk5LjYyMiAyNjM3LjU5IDI5My4yMTRDMjYzNS42MiAyOTAuOTQgMjYzMi43MiAyODYuOTc5IDI2MzEuMTUgMjg0LjQxMkMyNjI5LjU3IDI4MS44NDUgMjYyNC44NCAyNzYuMDU1IDI2MjAuNjMgMjcxLjU0N0MyNjE2LjQyIDI2Ny4wMzggMjYxMC45NSAyNjAuNjc5IDI2MDguNDkgMjU3LjQxNkMyNjAyLjQgMjQ5LjM0OSAyNTczLjk3IDIyMC4yODkgMjU2MS45NiAyMDkuODQ5QzI1NTYuNTggMjA1LjE3NCAyNTQ3Ljg2IDE5Ny40OTcgMjU0Mi41OSAxOTIuNzg5QzI1MzcuMzIgMTg4LjA4MSAyNTI5Ljg2IDE4MS44MTggMjUyNi4wMSAxNzguODczQzI1MjIuMTYgMTc1LjkyNyAyNTE3LjM4IDE3Mi4wNjggMjUxNS4zOSAxNzAuMjk4QzI1MTMuMzkgMTY4LjUyOCAyNTA5LjU3IDE2NS43OTUgMjUwNi44OSAxNjQuMjI1QzI1MDQuMjEgMTYyLjY1NSAyNTAwLjE5IDE1OS41NjYgMjQ5Ny45NSAxNTcuMzZDMjQ5NS43MSAxNTUuMTU0IDI0ODkuMjcgMTUwLjQyNCAyNDgzLjY0IDE0Ni44NDlDMjQ3OC4wMSAxNDMuMjc0IDI0NzIuNjggMTM5LjU2MiAyNDcxLjggMTM4LjU5OUMyNDcwLjkyIDEzNy42MzYgMjQ2OS42OSAxMzYuODQ5IDI0NjkuMDYgMTM2Ljg0OUMyNDY4LjQzIDEzNi44NDkgMjQ2NC44MyAxMzQuODI0IDI0NjEuMDcgMTMyLjM0OUMyNDU3LjMgMTI5Ljg3NCAyNDUzLjY2IDEyNy44NDkgMjQ1Mi45OSAxMjcuODQ5QzI0NTIuMzEgMTI3Ljg0OSAyNDUxLjI1IDEyNy4yMzYgMjQ1MC42MiAxMjYuNDg3QzI0NDkuMDQgMTI0LjU3MyAyNDM0LjA4IDExNS44NDkgMjQzMi4zOSAxMTUuODQ5QzI0MzEuNjIgMTE1Ljg0OSAyNDMwLjQzIDExNC45NDkgMjQyOS43NCAxMTMuODQ5QzI0MjguOTggMTEyLjYzMSAyNDI3LjQxIDExMS44NDkgMjQyNS43MyAxMTEuODQ5QzI0MjQuMTkgMTExLjg0OSAyNDIyLjE5IDExMC45NTUgMjQyMS4yNCAxMDkuODQ5QzI0MjAuMjMgMTA4LjY3MSAyNDE4LjI5IDEwNy44NDkgMjQxNi41MiAxMDcuODQ5QzI0MTQuMTggMTA3Ljg0OSAyNDEzLjUxIDEwNy40MDYgMjQxMy41MSAxMDUuODQ5QzI0MTMuNTEgMTA0Ljc0OSAyNDEyLjkgMTAzLjg0OSAyNDEyLjE1IDEwMy44NDlDMjQxMS40IDEwMy44NDkgMjQwNi43MSAxMDEuODI0IDI0MDEuNzMgOTkuMzQ5NEMyMzk2Ljc1IDk2Ljg3NDQgMjM5MS45NiA5NC44NDk0IDIzOTEuMSA5NC44NDk0QzIzOTAuMjMgOTQuODQ5NCAyMzg4Ljk3IDkzLjk0OTQgMjM4OC4yOCA5Mi44NDk0QzIzODcuNDUgOTEuNTIxNCAyMzg1Ljk1IDkwLjg0OTQgMjM4My44MSA5MC44NDk0QzIzODEuNiA5MC44NDk0IDIzODAuMjQgOTAuMjE0NCAyMzc5LjUxIDg4Ljg0OTRDMjM3OC45MiA4Ny43NDk0IDIzNzcuNDQgODYuODQ3NCAyMzc2LjIzIDg2Ljg0NTRDMjM3NS4wMSA4Ni44NDM0IDIzNzIuNTQgODUuOTQzNCAyMzcwLjc0IDg0Ljg0NTRDMjM2OC45NCA4My43NDc0IDIzNjYuNjkgODIuODQ2NCAyMzY1Ljc0IDgyLjg0MzRDMjM2NC43OSA4Mi44Mzk0IDIzNjIuNjYgODIuMTE5NCAyMzYxLjAxIDgxLjI0MTRDMjM1OS4zNiA4MC4zNjQ0IDIzNTUuODkgNzkuMDA1NCAyMzUzLjMgNzguMjIyNEMyMzUwLjcxIDc3LjQzODQgMjM0OC4zMyA3Ni4zNTk0IDIzNDcuOTkgNzUuODIzNEMyMzQ3LjY2IDc1LjI4NzQgMjM0NS44IDc0Ljg0OTQgMjM0My44NSA3NC44NDk0QzIzNDEuNTIgNzQuODQ5NCAyMzM5LjI4IDczLjk4NzQgMjMzNy4zMyA3Mi4zNDk0QzIzMzUuNyA3MC45NzQ0IDIzMzMuMzggNjkuODM5NCAyMzMyLjE4IDY5LjgyNzRDMjMzMC45OSA2OS44MTU0IDIzMjguMDUgNjguOTE1NCAyMzI1LjY1IDY3LjgyNzRDMjMyMy4yNSA2Ni43Mzk0IDIzMjAuNDUgNjUuODQ5NCAyMzE5LjQzIDY1Ljg0OTRDMjMxOC40IDY1Ljg0OTQgMjMxNi4wOSA2NC45NTE0IDIzMTQuMjggNjMuODUzNEMyMzEyLjMyIDYyLjY1NjQgMjMwOS4yMSA2MS44NDY0IDIzMDYuNTEgNjEuODMxNEMyMzAzLjYgNjEuODE0NCAyMzAxLjEzIDYxLjExNjQgMjI5OS41MSA1OS44NDk0QzIyOTguMTQgNTguNzczNCAyMjk1LjQ0IDU3Ljg3NDQgMjI5My41MSA1Ny44NDk0QzIyOTEuNTkgNTcuODI1NCAyMjg4LjE2IDU2Ljk2NjQgMjI4NS45MSA1NS45NDE0QzIyODMuNjUgNTQuOTE1NCAyMjc5LjM3IDUzLjc0ODQgMjI3Ni40MSA1My4zNDY0QzIyNzMuNDQgNTIuOTQzNCAyMjY5Ljg4IDUyLjAzNjQgMjI2OC41IDUxLjMyOTRDMjI2Ny4xMiA1MC42MjE0IDIyNjMuNzQgNDkuNzMxNCAyMjYxIDQ5LjM1MDRDMjI1OC4yNiA0OC45Njk0IDIyNTMuMTUgNDcuODAwNCAyMjQ5LjY2IDQ2Ljc1MzRDMjI0Ni4xNiA0NS43MDY0IDIyNDEuNDQgNDQuODQzNCAyMjM5LjE2IDQ0LjgzNjRDMjIzNi44OCA0NC44Mjk0IDIyMzIuMTYgNDMuOTI5NCAyMjI4LjY3IDQyLjgzNjRDMjIyNS4xOCA0MS43NDM0IDIyMTkuNzQgNDAuODQ5NCAyMjE2LjU4IDQwLjg0OTRDMjIxMy40MiA0MC44NDk0IDIyMDguNjIgNDAuMTQ1NCAyMjA1LjkyIDM5LjI4NTRDMjIwMy4xNCAzOC4zOTg0IDIxOTQuMyAzNy4zMzc0IDIxODUuNTEgMzYuODM0NEMyMTc2Ljk5IDM2LjM0NjQgMjE2NS41MSAzNS4yNTI0IDIxNjAuMDEgMzQuNDA0NEMyMTUwLjc4IDMyLjk4MDQgMjA4OC4xOSAzMi4yOTQ0IDIwNzguMDEgMzMuNTA1NFoiIGZpbGw9InVybCgjZ2xhc3MtYm9keSkiLz4KICA8L2c+Cjwvc3ZnPgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeD0iMTE2IiB5PSIzMiIgd2lkdGg9IjI2Mi4zODAzNjgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjIzIDQyMyA2NjguMjUgODEuNSI+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuMDAwMDAwLDUyNy4wMDAwMDApIHNjYWxlKDAuMDI1MDAwLC0wLjAyNTAwMCkiIGZpbGw9IiM2Qjg2RTgiIHN0cm9rZT0ibm9uZSI+CjxwYXRoIGQ9Ik0xNjkwMCA0MDkwIGMtNDcgLTQgLTEwMyAtMTUgLTEyNSAtMjMgLTIyIC05IC01OCAtMTYgLTc5IC0xNyAtMjIgMAotNDcgLTcgLTU2IC0xNSAtMTAgLTkgLTM1IC0xOSAtNTYgLTIyIC0yMiAtMyAtNDYgLTExIC01NCAtMTkgLTggLTcgLTI4IC0xNgotNDUgLTIwIC0xNiAtMyAtMzcgLTEyIC00NSAtMjAgLTggLTcgLTI3IC0xNSAtNDIgLTE5IC0xNSAtNCAtMzIgLTEzIC0zOCAtMjAKLTYgLTggLTI0IC0xNyAtNDAgLTIwIC0xNiAtMyAtMzEgLTEyIC0zMyAtMTkgLTMgLTcgLTMwIC0yNSAtNjEgLTQxIC0zMSAtMTYKLTU2IC0zMSAtNTYgLTM1IDAgLTQgLTI3IC0yOCAtNjEgLTU1IC02OSAtNTQgLTI3OSAtMjgxIC0yNzkgLTMwMSAwIC04IC04Ci0yMiAtMTcgLTMyIC0zNSAtMzYgLTYzIC04MiAtNjMgLTEwMiAwIC0xMSAtOSAtMjUgLTIwIC0zMiAtMTIgLTggLTIwIC0yNAotMjAgLTM5IDAgLTE0IC0xMSAtMzggLTI1IC01MyAtMTcgLTE4IC0yNSAtMzkgLTI1IC02MiAwIC0yMCAtNiAtMzcgLTE0IC00MAotOCAtMyAtMTcgLTI4IC0yMCAtNTcgLTQgLTI5IC0xNSAtNjAgLTI0IC03MSAtMTIgLTEzIC0xNiAtMzMgLTE1IC02OCAxIC0zMQotNiAtNzMgLTIwIC0xMTEgLTIwIC01NiAtMjIgLTgwIC0yMSAtMjQyIDAgLTE1MSA0IC0xODYgMTkgLTIyMCAxMSAtMjYgMTgKLTY3IDE5IC0xMTcgMiAtNjYgNSAtODEgMjUgLTEwMiAyMCAtMjEgMjMgLTMyIDE3IC02NSAtNSAtMzUgLTMgLTQyIDIwIC02MAoyMyAtMTggMjYgLTI2IDIxIC01NiAtNCAtMjYgLTIgLTM4IDggLTQyIDggLTMgMjAgLTI0IDI2IC00NyA2IC0yMiAxNiAtNDcgMjEKLTU0IDEyIC0xNCA0MSAtNjUgNTcgLTEwMCA2IC0xMiAxNyAtMjUgMjUgLTI4IDggLTMgMjcgLTMwIDQyIC02MCAxOCAtMzYgNjYKLTkzIDEzNyAtMTY0IDYwIC02MSAxMTMgLTExMCAxMTcgLTExMCA0IDAgMTUgLTkgMjUgLTIwIDEwIC0xMSAyMyAtMjAgMzAgLTIwCjcgMCAyMCAtOSAzMCAtMjAgMTAgLTExIDI0IC0yMCAzMSAtMjAgNyAwIDE5IC05IDI2IC0xOSA4IC0xMSAyNiAtMjMgNDIgLTI3CjE1IC0zIDMwIC0xMiAzMyAtMjAgMiAtNyAxNyAtMTYgMzMgLTE5IDE2IC0zIDM0IC0xMyA0MSAtMjEgNiAtOCAxOSAtMTQgMjkKLTE0IDkgMCAyOSAtOSA0MyAtMjAgMTQgLTExIDM4IC0yMCA1NSAtMjAgMTYgMCA0MiAtMTAgNTggLTIyIDIwIC0xNiA0MiAtMjMKNzggLTIzIDMyIC0xIDYyIC04IDgwIC0yMCAyMiAtMTUgNDggLTE5IDExNSAtMjAgNDcgLTEgMTI1IC03IDE3MyAtMTUgNzEgLTExCjEwMiAtMTEgMTgwIC0xIDUxIDggMTI5IDE1IDE3MyAxOCA1MSAzIDk1IDEyIDEyMyAyNSAyOCAxMyA1MyAxOCA3MiAxNCAxOCAtMwozNCAwIDQyIDggMjIgMjIgNTUgMzYgODMgMzYgMTUgMCAzOCA5IDUyIDIwIDE0IDExIDMyIDIwIDQwIDIwIDcgMCAyNiA4IDQxCjE4IDQzIDI4IDY1IDQxIDEwMCA1NiAxNyA4IDMyIDE5IDMyIDI1IDAgNSAyMCAxOSA0NSAzMSA0NyAyMyAxMzkgMTAyIDIzMAoxOTggMTExIDExOCAxMzUgMTQ2IDEzNSAxNTggMCA3IDE4IDM1IDQwIDYzIDIyIDI4IDQwIDU3IDQwIDY2IDAgOCA5IDIzIDIwCjMyIDExIDEwIDIwIDI4IDIwIDQwIDAgMTMgOSAzMiAyMCA0MyAxMSAxMSAyMCAzMSAyMCA0NCAwIDEzIDkgMzQgMTkgNDggMTEKMTMgMjEgNDEgMjIgNjMgMiAyMyAxMyA0OCAyNiA2MSAxNyAxNyAyMCAyOSAxNiA2MCAtMyAyNyAyIDU3IDE3IDk0IDIwIDUxIDIyCjcxIDIyIDMxMSAwIDI0NSAtOCAzMjkgLTMyIDM0NCAtNiAzIC0xMCAzNyAtMTAgNzQgMCA1MyAtNCA3MiAtMjAgODkgLTEyIDEzCi0yMCAzNSAtMjAgNTggMCAyMSAtOCA0NiAtMjAgNjEgLTExIDE0IC0yMCAzNiAtMjAgNDggMCAxMiAtOSAzMCAtMjAgNDAgLTExCjEwIC0yMCAyNSAtMjAgMzMgMCAxNyAtMzcgNzkgLTYyIDEwNCAtMTAgMTAgLTE4IDIzIC0xOCAyOCAwIDYgLTE3IDMzIC0zNyA2MAotMjEgMjcgLTUzIDcwIC03MiA5NSAtNTQgNzMgLTE0NiAxNjEgLTIzNCAyMjMgLTE0NyAxMDUgLTE1OCAxMTIgLTE3MCAxMTIgLTcKMCAtMTggOSAtMjUgMjAgLTcgMTEgLTIxIDIwIC0zMSAyMCAtMTAgMCAtMzAgOSAtNDQgMjAgLTE0IDExIC0zNiAyMCAtNDkgMjAKLTEyIDAgLTM0IDkgLTQ4IDIwIC0xNCAxMSAtMzYgMjAgLTUwIDIwIC0xNCAwIC0zOCA3IC01NSAxNiAtMTYgOSAtNTggMjAgLTkzCjI1IC0zNSA1IC03NSAxNSAtOTAgMjMgLTMzIDE3IC0zODQgMjggLTUxMiAxNnogbTM0MSAtNDUxIGMxMyAtNyA1OCAtMTMgMTAwCi0xNCA2MiAtMSA4MSAtNSAxMDQgLTIzIDE1IC0xMiA0MiAtMjIgNjAgLTIyIDE4IDAgMzggLTYgNDQgLTE0IDYgLTcgMjYgLTE2CjQzIC0yMCAxNyAtMyAzNyAtMTUgNDUgLTI2IDggLTExIDIyIC0yMCAzMiAtMjAgMTAgMCAyNCAtNyAzMSAtMTUgNyAtOCAxOAotMTUgMjUgLTE1IDIxIDAgMjMyIC0yMTQgMjU0IC0yNTkgMTIgLTIzIDI4IC00NCAzNiAtNDggOCAtMyAxNSAtMTYgMTUgLTI5IDAKLTEzIDkgLTMyIDIwIC00MSAxMiAtMTAgMjAgLTMwIDIwIC00NyAwIC0xNiA3IC0zNyAxNSAtNDYgOCAtOSAxOSAtMzggMjQgLTYzCjQgLTI2IDE1IC01NCAyMiAtNjMgOCAtMTAgMTcgLTUxIDIxIC05MyAzIC00MiAxMSAtOTYgMTcgLTEyMSAxMyAtNTkgMTMgLTIzNAowIC0yODUgLTYgLTIyIC0xNCAtNjkgLTE4IC0xMDUgLTMgLTM2IC0xNCAtNzggLTIzIC05MyAtMTAgLTE0IC0xOCAtNDAgLTE4Ci01OCAwIC0xNyAtOSAtNDIgLTIwIC01NiAtMTEgLTE0IC0yMCAtMzUgLTIwIC00NyAwIC0xMiAtNyAtMzIgLTE3IC00NSAtOQotMTMgLTI3IC00NCAtNDAgLTcwIC0xNCAtMjUgLTMzIC01NSAtNDQgLTY3IC0xMCAtMTEgLTE5IC0yNiAtMTkgLTMyIDAgLTIwCi0xNjcgLTE4MSAtMTk1IC0xODggLTE0IC0zIC0yNSAtOSAtMjUgLTEzIDAgLTEwIC03OSAtNjEgLTk5IC02NCAtOSAtMSAtMjcKLTEzIC00MCAtMjYgLTE1IC0xNSAtMzAgLTIxIC00NCAtMTcgLTEzIDMgLTMxIC00IC01MSAtMjAgLTI1IC0yMiAtMzYgLTI1Ci02OSAtMjAgLTMwIDUgLTQ3IDIgLTc0IC0xNSAtMzIgLTIwIC00NiAtMjEgLTI0OSAtMjEgLTE5NSAwIC0yMTcgMiAtMjM2IDE5Ci0xNCAxMyAtMzYgMTggLTc1IDE4IC00MCAxIC01OCA1IC02OCAxOCAtNyAxMCAtMjUgMTcgLTQ0IDE3IC0xOCAwIC0zOSA4IC01MQoyMCAtMTEgMTEgLTI4IDIwIC0zOCAyMCAtMTEgMCAtMjcgOSAtMzcgMjAgLTEwIDExIC0yNiAyMCAtMzUgMjAgLTkgMCAtMjYgMTAKLTM4IDIzIC0xMSAxMiAtMzMgMzEgLTQ3IDQyIC0zMCAyMyAtODEgNzIgLTE0MiAxMzcgLTM5IDQxIC0xNjMgMjYyIC0xNjMgMjkxCjAgNyAtOSAzMCAtMjAgNTIgLTExIDIyIC0yMCA1MSAtMjAgNjUgMCAxNCAtMTAgNTMgLTIxIDg1IC0yMCA1NSAtMjIgODEgLTIyCjI5MSAxIDIxMyAyIDIzNCAyMiAyNzkgMTEgMjYgMjEgNjQgMjEgODQgMCAyMCA5IDQ3IDIwIDYxIDExIDE0IDIwIDM1IDIwIDQ2CjAgMTIgOSAzMyAyMCA0NyAxMSAxNCAyMCAzMSAyMCAzOSAwIDE1IDkxIDE1MCAxMzUgMTk5IDQ3IDUyIDE1NSAxNDkgMTc5IDE2MAozNCAxNiA2NSAzNSA4NCA1MiAxMCAxMCAyOCAxNyA0MCAxNyAxMiAwIDI5IDggMzkgMTkgMTAgMTAgMzcgMjIgNjAgMjYgMjMgMwo0NyAxMyA1NCAyMSA3IDkgMzEgMTQgNjMgMTQgMjkgMCA3NyA3IDEwNyAxNiAzMCA5IDc0IDE5IDk5IDIzIDU4IDggMTgxIC0zCjIxMSAtMjB6Ii8+CjxwYXRoIGQ9Ik0zNzExIDQwNTAgYy0xNjggLTUgLTE4NSAtNyAtMTk1IC0yNCAtNiAtMTEgLTIzIC0zOCAtMzkgLTYwIC0xNQotMjMgLTUzIC03OSAtODQgLTEyNiAtMzIgLTQ3IC02MyAtODkgLTcwIC05MyAtNyAtNCAtMTMgLTE0IC0xMyAtMjEgMCAtNyAtOQotMjEgLTIwIC0zMSAtMTEgLTEwIC0yMCAtMjMgLTIwIC0zMCAwIC02IC0xMSAtMjEgLTI1IC0zMyAtMTQgLTEyIC0yNSAtMjcKLTI1IC0zMyAwIC02IC0xNCAtMjggLTMwIC00OSAtMzkgLTUwIC0xMzMgLTE4MyAtMTY4IC0yMzkgLTE1IC0yNSAtMzYgLTU1Ci00OCAtNjcgLTExIC0xMiAtMzIgLTQxIC00NyAtNjUgLTE0IC0yNCAtNDIgLTYyIC02MiAtODQgLTIwIC0yMiAtNDMgLTUxIC01MAotNjUgLTEyIC0yNCAtNjAgLTg4IC04OCAtMTIwIC03IC04IC0yNiAtMzUgLTQwIC02MCAtMTUgLTI1IC00MyAtNjUgLTYyIC05MAotMTggLTI1IC0zNCAtNTAgLTM0IC01NyAtMSAtNiAtOSAtMTggLTE4IC0yNSAtMTAgLTcgLTI3IC0zMCAtMzcgLTUwIC0xMCAtMjEKLTI4IC00NSAtMzggLTU1IC0xOSAtMTcgLTIxIC0xNSAtNjkgMzcgLTI3IDI5IC01MiA2MyAtNTUgNzQgLTQgMTIgLTI0IDM4Ci00NSA1OSAtMjEgMjEgLTQ5IDU2IC02MCA3OSAtMTIgMjMgLTM1IDU2IC01MiA3MiAtMTYgMTcgLTM2IDQ2IC00NSA2NiAtOCAxOQotMjggNDggLTQ1IDY0IC0xNyAxNiAtNDEgNTAgLTU0IDc1IC0xNCAyNSAtMzEgNTEgLTQwIDU4IC0xNSAxMiAtMjcgMzAgLTU1CjgyIC03IDEzIC0yNCAzNyAtMzkgNTIgLTE1IDE2IC00MSA1NCAtNTggODQgLTE3IDMwIC0zOSA1OCAtNDggNjQgLTEwIDUgLTI5CjMwIC00MyA1NiAtMTQgMjYgLTQwIDYzIC01NyA4MyAtMTggMjAgLTM2IDQ1IC0zOSA1NiAtMyAxMiAtMjQgNDIgLTQ1IDY4IC0yMQoyNiAtMzkgNTEgLTM5IDU2IDAgNiAtMTcgMzIgLTM3IDU5IC00NSA1OCAtNjAgODEgLTczIDExMCAtNSAxMiAtMTggMjcgLTMwCjMzIC0xMSA2IC0yMCAxNyAtMjAgMjQgMCA3IC05IDI1IC0yMSA0MCAtMjAgMjYgLTIwIDI2IC0yMjQgMjYgLTExMiAwIC0yMDYKLTQgLTIwOSAtOCAtOCAtMTQgLTEwIC0zMDAyIC0xIC0zMDEwIDkgLTkgMzM2IC0xNiAzODkgLTggMjMgNCA0NyAxMCA1NCAxNQoxMSA2IDEzIDIwNSAxMyAxMDU4IDAgNzk0IC0zIDEwNTcgLTEyIDEwNzcgLTEwIDIxIC0xMCAyOSAxIDM5IDEwIDkgMTMgOSAxNwotMSAzIC03IDE1IC0yNSAyNyAtNDAgMTIgLTE1IDMzIC00OCA0NiAtNzUgMTQgLTI2IDMyIC00OSA0MCAtNTIgOCAtMyAyNCAtMjQKMzUgLTQ3IDExIC0yNCAyNyAtNTAgMzUgLTU4IDggLTkgMzcgLTQ5IDY1IC05MCAyNyAtNDEgNTUgLTc4IDYxIC04MiA2IC00IDMzCi00MCA2MCAtODAgMjcgLTQwIDUyIC03NSA1NiAtNzggMTMgLTEwIDY4IC05NSA2OCAtMTA2IDAgLTcgNiAtMTQgMTQgLTE3IDcKLTMgMjYgLTI3IDQxIC01NCAxNSAtMjYgMzUgLTU1IDQ0IC02NCA5IC05IDM0IC00MyA1NiAtNzUgMjIgLTMyIDQ5IC02OCA2MAotODAgMTEgLTEyIDI1IC0zMCAzMiAtNDAgNyAtMTEgMjcgLTQzIDQ1IC03MSAxOCAtMjkgNDEgLTU1IDUxIC01OSA5IC0zIDE3Ci0xMCAxNyAtMTUgMCAtNiAxMSAtMjYgMjUgLTQ2IDI3IC00MCA3NSAtNjYgMTA5IC01NyAxMiAzIDMzIDEgNDYgLTQgMjAgLTgKMzUgLTQgNzIgMTcgMjcgMTQgNDggMzEgNDggMzcgMCA2IDkgMTkgMjAgMjkgMTEgMTAgMjAgMjMgMjAgMzAgMCAxMSAyMiAzOQo2NSA4NiA4IDkgMTUgMjIgMTUgMzEgMCA4IDkgMjMgMjAgMzMgMTEgMTAgMjAgMjQgMjAgMzIgMCA3IDcgMTYgMTUgMTkgOCAzCjI2IDI3IDQxIDUyIDE1IDI2IDM1IDU2IDQ1IDY3IDEwIDExIDI3IDMwIDM5IDQzIDExIDEyIDIwIDI4IDIwIDM1IDAgMTQgMjMKNDggNTYgODEgMTEgMTIgMzMgNDEgNDcgNjYgMTUgMjUgNDMgNjMgNjMgODUgMjAgMjEgNDcgNTkgNjAgODQgMTMgMjQgMzMgNTAKNDQgNTggMTEgOCAyMCAyMSAyMCAyOSAwIDggNCAxNCAxMCAxNCA1IDAgMTIgMTEgMTYgMjQgMyAxMyAxNSAzMyAyNyA0NCAzOAozNiA5NyAxMTUgOTcgMTMwIDAgMyA5IDE1IDIwIDI3IDQ2IDQ5IDU4IDY0IDY1IDg3IDkgMjkgMzUgNTkgNDYgNTIgNSAtMiA5Ci00OTQgOSAtMTA5MiAwIC02MDQgNCAtMTA5MCA5IC0xMDk1IDUgLTUgMTA0IC03IDIyMSAtNSAxOTYgMyAyMTMgNCAyMjYgMjIKMTIgMTcgMTQgMjM3IDE0IDE0OTYgMCAxMTY2IC0zIDE0ODAgLTEyIDE0OTIgLTcgOSAtMjYgMTcgLTQzIDE5IC0xNiAyIC0xMTMKMiAtMjE0IC0xeiIvPgo8cGF0aCBkPSJNNjIyOSA0MDQzIGMtMTYgLTcgLTI5IC0xOCAtMzAgLTI1IDAgLTcgLTEgLTY3NCAtMyAtMTQ4MyAtMiAtMTQ3MAotMiAtMTQ3MCAyMCAtMTQ5MSAyMSAtMjIgMjEgLTIyIDEwNDAgLTIwIDU2MSAxIDEwMjUgNSAxMDMxIDkgMTcgMTAgMTYgNDAyIDAKNDE1IC04IDcgLTI5OSAxMCAtNzg2IDExIC03NzQgMCAtNzc0IDAgLTc5NyAyMyAtMjMgMjMgLTIzIDIzIC0yNiA0MjggLTEgMjIzCjIgNDExIDYgNDE4IDcgMTEgMTM1IDEyIDY5NiA3IDY4OSAtNiA2ODkgLTYgNzA5IDE3IDIwIDIwIDIxIDM0IDIxIDIwMSAwIDEwNAotNCAxODYgLTEwIDE5OCAtMTAgMTggLTI5IDE5IC03MTAgMTkgLTU0OCAwIC03MDEgMyAtNzA3IDEzIC00IDYgLTggMTY3IC05CjM1NyAtMSAzODUgMyA0MTYgNTggNDYwIDMyIDI1IDMyIDI1IDc1NCAyMiA1MDkgLTMgNzMzIDAgNzYyIDggNDIgMTEgNDIgMTEKNDIgMjA0IDAgMTQ5IC0zIDE5NiAtMTMgMjA1IC0yMCAxNiAtMjAwOSAyMCAtMjA0OCA0eiIvPgo8cGF0aCBkPSJNMTA3MTMgNDA1MCBjLTEwMSAtMyAtMTg2IC05IC0xOTIgLTE1IC0xMyAtMTMgLTEzIC0yOSAtMTIgLTE2MzIgMQotMTM2MSAxIC0xMzYxIDMzIC0xMzcyIDM2IC0xMyAzOTYgLTE1IDQxNSAtMyA4IDUgMTIgMzEyIDE1IDExMDAgMiA2MDAgNAoxMDkyIDUgMTA5MiAwIDAgMTcgLTI0IDM3IC01MiAyMCAtMjkgNTQgLTc4IDc2IC0xMDggNzQgLTEwMSAxMDAgLTEzOSAxMDAKLTE0NSAwIC0zIDI2IC0zOSA1OCAtODAgMzEgLTQxIDc1IC05OSA5NyAtMTMwIDIyIC0zMSA1MCAtNjkgNjMgLTg0IDEyIC0xNgoyMiAtMzQgMjIgLTQwIDAgLTUgOSAtMTUgMjAgLTIxIDExIC02IDIwIC0xNyAyMCAtMjQgMCAtNyA5IC0yMSAyMCAtMzEgMTEKLTEwIDIwIC0yMiAyMCAtMjggMCAtNSAxOCAtMzEgNDAgLTU3IDIyIC0yNiA0MCAtNTAgNDAgLTUzIDAgLTMgMTUgLTI3IDMzCi01MiAxNyAtMjYgMzcgLTU0IDQyIC02MyA2IC0xMCAyNCAtMzcgNDAgLTYxIDE3IC0yNCAzNSAtNTEgNDAgLTYwIDYgLTEwIDI0Ci0zNSA0MCAtNTYgMTcgLTIyIDQ0IC01OSA2MCAtODMgMTUgLTI0IDQxIC01MiA1NiAtNjMgMjIgLTE2IDM3IC0xOCA5MCAtMTMKMzUgMyA3OCAxMiA5NCAxOSAzNiAxNiA5OCA5MSAxMjQgMTUyIDYgMTIgMTYgMjUgMjMgMzAgMTYgMTAgNTggNjkgNTggODEgMCA1CjExIDIyIDI1IDM4IDQ1IDUxIDUwIDU4IDYzIDg0IDIxIDQzIDM2IDY0IDc1IDEwNCAyMCAyMiAzNyA0NSAzNyA1MSAwIDExIDI3CjQ2IDcwIDkwIDExIDEyIDIwIDI0IDIwIDI4IDAgMTEgNDMgNzEgNTggODAgNiA0IDEyIDE0IDEyIDIyIDAgOCA5IDE5IDE5IDI1CjExIDUgMjMgMjAgMjcgMzIgOCAyNyA0NCA4MCA2MSA5MSA2IDQgMjIgMjggMzUgNTMgMTIgMjUgMjkgNTEgMzggNTggMTkgMTQKMTAwIDEzMyAxMDAgMTQ3IDAgNSAxMSAxNCAyNSAxOSAxNCA1IDI1IDE3IDI1IDI4IDAgMTYgMjggNTIgNDEgNTIgMiAwIDQKLTQ4NiA1IC0xMDgwIDAgLTU5NCA0IC0xMDgzIDggLTEwODcgMTAgLTEwIDQyNSAtMTEgNDQ5IC0xIDE2IDcgMTcgODYgMTUKMTUxMCBsLTMgMTUwMyAtMjE0IDMgYy0xODkgMiAtMjE2IDAgLTIzMiAtMTQgLTExIC0xMCAtMTkgLTIzIC0xOSAtMzEgMCAtNwotOSAtMjEgLTIwIC0zMCAtMTEgLTEwIC0yMCAtMjMgLTIwIC0zMCAwIC03IC05IC0xOCAtMjAgLTI1IC0xMSAtNyAtMjAgLTE3Ci0yMCAtMjIgMCAtMTAgLTUwIC04NyAtNjIgLTk2IC05IC03IC01OCAtODAgLTU4IC04NyAwIC0zIC0xNyAtMjYgLTM3IC01MgotNTMgLTY0IC04MyAtMTA4IC04MyAtMTIwIDAgLTYgLTkgLTE1IC0xOSAtMjEgLTExIC01IC0yMyAtMjAgLTI3IC0zMiAtMyAtMTMKLTMxIC01MyAtNjAgLTkwIC0zMCAtMzcgLTU0IC03MSAtNTQgLTc2IDAgLTUgLTkgLTE3IC0yMCAtMjcgLTExIC0xMCAtMjAgLTI0Ci0yMCAtMzIgMCAtNyAtNiAtMTYgLTEzIC0xOSAtOCAtMyAtMzcgLTM5IC02NiAtODIgLTI4IC00MiAtNjcgLTk3IC04NiAtMTIyCi0xOCAtMjUgLTM0IC01MSAtMzQgLTU3IC0xIC03IC0xMCAtMTggLTIxIC0yNSAtMTEgLTcgLTIwIC0xOCAtMjAgLTIzIDAgLTEwCi03IC0yMCAtNTYgLTgzIC0xMSAtMTUgLTM1IC01MSAtNTQgLTc5IC0xOCAtMjkgLTM3IC01MyAtNDIgLTUzIC00IDAgLTggLTYKLTggLTE0IDAgLTggLTggLTIxIC0xOCAtMjggLTEwIC03IC0zMyAtMzcgLTUyIC02NSAtMTggLTI5IC0zNiAtNTMgLTM5IC01MwotMTAgMCAtNTUgNTQgLTk0IDExMiAtMTkgMjkgLTQ5IDY4IC02NiA4NyAtMTcgMTkgLTMxIDQ1IC0zMSA1OCAwIDEzIC02IDIzCi0xNCAyMyAtOCAwIC0xOCA5IC0yMSAyMCAtMyAxMSAtMTEgMjAgLTE2IDIwIC02IDAgLTE2IDE1IC0yNCAzMyAtOCAxOSAtMjgKNDkgLTQ2IDY4IC0xOCAxOSAtNDMgNTQgLTU2IDc5IC0xNCAyNSAtMzEgNTAgLTQwIDU3IC0xNiAxMiAtMzEgMzUgLTU1IDgzCi0xMyAyNyAtMjkgNDcgLTYyIDgwIC0xOCAxOCAtMzUgNDQgLTU1IDg1IC01IDExIC0yOCA0MCAtNTAgNjQgLTIzIDI1IC00MSA1MAotNDEgNTggMCA3IC03IDIxIC0xNSAzMSAtNTQgNjIgLTY1IDc3IC02NSA5MSAwIDkgLTkgMjIgLTIwIDI5IC0xMSA3IC0yMCAxOAotMjAgMjYgMCA3IC05IDIxIC0yMCAzMSAtMTEgMTAgLTIwIDIzIC0yMCAzMCAwIDcgLTkgMjAgLTIwIDMwIC0xMSAxMCAtMjAgMjMKLTIwIDI5IDAgNyAtOSAxOSAtMjAgMjkgLTExIDkgLTIwIDI1IC0yMCAzNCAwIDEwIC05IDI0IC0yMCAzMSAtMTEgNyAtMjAgMTkKLTIwIDI3IDAgOCAtNSAxNSAtMTAgMTUgLTYgMCAtMTYgMTIgLTIyIDI4IC0yMiA1MCAtNjkgMTAwIC05NiAxMDMgLTE1IDIKLTEwOSAyIC0yMDkgLTF6Ii8+CjxwYXRoIGQ9Ik0yMDM5NyA0MDQzIGMtMTQgLTE0IC02IC03MSAxMyAtOTYgMTEgLTE0IDIwIC0zOSAyMCAtNTYgMCAtMjAgNwotMzQgMjAgLTQxIDEzIC03IDIwIC0yMSAyMCAtNDEgMCAtMTcgOSAtNDIgMjAgLTU2IDExIC0xNCAyMCAtMzcgMjAgLTUwIDAKLTE0IDkgLTM2IDIwIC01MCAxMSAtMTQgMjAgLTM4IDIwIC01MyAwIC0xNSA3IC0zMyAxNSAtNDAgOCAtNyAxNyAtMjggMjEgLTQ5CjQgLTIwIDE1IC00NyAyNSAtNjAgMTEgLTEzIDE5IC0zNCAxOSAtNDYgMCAtMTIgNyAtMjggMTUgLTM1IDggLTcgMTggLTMwIDIxCi01MSA0IC0yMSAxMyAtNDQgMjAgLTUwIDggLTYgMTcgLTI5IDIwIC01MSA0IC0yMiAxNSAtNDUgMjUgLTUxIDEzIC04IDE5IC0yMwoxOSAtNDUgMCAtMTkgOSAtNDUgMjAgLTU5IDExIC0xNCAyMCAtMzcgMjAgLTUwIDAgLTE0IDkgLTM2IDIwIC01MCAxMSAtMTQgMjAKLTM3IDIwIC01MCAwIC0xNCA5IC0zNiAyMCAtNTAgMTEgLTE0IDIwIC0zNSAyMCAtNDcgMCAtMTEgOSAtMzQgMjAgLTUxIDExCi0xNiAyMCAtMzkgMjAgLTQ5IDAgLTExIDcgLTI3IDE1IC0zNiA5IC0xMCAxOSAtMzUgMjIgLTU1IDMgLTIxIDE0IC00NiAyNQotNTcgMTAgLTEwIDE4IC0zMiAxOCAtNDkgMCAtMTggNyAtMzcgMTUgLTQzIDkgLTYgMTggLTI5IDIyIC01MSAzIC0yMiAxNSAtNDYKMjUgLTUzIDEyIC05IDE4IC0yNiAxOCAtNDggMCAtMjEgOSAtNDcgMjAgLTYxIDExIC0xNCAyMCAtMzUgMjAgLTQ1IDAgLTExIDkKLTMxIDIwIC00NSAxMSAtMTQgMjAgLTM4IDIwIC01MyAwIC0xNSA3IC0zMyAxNSAtNDAgOCAtNyAxNyAtMjggMjEgLTQ5IDQgLTIwCjE1IC00NyAyNSAtNjAgMTEgLTEzIDE5IC0zNiAxOSAtNTAgMCAtMTUgOSAtMzUgMjEgLTQ1IDE1IC0xMyAyMCAtMjUgMTYgLTQ1Ci00IC0xOSAtMSAtMzAgMTIgLTM4IDEwIC02IDIxIC0yOSAyNSAtNTIgNCAtMjQgMTQgLTQ2IDI3IC01NSAxNiAtMTEgMjAgLTIyCjE3IC00NiAtMyAtMjMgMCAtMzUgMTQgLTQ0IDEwIC04IDIyIC0zMSAyNSAtNTIgMyAtMjIgMTQgLTQ3IDI0IC01NyAxMSAtMTAKMTkgLTMxIDE5IC00NiAwIC0xNiA3IC0zNCAxNSAtNDEgOCAtNyAxNyAtMjggMjEgLTQ5IDQgLTIwIDE1IC00NyAyNSAtNjAgMTEKLTEzIDE5IC0zNSAxOSAtNDggMCAtMTQgOSAtMzYgMjAgLTUwIDEyIC0xNiAxOCAtMzQgMTQgLTQ1IC0zIC0xMiA0IC0zMCAyMAotNDkgMTQgLTE3IDI2IC0zOSAyNiAtNDkgMCAtMTAgNiAtMjAgMTQgLTIzIDI1IC0xMCA0MTkgLTYgNDM4IDQgMTAgNSAxOCAxNgoxOCAyMyAwIDggNyAxOSAxNSAyNiA4IDcgMTUgMjUgMTUgNDAgMCAxNSA5IDM5IDIxIDU0IDExIDE0IDIyIDQyIDI0IDYyIDIgMTkKMTAgNDMgMTkgNTMgOSAxMCAxNiAyNyAxNiAzOCAwIDExIDggMzEgMTkgNDQgMTAgMTMgMjEgNDAgMjUgNjAgNCAyMSAxMyA0MgoyMSA0OSA4IDcgMTUgMjUgMTUgNDAgMCAxNSA5IDM5IDIwIDUzIDExIDE0IDIwIDM0IDIwIDQ1IDAgMTAgOSAzMSAyMCA0NSAxMQoxNCAyMCA0MCAyMCA1OSAwIDIyIDYgMzcgMTkgNDUgMTAgNyAyMSAyOSAyNSA1MyAzIDIyIDEzIDQzIDIxIDQ2IDkgNCAxNSAxOQoxNSA0MCAwIDIxIDggNDIgMjAgNTQgMTEgMTEgMjAgMzEgMjAgNDUgMCAxNCA5IDMzIDIwIDQyIDExIDkgMjIgMzYgMjYgNjAgMwoyNCAxMiA0NyAxOSA1MSA3IDQgMTUgMjMgMTYgNDIgMiAxOSAxMiA0MSAyMSA0OCAxMCA3IDE4IDI2IDE4IDQxIDAgMTYgOSA0MAoyMCA1NCAxMSAxNCAyMCAzNiAyMCA1MCAwIDEzIDggMzUgMTkgNDggMTAgMTMgMjEgNDAgMjUgNjAgNCAyMSAxMyA0MiAyMSA0OQo4IDcgMTUgMjkgMTUgNDkgMCAyNSA2IDQwIDIwIDQ5IDExIDcgMjAgMjIgMjAgMzMgMCAxMiA5IDM2IDE5IDUzIDEwIDE3IDIyCjQ1IDI2IDYzIDMgMTcgMTMgMzcgMjEgNDQgOCA2IDE0IDI2IDE0IDQ0IDAgMTkgOCAzOSAxOSA0OSAxMCAxMCAyMiAzMiAyNSA1MQo0IDE4IDEzIDM4IDIxIDQ1IDggNyAxNSAyNSAxNSA0MCAwIDE1IDkgMzkgMjAgNTMgMTEgMTQgMjAgMzYgMjAgNTAgMCAxMyAxMAozNyAyMiA1MyAxNCAxNyAyMSAzOCAxOSA1NyAtMiAyMCAzIDMzIDE3IDQzIDExIDcgMjIgMzAgMjYgNTIgMyAyMSAxNCA0NiAyNAo1NSA5IDkgMTkgMjggMjAgNDMgMSAxNSA5IDM1IDE3IDQ0IDggOSAxNSAzMSAxNSA0OCAwIDE5IDcgMzYgMTggNDQgMTAgNyAyMgozMSAyNSA1MyA0IDIyIDEzIDQ1IDIyIDUxIDkgNiAxNSAyNyAxNSA0NyAwIDI2IDYgMzkgMjAgNDcgMTIgNiAyMCAyMSAyMCAzNgowIDE1IDggNDMgMTkgNjMgMTAgMjAgMjcgNTUgMzcgNzkgMTUgMzcgMTYgNDUgMyA1MyAtOCA1IC0xMTYgOCAtMjQ0IDYgLTIyOQotMiAtMjMwIC0yIC0yMzMgLTI0IC0yIC0xMiAtMTIgLTI1IC0yMyAtMjggLTEzIC00IC0xOSAtMTUgLTE5IC0zNSAwIC0xNiAtMTEKLTQyIC0yNSAtNTkgLTE4IC0yMSAtMjQgLTM3IC0yMCAtNTMgNCAtMTYgLTEgLTMzIC0xNSAtNTEgLTEyIC0xNSAtMjQgLTQyCi0yNyAtNjIgLTMgLTE5IC0xMiAtNDAgLTE5IC00NiAtOCAtNiAtMTQgLTI2IC0xNCAtNDUgMCAtMjEgLTkgLTQyIC0yNSAtNjAKLTE2IC0xNyAtMjUgLTM5IC0yNSAtNTkgMCAtMTggLTcgLTM4IC0xNSAtNDUgLTggLTcgLTE1IC0yNSAtMTUgLTQwIDAgLTE1IC04Ci0zNSAtMTkgLTQ0IC0xMCAtOSAtMjEgLTM0IC0yNSAtNTUgLTMgLTIxIC0xMyAtNDQgLTIxIC01MSAtOCAtNyAtMTUgLTI5IC0xNQotNDkgMCAtMjUgLTYgLTQwIC0xOSAtNDggLTExIC03IC0yMSAtMjkgLTI1IC01NyAtNSAtMjkgLTE0IC01MCAtMjUgLTU1IC0xMwotNyAtMTYgLTE4IC0xMyAtMzkgMyAtMjEgLTMgLTM2IC0yMiAtNTcgLTE3IC0xOSAtMjYgLTM5IC0yNiAtNjIgMCAtMjEgLTYKLTM2IC0xNSAtMzkgLTkgLTQgLTE1IC0xOSAtMTUgLTQwIDAgLTIxIC04IC00MiAtMjEgLTU1IC0xMSAtMTEgLTIzIC0zNiAtMjYKLTU1IC0zIC0xOCAtMTIgLTM5IC0xOSAtNDUgLTggLTYgLTE0IC0yOCAtMTQgLTQ4IDAgLTI0IC02IC00MCAtMTkgLTQ4IC0xMAotNiAtMjEgLTI4IC0yNCAtNTEgLTQgLTIxIC0xNSAtNDYgLTI1IC01NiAtMTIgLTEwIC0xNyAtMjUgLTE1IC00MCAzIC0xNSAtMgotMzEgLTE0IC00MyAtMTEgLTExIC0yMyAtMzcgLTI2IC01OCAtMyAtMjAgLTE0IC00NiAtMjQgLTU3IC0xMSAtMTIgLTE2IC0zMQotMTQgLTUwIDIgLTIxIC0zIC0zNCAtMTcgLTQ0IC0xMSAtNyAtMjIgLTMwIC0yNiAtNTIgLTMgLTIyIC0xMyAtNDUgLTIxIC01MgotOCAtNyAtMTUgLTI1IC0xNSAtNDAgMCAtMTUgLTggLTM4IC0xOSAtNTEgLTEwIC0xMyAtMjEgLTQwIC0yNSAtNjAgLTQgLTIxCi0xMyAtNDIgLTIxIC00OSAtOCAtNyAtMTUgLTI4IC0xNSAtNDggMCAtMTkgLTcgLTQ0IC0xNyAtNTQgLTkgLTEwIC0yNiAtNDYKLTM3IC04MSAtMjIgLTY2IC00MSAtNzQgLTQxIC0xNyAwIDIzIC04IDQzIC0yMiA1OCAtMTQgMTMgLTIzIDM0IC0yMyA1MiAwIDE2Ci03IDMzIC0xNSAzOCAtOSA0IC0xOCAyNiAtMjIgNDggLTMgMjEgLTEyIDQzIC0xOSA0NyAtOCA0IC0xNyAyNiAtMjAgNDcgLTQKMjIgLTE1IDQ3IC0yNSA1NiAtMTEgOSAtMTkgMjkgLTE5IDQ0IDAgMTUgLTcgMzMgLTE1IDQwIC05IDcgLTE1IDI5IC0xNSA1MCAwCjI5IC02IDQzIC0yNiA1OSAtMTkgMTUgLTI1IDI4IC0yMiA1MCAxIDE4IC00IDM3IC0xNSA0OSAtMTAgMTEgLTIwIDM3IC0yNCA1OAotMyAyMiAtMTIgNDQgLTIwIDUxIC04IDYgLTE3IDMwIC0yMCA1NCAtMyAyMyAtMTUgNTEgLTI1IDYxIC0xMiAxMiAtMTggMzAKLTE2IDQ4IDIgMjAgLTQgMzQgLTE2IDQzIC0xMiA5IC0xOSAyNSAtMTggNDUgMCAxOCAtNyAzNyAtMTggNDcgLTExIDEwIC0yMwozNCAtMjYgNTQgLTQgMjAgLTE2IDQyIC0yNiA1MCAtMTUgMTAgLTE5IDIyIC0xNSA0NCAzIDIyIC0xIDM2IC0xNSA0NyAtMTAgOAotMjEgMzMgLTI1IDU1IC0zIDIyIC0xMyA0NSAtMjEgNTEgLTkgNiAtMTUgMjYgLTE1IDQ1IDAgMjEgLTkgNDUgLTIzIDYyIC0xMwoxNiAtMjQgMzkgLTI0IDUzIDAgMTMgLTkgMzMgLTIxIDQ1IC0xNiAxNiAtMjAgMjkgLTE1IDUwIDQgMjEgMSAzMSAtMTMgMzgKLTExIDcgLTIwIDI2IC0yNCA1MiAtMyAyNiAtMTMgNDYgLTI3IDU2IC0xNyAxMiAtMjEgMjMgLTE3IDQ4IDQgMjQgMSAzNCAtMTQKNDMgLTEyIDggLTE5IDIzIC0xOSA0MSAwIDE3IC0xMSA0MyAtMjYgNjAgLTE2IDE5IC0yNCA0MCAtMjIgNTUgMSAxMyAtNCAzMgotMTMgNDMgLTkgMTAgLTIwIDM2IC0yNCA1OCAtMyAyMSAtMTQgNDQgLTIyIDUxIC0xMCA2IC0xNiAyNiAtMTYgNDUgMCAyMSAtOQo0NSAtMjMgNjIgLTEzIDE2IC0yNCA0MSAtMjQgNTYgMCAxNSAtNSAzMiAtMTIgMzkgLTkgOSAtNzcgMTIgLTI0MyAxMiAtMTI4IDAKLTIzNSAtMyAtMjM4IC03eiIvPgo8cGF0aCBkPSJNMjU4OTcgNDAyMiBjLTE1IC0xNSAtMjcgLTM3IC0yNyAtNDkgMCAtMTEgLTkgLTMyIC0yMCAtNDYgLTExIC0xNAotMjAgLTM2IC0yMCAtNTAgMCAtMTMgLTkgLTM2IC0yMSAtNTEgLTExIC0xNSAtMjMgLTQxIC0yNiAtNTkgLTMgLTE3IC0xMSAtMzkKLTE5IC00OCAtOCAtOCAtMTQgLTI3IC0xNCAtNDEgMCAtMTQgLTkgLTM3IC0yMCAtNTEgLTExIC0xNCAtMjMgLTM5IC0yNiAtNTYKLTQgLTE3IC0xMyAtMzYgLTIwIC00MiAtOCAtNiAtMTQgLTIyIC0xNCAtMzQgMCAtMTIgLTkgLTM0IC0yMCAtNDggLTExIC0xNAotMjAgLTM4IC0yMCAtNTQgMCAtMTcgLTggLTMzIC0yMCAtNDEgLTExIC03IC0yMCAtMjMgLTIwIC0zNiAwIC0xMyAtOSAtMzUKLTIwIC00OSAtMTEgLTE0IC0yMCAtMzIgLTIwIC00MCAwIC04IC05IC0yNiAtMjEgLTQxIC0xMSAtMTQgLTIyIC00MyAtMjQgLTYzCi0yIC0yMCAtMTEgLTQyIC0xOSAtNDkgLTkgLTYgLTE2IC0yMiAtMTYgLTM2IDAgLTE0IC05IC0zNyAtMjAgLTUxIC0xMSAtMTQKLTIwIC0zNiAtMjAgLTUwIDAgLTEzIC05IC0zNiAtMjAgLTUwIC0xMSAtMTQgLTIwIC0zNiAtMjAgLTUwIDAgLTEzIC05IC0zMgotMjAgLTQyIC0xMSAtMTAgLTIwIC0yNiAtMjAgLTM2IDAgLTIzIC0yMSAtNjkgLTMxIC02OSAtNCAwIC0xMSAtMTUgLTE0IC0zMgotNCAtMTggLTEzIC00MCAtMjAgLTQ4IC03IC04IC0xNSAtMzEgLTE5IC01MiAtNCAtMjAgLTEzIC0zOSAtMjEgLTQyIC05IC0zCi0xNSAtMTggLTE1IC0zNiAwIC0xOCAtOCAtMzcgLTIwIC00NyAtMTEgLTEwIC0yMCAtMjkgLTIwIC00NCAwIC0xNCAtOSAtMzgKLTIwIC01MiAtMTEgLTE0IC0yMCAtNDAgLTIwIC02MCAwIC0yNyAtNSAtMzcgLTIwIC00MiAtMTQgLTQgLTIwIC0xNSAtMjAgLTM0CjAgLTE2IC04IC0zOSAtMTggLTUyIC0xMSAtMTMgLTIyIC0zNiAtMjUgLTUxIC00IC0xNSAtMTMgLTMzIC0yMCAtNDAgLTggLTcKLTE3IC0zMCAtMjEgLTUwIC0zIC0yMCAtMTMgLTQxIC0yMSAtNDggLTggLTcgLTE1IC0yMyAtMTUgLTM2IDAgLTEzIC05IC0zMwotMjAgLTQ0IC0xMSAtMTEgLTIwIC0zMSAtMjAgLTQ0IDAgLTEzIC05IC0zNSAtMjAgLTQ5IC0xMSAtMTQgLTIwIC0zNCAtMjAKLTQ1IDAgLTEwIC05IC0zMSAtMjAgLTQ1IC0xMSAtMTQgLTIwIC00MCAtMjAgLTU5IDAgLTIyIC02IC0zNyAtMTkgLTQ1IC0xMAotNiAtMjEgLTI5IC0yNSAtNTEgLTMgLTIyIC0xMyAtNDUgLTIxIC01MiAtOCAtNyAtMTUgLTIzIC0xNSAtMzUgMCAtMTIgLTkKLTM0IC0yMCAtNDggLTExIC0xNCAtMjAgLTM5IC0yMCAtNTUgMCAtMjIgLTYgLTMyIC0yMCAtMzcgLTE0IC00IC0yMCAtMTUgLTIwCi0zNSAwIC0xNiAtMTEgLTQyIC0yNSAtNTggLTE0IC0xNyAtMjUgLTQyIC0yNSAtNTcgMCAtMTUgLTkgLTM5IC0yMSAtNTMgLTE0Ci0xOCAtMTggLTM0IC0xNCAtNTEgNCAtMTQgMTIgLTI5IDE4IC0zMyAxOCAtMTEgNDIyIC0xMCA0NTEgMiAxNSA1IDMyIDI0IDQwCjQzIDggMTkgMTkgMzggMjUgNDEgNiA0IDExIDIwIDExIDM1IDAgMTYgOSA0MCAyMCA1NCAxMSAxNCAyMCAzNiAyMCA0OSAwIDEyCjkgMzcgMjAgNTMgMTEgMTcgMjAgNDAgMjAgNTEgMCAxMiA5IDMzIDIwIDQ3IDExIDE0IDIwIDM5IDIwIDU2IDAgMTcgNSAzMSAxMAozMSA2IDAgMTUgMTIgMjEgMjcgMTUgMzggNDIgOTkgNjggMTUzIDExIDI1IDIxIDU0IDIxIDY2IDAgMTEgOSAyOSAyMCAzOSAxMQoxMCAyMCAzMCAyMCA0NSAwIDE1IDkgMzkgMjAgNTMgMTEgMTQgMjAgMzcgMjAgNTEgMCAxNSA5IDM2IDIwIDQ4IDExIDEyIDIwCjMyIDIwIDQ0IDAgMTIgOCAzMiAxOSA0NSAxMCAxMyAyMSA0MCAyNSA2MCA0IDIxIDEzIDQyIDIxIDQ5IDggNyAxNSAyNSAxNSA0MAowIDE1IDcgMzMgMTUgNDAgOSA3IDIwIDMyIDI2IDU2IDYgMjQgMTcgNDkgMjUgNTUgOCA2IDE0IDI0IDE0IDQwIDAgMTYgOSAzOAoyMCA0OSAxMSAxMSAyMCAzMSAyMCA0NCAwIDEzIDkgMzUgMjAgNDkgMTEgMTQgMjAgMzQgMjAgNDUgMCAxMCA4IDMwIDE5IDQzCjEwIDEzIDIyIDM4IDI1IDU2IDQgMTcgMTQgMzcgMjIgNDQgOCA2IDE0IDI0IDE0IDM5IDAgMTUgOSAzNSAyMCA0NSAxMSAxMCAyMAoyOCAyMCA0MCAwIDEyIDkgMzQgMjAgNDggMTEgMTQgMjAgMzYgMjAgNDkgMCAxMiA5IDM3IDIwIDUzIDExIDE3IDIwIDQwIDIwCjUxIDAgMTIgOSAzMyAyMCA0NyAxMSAxNCAyMCAzNCAyMCA0NSAwIDEwIDkgMzEgMjAgNDUgMTEgMTQgMjAgMzkgMjAgNTUgMCAyMgo2IDMyIDIwIDM3IDEzIDQgMjAgMTUgMjAgMzMgMCAxNSA0IDMzIDkgNDEgNyAxMSAxMiA3IDI0IC0xNSA4IC0xNiAxOCAtNDQgMjIKLTYzIDQgLTE5IDE0IC00MSAyMSAtNDkgOCAtNyAxNyAtMjUgMjAgLTQwIDQgLTE1IDE1IC0zOSAyNSAtNTQgMTEgLTE0IDE5Ci0zNiAxOSAtNDcgMCAtMTIgOCAtMjkgMTggLTM5IDkgLTkgMTkgLTMwIDIwIC00NiAyIC0xNiAxMiAtNDIgMjMgLTYwIDEwIC0xNwoxOSAtMzggMTkgLTQ3IDAgLTkgOSAtMjggMjAgLTQyIDExIC0xNCAyMCAtMzQgMjAgLTQ0IDAgLTEwIDYgLTI3IDE0IC0zOCA3Ci0xMSAxNyAtMzYgMjEgLTU1IDQgLTE5IDE2IC00NyAyNiAtNjIgMTEgLTE0IDE5IC0zMyAxOSAtNDIgMCAtOSA5IC0zMyAyMAotNTMgMTEgLTIxIDIwIC00NyAyMCAtNTggMCAtMTEgOSAtMzEgMjAgLTQ1IDExIC0xNCAyMCAtMzcgMjAgLTUxIDAgLTE1IDcKLTMyIDE1IC0zOSA4IC03IDE3IC0yNyAyMSAtNDYgMyAtMTkgMTAgLTM2IDE0IC0zOSA1IC0zIDE0IC0yMiAyMSAtNDMgNiAtMjAKMjAgLTQ5IDMwIC02NCAxMSAtMTQgMTkgLTMzIDE5IC00MSAwIC04IDkgLTI2IDIwIC00MCAxMSAtMTQgMjAgLTM0IDIwIC00NCAwCi0xMSA3IC0yOCAxNSAtMzkgOCAtMTAgMTUgLTI2IDE1IC0zNCAwIC04IDExIC0zNiAyNSAtNjIgMTQgLTI2IDI1IC01MyAyNQotNjEgMCAtOCA5IC0yNiAyMCAtNDAgMTEgLTE0IDIwIC0zOSAyMCAtNTUgMCAtMTYgNiAtMzUgMTQgLTQxIDggLTcgMTggLTI3CjIyIC00NCAzIC0xOCAxNSAtNDggMjQgLTY3IDM3IC03MiA2MCAtMTI4IDYwIC0xNDUgMCAtOSA5IC0yOCAyMCAtNDIgMTEgLTE0CjIwIC0zNSAyMCAtNDcgMCAtMTIgNiAtMzAgMTQgLTQxIDcgLTExIDE3IC0zNiAyMSAtNTUgNCAtMTkgMTYgLTQ3IDI2IC02MiAxMQotMTQgMTkgLTM3IDE5IC01MSAwIC0xMyA3IC0zMCAxNSAtMzcgOCAtNyAxNyAtMjcgMjEgLTQ2IDMgLTE4IDEzIC0zOSAyMiAtNDYKMTEgLTEwIDcwIC0xMyAyMzEgLTEzIDExOSAwIDIyOSAzIDI0NCA4IDIzIDggMjcgMTQgMjIgMzEgLTQgMTEgLTkgMzQgLTEyIDQ5Ci0zIDE2IC0xNCAzNCAtMjQgNDAgLTEzIDggLTE5IDIzIC0xOSA0OCAwIDIzIC01IDM5IC0xNCA0MiAtOCAzIC0xOCAyMiAtMjEKNDEgLTQgMTkgLTEzIDQwIC0yMSA0NyAtOCA2IC0xNCAyMSAtMTQgMzMgMCAxMiAtMTEgMzcgLTI1IDU2IC0xNCAxOSAtMjUgNDQKLTI1IDU3IDAgMTMgLTkgMzIgLTIwIDQzIC0xMSAxMSAtMjAgMzEgLTIwIDQ1IDAgMTMgLTkgMzkgLTIwIDU3IC0xMSAxOCAtMjAKNDMgLTIwIDU1IDAgMTMgLTkgMjggLTIwIDM1IC0xNCA5IC0yMCAyNCAtMjAgNDkgMCAyMiAtNiAzOSAtMTQgNDIgLTcgMyAtMTcKMjIgLTIxIDQzIC0zIDIxIC0xNSA0OSAtMjYgNjIgLTEwIDE0IC0xOSAzNSAtMTkgNDcgMCAxMiAtOSAzMCAtMjAgNDAgLTExIDEwCi0yMCAzMSAtMjAgNDYgMCAxOSAtNiAzMCAtMjAgMzQgLTE0IDUgLTIwIDE1IC0yMCAzNyAwIDE3IC02IDM5IC0xNCA0NyAtOCA5Ci0xNiAzMSAtMTkgNDggLTMgMTggLTE1IDQ0IC0yNiA1OSAtMTIgMTUgLTIxIDM4IC0yMSA1MSAwIDE0IC05IDM2IC0yMCA1MAotMTEgMTQgLTIwIDM4IC0yMCA1MyAwIDE1IC05IDM1IC0yMCA0NSAtMTEgMTAgLTIwIDMxIC0yMCA0NiAwIDE4IC04IDM0IC0yMAo0MSAtMTIgOCAtMjAgMjQgLTIwIDQxIDAgMTYgLTkgNDAgLTIwIDU0IC0xMSAxNCAtMjAgMzcgLTIwIDUwIDAgMTMgLTcgMzEKLTE1IDM5IC04IDkgLTE4IDI3IC0yMiA0MiAtMyAxNSAtMTQgMzggLTI1IDUxIC0xMCAxMyAtMTggMzQgLTE4IDQ3IDAgMTMgLTkKMjkgLTIwIDM2IC0xMiA4IC0yMCAyNCAtMjAgNDEgMCAxNiAtOSA0MCAtMjAgNTQgLTExIDE0IC0yMCAzNiAtMjAgNDggMCAxMgotNiAyOCAtMTQgMzQgLTggNyAtMTggMjcgLTIyIDQ0IC0zIDE4IC0xNSA0MyAtMjUgNTYgLTExIDEzIC0xOSAzNCAtMTkgNDcgMAoxMyAtOSAyOSAtMjAgMzYgLTEzIDggLTIwIDI0IC0yMCA0NCAwIDE3IC03IDM3IC0xNSA0NCAtOCA3IC0xOCAzMCAtMjEgNTEgLTQKMjEgLTE1IDQ2IC0yNSA1NSAtMTEgOSAtMTkgMzAgLTE5IDQ2IDAgMTcgLTkgNDEgLTIwIDU1IC0xMSAxNCAtMjAgMzUgLTIwIDQ1CjAgMTEgLTkgMzEgLTIwIDQ1IC0xMSAxNCAtMjAgMzkgLTIwIDU0IDAgMTggLTggMzQgLTIwIDQxIC0xNCA5IC0yMCAyNCAtMjAKNDkgMCAyMCAtNiA0MiAtMTQgNDggLTggNyAtMTggMjcgLTIyIDQ0IC0zIDE4IC0xNSA0MyAtMjUgNTYgLTExIDEzIC0xOSAzMQotMTkgNDAgMCA5IC03IDI3IC0xNiAzOSAtMTUgMjEgLTIwIDIyIC0yMDMgMjIgLTE4NyAwIC0xODcgMCAtMjE0IC0yOHoiLz4KPC9nPgo8L3N2Zz4KCjwvc3ZnPgo=") center/auto 23px no-repeat;border-radius:9px;box-shadow:0 2px 14px #102d2d20}
+.boot .brand{margin:0 auto 9px;width:134px;height:39px;background-size:auto 28px}
+header h1{margin-top:6px}
+.language{font-weight:600;letter-spacing:0;min-height:40px;padding:0 15px}
+#bootLang{position:absolute;top:max(16px,env(safe-area-inset-top));right:var(--edge);background:#153432}
+#panelLang{position:absolute;top:23px;right:79px;border-color:#ffffff35;background:#ffffff07;font-size:12px;min-height:36px}
+dialog:has(#panelLang:not([hidden])) .eyebrow{padding-right:125px;letter-spacing:.1em}
+dialog:has(#panelLang:not([hidden])) h2{margin-right:70px}
+html:lang(en) #serial.off small:before{content:'Hidden · '}
+:lang(en) .gallery strong,:lang(en) #bootGrid button span,:lang(en) .grid button{white-space:normal;line-height:1.18;text-align:center}
+:lang(en) .storyText p{line-height:1.65;letter-spacing:normal}
+:lang(en) .actions button{padding:0 12px;font-size:13px}
+:lang(en) .actions{flex-wrap:wrap}
+:lang(en) #serialTitle{letter-spacing:0}
+#bootGrid section:first-child>div{grid-template-columns:repeat(6,minmax(0,1fr))}
+#bootGrid section:nth-child(2)>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+#bootGrid button span{padding:0 2px}
+#bootGrid button{min-width:0}
+#bootGrid img{height:clamp(40px,7.6dvh,74px)}
+@media(min-width:711px) and (max-width:890px){
+ nav button{padding:0 12px}nav{gap:6px}
+ #keys{font-size:11px;margin-left:47px}
+}
+@media(max-width:710px){
+ .brand{width:87px;height:25px;background-size:auto 18px;border-radius:7px}
+ header h1{font-size:clamp(21px,6.25vw,29px);margin:4px 0}
+ #location{gap:5px;font-size:12px;letter-spacing:0}
+ #hereCount{font-size:10px}
+ nav{gap:5px}nav button{min-height:36px;padding:0 10px;font-size:12px}
+ nav #lang{position:absolute;right:0;top:43px;min-height:35px;padding:0 10px}
+ nav #add{top:86px;min-height:35px}
+ #doorback{top:max(155px,calc(env(safe-area-inset-top) + 140px))}
+ #panelLang{top:16px;right:67px;font-size:11px;min-height:34px;padding:0 10px}
+ dialog:has(#panelLang:not([hidden])) .eyebrow{padding-right:108px;letter-spacing:.04em;font-size:10px}
+ dialog:has(#panelLang:not([hidden])) h2{margin-right:0;font-size:22px;margin-top:15px}
+ #bootGrid section:first-child>div{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #bootGrid img{height:clamp(40px,6dvh,60px)}
+ #bootGrid button span{font-size:11px;letter-spacing:-.02em}
+ #bootLang{font-size:12px;min-height:34px;padding:0 10px;top:max(17px,env(safe-area-inset-top))}
+ .boot .brand{height:32px;width:109px;background-size:auto 23px}
+ :lang(en) .guideActions button{font-size:11px;padding:0 9px}
+ :lang(en) .catalog .gallery strong{font-size:11px;letter-spacing:-.025em}
+ :lang(en) .roomTabs button{font-size:11px}
+ :lang(en) .actions{gap:5px}
+ :lang(en) .actions button,:lang(en) #editor button{padding:0 9px;font-size:12px}
+ :lang(en) #editor .actions{flex-wrap:nowrap}
+}
+@media(max-width:360px){:root{--edge:12px}nav button{padding:0 9px}#hereCount{font-size:9px}.catalog .gallery img{height:40px}#location{max-width:169px;flex-wrap:wrap}}
+</style><link rel="preload" as="script" href="./walk-adb8e9f11394.js"><link rel="preload" as="fetch" href="./garden-5bb4cd5ab90d.bin" crossorigin><link rel="preload" as="fetch" href="./arcades-6454c593ef3f.bin" crossorigin><link rel="preload" as="fetch" href="./chapel-0ff57f1c6b2c.bin" crossorigin><link rel="preload" as="fetch" href="./plaza-4304a83133dc.bin" crossorigin><link rel="preload" as="fetch" href="./hoover-8b94fccd322b.bin" crossorigin><!-- Use the same consent controls as the rest of memova.ai. -->
+<script type="module" src="/analytics/ga4-consent.js"></script>
+<style>
+ body #memova-analytics-manage{left:var(--edge);right:auto;bottom:98px;font-size:11px;min-height:32px}
+ body #memova-analytics-choices{max-height:72dvh;overflow-y:auto;user-select:text}
+ @media(max-width:800px),(pointer:coarse){
+  body #memova-analytics-manage{bottom:28px;left:50%;transform:translateX(-50%);min-height:34px}
+  body #memova-analytics-choices .memova-consent-full{display:none}
+  body #memova-analytics-choices .memova-consent-short{display:inline}
+  body #memova-analytics-choices .memova-actions{flex-direction:row}
+  body #memova-analytics-choices .memova-actions button{width:auto;flex:1}
+ }
+</style>
+<script>
+window.addEventListener('load',()=>{
+ const dialog=document.getElementById('memova-analytics-choices')
+ if(!dialog||document.documentElement.lang!=='zh-CN')return
+ dialog.setAttribute('aria-label','分析与隐私选项')
+ const translations={
+  'strong':'分析与隐私选项',
+  '.memova-consent-full':'Memova 使用 Google Analytics 了解哪些页面和下载步骤对你有帮助。你可以允许或拒绝，也可随时更改选择。',
+  '.memova-consent-short':'允许使用 Google Analytics 改进 Memova 吗？你可以拒绝或稍后更改选择。',
+  'a':'隐私详情',
+  '[data-choice="denied"]':'拒绝分析',
+  '[data-choice="granted"]':'允许分析'
+ }
+ for(const [selector,label] of Object.entries(translations)){
+  const item=dialog.querySelector(selector)
+  if(item)item.textContent=label
+ }
+ const manage=document.getElementById('memova-analytics-manage')
+ if(manage)manage.textContent='隐私选项'
+})
+</script>
+</head>
+<body>
+<canvas id="world" aria-label="Drag to look around. WASD to walk, E to interact, M to place an object." data-aria-zh="斯坦福记忆宫殿。拖动环视，WASD 行走，E 互动，M 放置物件。"></canvas>
+<div id="shade"></div>
+<header><div class="brand" role="img" aria-label="Memova"></div><h1>Stanford Walk</h1>
+<div id="location"><i></i><span id="place">Main Quad</span><span id="hereCount"></span></div></header>
+<nav id="controls">
+<button class="language" id="lang" lang="zh-CN" aria-label="切换到中文">中文</button>
+<button id="map"><svg viewBox="0 0 24 24"><path d="m2 5 6-2 8 3 6-2v15l-6 2-8-3-6 2zM8 3v15m8-12v15"/></svg><span data-zh="地点">Map</span></button>
+<button id="shelf"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M6 9l3 .4M6 12l3 .4"/></svg><span data-zh="我的">Mine</span><span id="count"></span></button>
+<button id="add" class="light"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg><span data-zh="放置物件">Place object</span></button>
+</nav>
+<button id="doorback" hidden><span data-zh="↶　转向出口">↶ Find exit</span></button>
+<div id="pins"></div>
+<div id="focus" hidden><button id="use"><kbd>E</kbd><span></span></button><button id="shut" hidden><span data-zh="关门">Close door</span></button><b></b></div>
+<div id="editor" hidden>
+<div id="where"></div><div class="actions"><button id="abort"><span data-zh="取消">Cancel</span></button><button id="magnet"><span data-zh="换台面">Snap</span></button><button id="turn"><span data-zh="旋转">Rotate</span></button><button id="land" class="light"><span data-zh="放在这里">Place here</span></button></div>
+</div>
+<button id="serial"><span class="cover"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></span><span><span id="serialTitle"><span data-zh="20 件记忆物品">20 memory objects</span></span><small><span data-zh="已读 ">Read </span><span id="progressLabel">0 / 20</span></small></span><b>›</b></button><div id="joystick"><div></div></div>
+<button id="pace" title="1 / 2 / 3" aria-label="Change speed" data-aria-zh="切换移动速度">1×</button><footer><button id="help" aria-label="Help" data-aria-zh="查看操作说明">?</button><span id="keys"><kbd>W A S D</kbd> <span data-zh="行走　 拖动环视">Walk　 Drag to look</span>　 <kbd>Shift</kbd> <span data-zh="三倍速">Sprint</span>　 <kbd>E</kbd> <span data-zh="互动">Interact</span></span></footer>
+<a class="credits" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Contains data from the Stanford Open Campus Map and © OpenStreetMap contributors, ODbL 1.0.</a>
+<div id="toast" hidden role="status"></div>
+<div id="fade"></div>
+<dialog id="dialog"><button class="language" id="panelLang" hidden lang="zh-CN" aria-label="切换到中文">中文</button><button id="close" aria-label="Close" data-aria-zh="关闭">×</button><div id="content"></div></dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<div id="splash"><div class="boot"><button class="language" id="bootLang" lang="zh-CN" aria-label="切换到中文">中文</button>
+<div class="brand" role="img" aria-label="Memova"></div><h1>Stanford Walk</h1>
+<div id="progress" role="status"><span data-zh="正在加载主庭院…">Loading the Main Quad…</span></div><div id="loadbar"><i></i></div>
+<div id="bootChoice" aria-live="polite"><span data-zh="20 件记忆物品 · 选一件，载入后直接前往">Pick one of 20 objects to start there</span></div>
+<div id="bootGrid"></div><p id="bootStory" hidden></p>
+<a href="./panorama.html" hidden><span data-zh="打开原版全景">Original 360° tour</span></a></div></div>
+<script>(()=>{var h={journal:"./icon-journal-efabbaeaaaf4.webp",telescope:"./icon-telescope-b6c17ada107b.webp",globe:"./icon-globe-e940c1b69062.webp",clock:"./icon-clock-13c35df3bc4c.webp",lamp:"./icon-lamp-491c6eb6350d.webp",cage:"./icon-cage-3c0959c8567c.webp",sunflower:"./icon-sunflower-795aab9a5205.webp",caltrain:"./icon-caltrain-1cae96c8715a.webp",bridge:"./icon-bridge-454c31c2487e.webp",eiffel:"./icon-eiffel-328642654ecd.webp",camera:"./icon-camera-03aa8991a360.webp",suitcase:"./icon-suitcase-1605f3cd0791.webp",sailboat:"./icon-sailboat-1643b80c7360.webp",bicycle:"./icon-bicycle-c9078eccbece.webp",gramophone:"./icon-gramophone-35587ade5134.webp",lantern:"./icon-lantern-c234d30f151b.webp",train:"./icon-train-5a2df06332e0.webp",chip:"./icon-chip-82197ca22d80.webp",radio:"./icon-radio-5981557a1751.webp",piano:"./icon-piano-b99cd766ecbd.webp",violin:"./icon-violin-a8adacc2211c.webp",typewriter:"./icon-typewriter-969ce6cbf894.webp",teapot:"./icon-teapot-18522f92f014.webp",hourglass:"./icon-hourglass-859df7c269e9.webp",whale:"./icon-whale-60f6b4dd593e.webp",lin:"./icon-lin-05c27821a8e1.webp",zhou:"./icon-zhou-21e1d3920d0f.webp",lea:"./icon-lea-d9114d5fb5e1.webp",chen:"./icon-chen-246dd0e4e845.webp"};var i={en:[{type:"radio",number:1,name:"Vintage Radio",room:"quad",spot:"Bed 6 \xB7 Stone rim in the palm\u2019s shadow",title:"Ninety Point One",text:`My blue suitcase went missing on move-in day. I took my old radio apart on the rim of Flower Bed 6 and stuck a wire hanger in the antenna socket. A palm shadow swept across the dial. The needle settled on 90.1 just in time for me to hear a student DJ on KZSU get my last name wrong for the second time.
+
+On the third try he gave up. \u201CThere\u2019s a whale wearing glasses on the suitcase.\u201D Mom\u2019s handiwork. I ran all the way to the basement of Memorial Auditorium. Chen Yu rolled the case over to me and asked if I could spare half an hour to teach him how to say my name.`},{type:"chen",number:2,name:"Chen Yu",room:"quad",spot:"North Arcade \xB7 Class plaque by the recording case",title:"To You, a Hundred Years From Now",text:`Chen Yu set the recording case beside a class plaque in the arcade. Graduating seniors, he told me, leave keepsakes in a time capsule under each plaque. What if we could leave a message for someone a hundred years from now? I said hello into the mic three times. Each time my own echo made me laugh.
+
+Chen slipped off his headphones and rapped three times on the case with his knuckles. We held our breath until the arches gave us all three knocks back. Those six sounds opened the very first episode of After Class. Chen said the last three were the students of the future knocking at our door.`},{type:"bicycle",number:3,name:"Coral Bicycle",room:"quad",spot:"Bed 8 \xB7 Facing Building 90",title:"A Whole Row of Red Bikes",text:`The first rain of fall came down hard. I ran out of Building 90 to find a row of red bikes, every one fitted with the same black lock. I\u2019d spent ten minutes bent double by Flower Bed 8 and was on my third lock when a breathless voice behind me said, \u201CMind if I try that one?\u201D
+
+It was Lin Xia. She couldn\u2019t tell which bike was hers either. We went down the row ringing bells. Water had gotten into mine once, and the second ring always came out a croak. Lin marked her basket with a red hair clip. We walked our bikes down Palm Drive until the sky cleared.`},{type:"camera",number:4,name:"Vintage Camera",room:"quad",spot:"Central rosette \xB7 North edge of the nine petals",title:"The Fourth Person in the Picture",text:`On the last day of finals, three of us from the radio station gathered for a picture in the Quad. The custodian set our camera on the edge of the brick circle and told me to put my toes right on the center mark. I thought she\u2019d aimed too low. Sure enough, when we got the prints back, the top of the church cross was missing.
+
+Chen turned the print upside down. Rain had pooled in the seams of the patterned bricks, and there she was in perfect focus, bending over to press the shutter. We had an extra print made and took it to her office. She hung it upside down.`},{type:"whale",number:5,name:"Carved Whale",room:"quad",spot:"Bed 5 \xB7 Curved stone rim where the sea echoes",title:"The Flower Bed Closest to the Sea",text:`Early Saturday we drove over the hills on Highway 92 to watch for whales at Half Moon Bay. The fog was so thick we couldn\u2019t see the end of the breakwater. Mom called and asked if I could let her hear the Pacific. Of all days to forget the batteries for my recorder.
+
+Back on campus, a gust bent the palm fronds on the east side of the Quad. They sounded almost exactly like the waves that morning. I set my wooden whale on the rim of the flower bed and made her a recording. Her voice message came right back. \u201CThe ocean sounds lovely. Remember to lock up that bike I hear in the background.\u201D`},{type:"sailboat",number:6,name:"Wooden Sailboat",room:"quad",spot:"Bed 4 \xB7 Windswept south rim",title:"Which Way the Wind Blows",text:`I went down to the Redwood City waterfront to record sailboats. A student who came along tied a short piece of red yarn to the mast. From the shore I held forth on the wind direction for a good long stretch of tape. When she got back, two sentences of playback had her laughing so hard she nearly dropped the boat hook in the water. I\u2019d named every wind for where it was going instead of where it came from.
+
+Back in the Quad, I set my model sailboat by the southwest flower bed and tied on another scrap of red yarn. Chen wanted me to redo the commentary. I kept her laugh and added just one line. \u201CFor this lesson, all you really need is a look at my hair.\u201D`},{type:"suitcase",number:7,name:"Travel Case",room:"quad",spot:"East Arch \xB7 Base of the stone pillar",title:"The Free Part of the Trip",text:`On her first visit to California, Mom took Caltrain to Palo Alto and caught the Marguerite shuttle to campus. Speaking English took her a little time, so she\u2019d folded the fare neatly in advance, bill by bill. When the driver waved her money away, she thought she\u2019d boarded the wrong bus.
+
+Under the East Arch I heard the wheels of her suitcase, one loud, one soft. She held up the unspent bills and announced it was her treat. We walked to University Avenue for a cup of ice cream and sat on the curb with two little spoons, the free shuttle map tucked under the cup.`},{type:"caltrain",number:8,name:"Caltrain",room:"quad",spot:"North Arcade \xB7 Ticket machine under the arches",title:"The Little Upstairs Window",text:`The day I saw Mom off to San Francisco, the platform at Palo Alto was white with sun. At the train door she turned and told me to stick around a minute. As the train pulled out I searched the lower row of windows. No Mom. Just a little boy pointing wildly at the sky.
+
+I looked up. Mom was pressed against a little square window on the upper deck, her hands making a lopsided heart. Ever since, whenever I walk through the north arcade, I count three arches from the model ticket machine and wave up at the third.`},{type:"lea",number:9,name:"Lea",room:"quad",spot:"Bed 2 \xB7 Stone rim facing the church",title:"The Unfinished Arch",text:`Lea was leaning against Flower Bed 2, sketching the gold mosaic on Memorial Church. She\u2019d drawn the two outer arches down to the last detail and left a patch of white in the middle. I held up a hand to shade her from the afternoon sun. She pointed to an older couple at the foot of the steps debating where to stand. Give it a minute, she said.
+
+The woman took out a yellowing photograph. The two of them settled into the very same pose they\u2019d struck at graduation. Only then did Lea draw them into the middle doorway. We gave them a copy of the sketch in exchange for an interview about the first time they held hands.`},{type:"bridge",number:10,name:"Golden Gate Bridge",room:"quad",spot:"Bed 7 \xB7 Stone rim facing the North Arcade",title:"Two Towers in the Fog",text:`Lea took me to collect sounds at the Golden Gate Bridge. The fog had swallowed everything but the orange-red tips of the two towers. I was busy zooming in on my phone when a long, low foghorn sounded out in the strait. By the time I hit record, all I got was wind scratching at the mic.
+
+Back on campus, we put a little bridge on the north rim of Flower Bed 7 and lined up each tower with a stone column. Lea drew three empty boxes in her sketchbook. \u201CCould you build a machine that would give you back the last three seconds?\u201D`},{type:"teapot",number:11,name:"Porcelain Teapot",room:"quad",spot:"Bed 1 \xB7 East rim by the date palm",title:"One Turn of the Lid",text:`On our way out of Tanner Library, Lin Xia and I spread Lea\u2019s sketch out under the date palm at Flower Bed 1. I put the little teapot I\u2019d brought back from Chinatown on the eastern rim to hold down a corner of the paper. The wind rattled the lid twice. Lin penciled a little \u201CShh\u201D beside the Golden Gate Bridge.
+
+I turned the paper over and drew a ring of arrows, following the curve of the flower bed. Sound could travel around that circle, writing over the oldest slot once it had gone a full three seconds. Lin pressed the teapot lid into the center of the ring, then drew a neat square stop button where the lid had been. That sheet of paper became our first schematic.`},{type:"lin",number:12,name:"Lin Xia",room:"library",spot:"Round table in the light from the blinds",title:"The Second Stripe of Light",text:`Our prototype died the moment we picked it up in the lab. Lin Xia brought it to the round table and lined it up so the light from the blinds fell across the battery cover. As soon as she let go, the second stripe slipped out of line. One corner of the cover was sticking up.
+
+She pulled the red clip from her hair and clamped the cover shut. For the first time, the recorder caught my whole sigh of relief. Back in the lab, Lin sewed a sixth button onto her yellow jacket and gave me a spare. On graduation day I stitched it to the cuff of my white shirt.`},{type:"typewriter",number:13,name:"Teal Typewriter",room:"library",spot:"Long table at the end of the bookshelves",title:"The Broken Backspace Key",text:`I\u2019d deleted the opening of my thesis seventeen times. Professor Zhou borrowed a typewriter with a broken backspace key and set it on the long table at the far end of Tanner. He slid out a sheet of paper and told me to write first. My computer keyboard could wait until I\u2019d left the library.
+
+I wrote \u201Crecording the bells of Hoover Tower.\u201D When I read it aloud, I slipped in an extra word. He penciled it onto the page in red and asked me to read it again. \u201CBefore recording the bells of Hoover Tower.\u201D At last I knew how to start my abstract.`},{type:"hourglass",number:14,name:"Brass Hourglass",room:"quad",spot:"Bed 3 \xB7 North rim beneath the twin fan palms",title:"Three Seconds Between Two Palms",text:`Lin set the hourglass on the north rim of Flower Bed 3. From where I stood it fit exactly between the two fan palms. I wanted the recorder to keep a running ten seconds. Lin said we\u2019d be taking home other people\u2019s private conversations under the trees. She told me to watch the sand and hit the button the instant she snapped a book shut.
+
+We put on headphones for three playbacks. One second gave us just the slap of the book. At ten seconds we could hear exactly where two people under the palms were meeting for dinner. Three seconds began with Lin\u2019s whispered \u201CReady?\u201D We left the dial there and erased the other two takes.`},{type:"chip",number:15,name:"Gold-Pin Chip",room:"library",spot:"Square opening on the book display",title:"The Seventh Yellow Button",text:`The night before my thesis defense, I propped the sample chip in a gap on the book display. I used the rows of spines to walk Lin through the circular buffer. When I finished, she closed my script. \u201CDo it in that order tomorrow.\u201D
+
+At the defense, someone on the committee coughed. I waited two seconds and pressed the button. Out of the speaker came the cough, then a very soft \u201CDon\u2019t be scared.\u201D In the front row Lin buried her face in her hands. That evening we went back to those books and I sewed the seventh yellow button onto her jacket.`},{type:"lantern",number:16,name:"Blue Lantern",room:"church",spot:"Beneath the blue window in the east vestibule",title:"A Row Number in Blue Glass",text:`Before the graduation concert rehearsal, I met a father in the vestibule who\u2019d come all the way from San Jose and couldn\u2019t find his seat. Sweat had blurred the print on his ticket. By the light of the blue glass lantern under the stained-glass window, we could just make out the fading row number.
+
+By the time we reached his pew his daughter was onstage tuning her violin. I was about to wave when he held the lantern at his chest and swung it slowly twice. Two soft plucks came straight back from the stage. She kept her head down, but the corners of her mouth turned up.`},{type:"violin",number:17,name:"Amber Violin",room:"church",spot:"End of the first pew left of the red carpet",title:"An Open String",text:`At the concert the young violinist broke a string just before her solo. I was in the first row east of the red carpet. Beside me her father drew a long breath and quietly hummed the next phrase. A few people nearby laughed, then joined him and sang the whole passage through.
+
+She got the new string on in time for the last four bars. Afterward she asked for the recording and made me promise to leave in her dad\u2019s breath at the start. When she was little, practicing at home in San Jose, that was how he\u2019d count her in.`},{type:"piano",number:18,name:"Grand Piano",room:"church",spot:"Piano stand beneath the west aisle window",title:"A Bike Bell in Black and White",text:`The last time Chen and I edited the radio show before graduation, we stretched our headphone cords out under the windows in the west aisle of the church. On a tiny model piano he showed me how he\u2019d turn the waterlogged bike bell from Building 90 into our closing theme. On the second note he pushed the key only halfway down.
+
+When we recorded it in a practice room, I laughed so hard at that sound that my elbow sent the music stand flying. We each wrote down which take to keep, folded our slips of paper and traded. On both was a drawing of a music stand tipping over.`},{type:"zhou",number:19,name:"Professor Zhou",room:"church",spot:"By the angel lectern beneath the dome",title:"The Blank First Lecture",text:`Just before he retired, Professor Zhou gave me a cassette. On its case he\u2019d written the date of his first lecture at Stanford. I listened to a whole side of pages turning and chairs scraping. A little sheepishly, he admitted he\u2019d been so nervous that the moment he opened his mouth he\u2019d switched the recorder off.
+
+Under the dome of Memorial Church, he faced the lectern and tried again. \u201CGood morning, everyone.\u201D I waited until he\u2019d finished to press the button. Back in the KZSU basement, I spliced that greeting, decades late, onto the sound of turning pages from the old tape.`},{type:"gramophone",number:20,name:"Gramophone",room:"church",spot:"Octagonal carved stone pulpit",title:"Before the Needle Drops",text:`On graduation day Chen brought a little record he\u2019d had cut in Palo Alto. Professor Zhou set the gramophone he\u2019d repaired on the octagonal stone platform, its brass horn facing the empty pews. First came three knocks and three echoes in the arcade, then the wind at Half Moon Bay, a commuter train whistle, Lin\u2019s \u201CDon\u2019t be scared.\u201D Only at the very end did the bells of Hoover Tower ring.
+
+Mom asked if I could show her where all those sounds lived. I took her hand and we walked out of the church, back to the stone rim of Flower Bed 6. I turned the radio dial back to 90.1.`}],zh:[{type:"radio",number:1,name:"\u590D\u53E4\u6536\u97F3\u673A",room:"quad",spot:"6 \u53F7\u82B1\u575B \xB7 \u68D5\u6988\u6811\u5F71\u4E0B\u7684\u77F3\u6CBF",title:"\u4E5D\u5341\u70B9\u4E00",text:`\u642C\u8FDB\u5BBF\u820D\u90A3\u5929\uFF0C\u84DD\u7BB1\u5B50\u4E22\u4E86\u3002\u6211\u5728\u516D\u53F7\u82B1\u575B\u7684\u77F3\u6CBF\u4E0A\u62C6\u5F00\u65E7\u6536\u97F3\u673A\uFF0C\u628A\u667E\u8863\u67B6\u63A5\u5230\u5929\u7EBF\u5B54\u91CC\u3002\u68D5\u6988\u6811\u5F71\u626B\u8FC7\u523B\u5EA6\u76D8\uFF0C\u6307\u9488\u505C\u5728 90.1\u3002KZSU \u7684\u5B66\u751F\u4E3B\u64AD\u6B63\u628A\u6211\u7684\u59D3\u5FF5\u9519\u7B2C\u4E8C\u904D\u3002
+
+\u7B2C\u4E09\u904D\u4ED6\u653E\u5F03\u4E86\uFF0C\u8BF4\uFF1A\u201C\u7BB1\u5B50\u4E0A\u753B\u7740\u4E00\u53EA\u6234\u773C\u955C\u7684\u9CB8\u9C7C\u3002\u201D\u90A3\u662F\u5988\u5988\u7684\u624B\u7B14\u3002\u6211\u4E00\u8DEF\u8DD1\u5230\u7EAA\u5FF5\u793C\u5802\u5730\u4E0B\u5BA4\u3002\u9648\u5C7F\u628A\u7BB1\u5B50\u63A8\u8FC7\u6765\uFF0C\u95EE\u6211\u80AF\u4E0D\u80AF\u591A\u5750\u534A\u5C0F\u65F6\uFF0C\u6559\u4ED6\u628A\u90A3\u4E2A\u5B57\u5FF5\u51C6\u3002`},{type:"chen",number:2,name:"\u9648\u5C7F",room:"quad",spot:"\u5317\u5ECA \xB7 \u5F55\u97F3\u7BB1\u524D\u7684\u5E74\u4EFD\u724C",title:"\u7ED9\u4E00\u767E\u5E74\u540E\u7684\u4EBA",text:`\u9648\u5C7F\u628A\u5F55\u97F3\u7BB1\u6401\u5728\u62F1\u5ECA\u7684\u5E74\u4EFD\u724C\u8FB9\uFF0C\u8BF4\u6BD5\u4E1A\u751F\u4F1A\u628A\u7EAA\u5FF5\u54C1\u653E\u8FDB\u724C\u5B50\u4E0B\u9762\u7684\u65F6\u95F4\u80F6\u56CA\u3002\u8981\u662F\u6211\u4EEC\u4E5F\u80FD\u7ED9\u4E00\u767E\u5E74\u540E\u7684\u4EBA\u7559\u4E00\u53E5\u8BDD\u5462\uFF1F\u6211\u5BF9\u7740\u8BDD\u7B52\u8BF4\u4E86\u4E09\u6B21\u201C\u4F60\u597D\u201D\uFF0C\u90FD\u88AB\u81EA\u5DF1\u7684\u56DE\u97F3\u9017\u7B11\u4E86\u3002
+
+\u4ED6\u6458\u4E0B\u8033\u673A\uFF0C\u62FF\u6307\u5173\u8282\u5728\u7BB1\u5B50\u4E0A\u6572\u4E86\u4E09\u4E0B\u3002\u6211\u4EEC\u5C4F\u4F4F\u547C\u5438\uFF0C\u7B49\u62F1\u9876\u628A\u4E09\u4E0B\u8FD8\u56DE\u6765\u3002\u7B2C\u4E00\u671F\u300A\u4E0B\u8BFE\u4EE5\u540E\u300B\u5C31\u7528\u7684\u8FD9\u516D\u58F0\u3002\u9648\u5C7F\u8BF4\uFF0C\u540E\u9762\u4E09\u58F0\u7B97\u672A\u6765\u7684\u540C\u5B66\u6572\u95E8\u3002`},{type:"bicycle",number:3,name:"\u73CA\u745A\u7EA2\u5355\u8F66\u6A21\u578B",room:"quad",spot:"8 \u53F7\u82B1\u575B \xB7 \u671B\u5411 90 \u53F7\u697C",title:"\u4E00\u6A21\u4E00\u6837\u7684\u7EA2\u8F66",text:`\u7B2C\u4E00\u573A\u79CB\u96E8\u6765\u5F97\u5F88\u6025\u3002\u8DD1\u51FA 90 \u53F7\u697C\uFF0C\u4E00\u6392\u7EA2\u5355\u8F66\u5168\u6302\u7740\u540C\u6837\u7684\u9ED1\u8F66\u9501\u3002\u6211\u5728\u516B\u53F7\u82B1\u575B\u65C1\u5F2F\u4E86\u5341\u5206\u949F\u8170\uFF0C\u8BD5\u5230\u7B2C\u4E09\u628A\uFF0C\u8EAB\u540E\u6709\u4EBA\u6C14\u5598\u5401\u5401\u5730\u8BF4\uFF1A\u201C\u4F60\u80FD\u5148\u8BA9\u6211\u8BD5\u4E00\u4E0B\u5417\uFF1F\u201D
+
+\u90A3\u662F\u6797\u590F\u3002\u5979\u4E5F\u8BA4\u4E0D\u51FA\u81EA\u5DF1\u7684\u8F66\u3002\u6211\u4EEC\u6328\u4E2A\u6309\u94C3\uFF0C\u6211\u90A3\u53EA\u8FDB\u8FC7\u6C34\uFF0C\u7B2C\u4E8C\u58F0\u603B\u662F\u54D1\u7684\u3002\u5979\u7528\u7EA2\u53D1\u5361\u5728\u8F66\u7BEE\u4E0A\u6253\u4E86\u4E2A\u8BB0\u53F7\u3002\u90A3\u5929\u6211\u4EEC\u63A8\u7740\u4E24\u8F86\u8F66\u6CBF Palm Drive \u8D70\u5230\u5929\u6674\u3002`},{type:"camera",number:4,name:"\u590D\u53E4\u76F8\u673A",room:"quad",spot:"\u4E2D\u592E\u4E5D\u74E3\u82B1\u7684\u5317\u6CBF",title:"\u5706\u5FC3\u5916\u7684\u7B2C\u56DB\u4E2A\u4EBA",text:`\u671F\u672B\u6700\u540E\u4E00\u5929\uFF0C\u5E7F\u64AD\u793E\u7684\u4E09\u4E2A\u4EBA\u5728\u4E3B\u5EAD\u9662\u5408\u5F71\u3002\u7BA1\u7406\u5458\u628A\u76F8\u673A\u6401\u5728\u5706\u7816\u8FB9\u7F18\uFF0C\u53EB\u6211\u628A\u978B\u5C16\u62B5\u4F4F\u5730\u4E0A\u7684\u5706\u5FC3\u3002\u6211\u5ACC\u5979\u628A\u955C\u5934\u538B\u5F97\u592A\u4F4E\uFF0C\u7167\u7247\u6D17\u51FA\u6765\uFF0C\u6559\u5802\u7684\u5341\u5B57\u67B6\u679C\u7136\u5C11\u4E86\u4E00\u622A\u3002
+
+\u9648\u5C7F\u628A\u76F8\u7EB8\u8F6C\u4E86\u534A\u5708\u3002\u96E8\u6C34\u79EF\u5728\u82B1\u7EB9\u7816\u7684\u7F1D\u91CC\uFF0C\u91CC\u9762\u6E05\u6E05\u695A\u695A\u6620\u7740\u5979\u4F4E\u5934\u6309\u5FEB\u95E8\u7684\u6837\u5B50\u3002\u6211\u4EEC\u591A\u6D17\u4E86\u4E00\u5F20\uFF0C\u9001\u5230\u503C\u73ED\u5BA4\u3002\u5979\u628A\u7167\u7247\u5012\u7740\u6302\u4E86\u8D77\u6765\u3002`},{type:"whale",number:5,name:"\u6728\u96D5\u9CB8\u9C7C",room:"quad",spot:"5 \u53F7\u82B1\u575B \xB7 \u542C\u6D77\u7684\u5F27\u5F62\u77F3\u6CBF",title:"\u79BB\u6D77\u6700\u8FD1\u7684\u82B1\u575B",text:`\u5468\u516D\u6E05\u6668\uFF0C\u6211\u4EEC\u6CBF 92 \u53F7\u516C\u8DEF\u7FFB\u8FC7\u5C71\uFF0C\u5230\u534A\u6708\u6E7E\u7B49\u9CB8\u3002\u96FE\u6D53\u5F97\u8FDE\u9632\u6CE2\u5824\u7684\u5C3D\u5934\u90FD\u770B\u4E0D\u6E05\u3002\u5988\u5988\u5728\u7535\u8BDD\u91CC\u95EE\u6211\uFF0C\u80FD\u4E0D\u80FD\u8BA9\u5979\u542C\u542C\u592A\u5E73\u6D0B\u3002\u6211\u504F\u504F\u5FD8\u4E86\u7ED9\u5F55\u97F3\u673A\u88C5\u7535\u6C60\u3002
+
+\u56DE\u5B66\u6821\u540E\uFF0C\u4E00\u9635\u98CE\u538B\u8FC7\u4E3B\u5EAD\u9662\u4E1C\u8FB9\u90A3\u5708\u68D5\u6988\u53F6\uFF0C\u58F0\u97F3\u8DDF\u65E9\u6668\u7684\u6D6A\u51E0\u4E4E\u4E00\u6837\u3002\u6211\u628A\u6728\u9CB8\u9C7C\u653E\u5728\u82B1\u575B\u8FB9\uFF0C\u5F55\u7ED9\u5979\u542C\u3002\u5979\u56DE\u4E86\u4E00\u6761\u8BED\u97F3\uFF1A\u201C\u6D77\u771F\u597D\u542C\u3002\u540E\u9762\u90A3\u8F86\u81EA\u884C\u8F66\uFF0C\u4F60\u8BB0\u5F97\u4E0A\u9501\u3002\u201D`},{type:"sailboat",number:6,name:"\u6728\u5E06\u8239\u6A21\u578B",room:"quad",spot:"4 \u53F7\u82B1\u575B \xB7 \u5357\u4FA7\u8FCE\u98CE\u7684\u77F3\u6CBF",title:"\u98CE\u4ECE\u54EA\u8FB9\u5439",text:`\u53BB\u96F7\u5FB7\u4F0D\u5FB7\u57CE\u7684\u6C34\u8FB9\u5F55\u5E06\u8239\uFF0C\u540C\u884C\u7684\u5B66\u751F\u628A\u4E00\u5C0F\u622A\u7EA2\u6BDB\u7EBF\u7CFB\u4E0A\u6845\u6746\u3002\u6211\u5728\u5824\u5CB8\u4E0A\u5BF9\u7740\u8BDD\u7B52\u8BB2\u4E86\u534A\u5929\u98CE\u5411\uFF0C\u5979\u56DE\u6765\u542C\u4E86\u4E24\u53E5\uFF0C\u7B11\u5F97\u5DEE\u70B9\u628A\u8239\u94A9\u6389\u8FDB\u6C34\u91CC\u3002\u6211\u4E00\u76F4\u628A\u5439\u6765\u7684\u65B9\u5411\u8BF4\u6210\u5439\u53BB\u7684\u65B9\u5411\u3002
+
+\u56DE\u5230\u5EAD\u9662\uFF0C\u6211\u5728\u897F\u5357\u82B1\u575B\u65C1\u6446\u4E86\u5C0F\u5E06\u8239\uFF0C\u53C8\u7CFB\u4E0A\u4E00\u622A\u7EA2\u6BDB\u7EBF\u3002\u9648\u5C7F\u8BA9\u6211\u91CD\u5F55\u89E3\u8BF4\u3002\u6211\u7559\u4E0B\u90A3\u6BB5\u7B11\u58F0\uFF0C\u81EA\u5DF1\u53EA\u8865\u4E86\u4E00\u53E5\uFF1A\u201C\u8FD9\u4E00\u8BFE\uFF0C\u7ED9\u4F60\u4EEC\u770B\u6211\u7684\u5934\u53D1\u5C31\u591F\u4E86\u3002\u201D`},{type:"suitcase",number:7,name:"\u8D34\u7EB8\u65C5\u884C\u7BB1",room:"quad",spot:"\u4E1C\u62F1\u95E8 \xB7 \u77F3\u67F1\u811A\u8FB9",title:"\u514D\u8D39\u7684\u90A3\u4E00\u6BB5",text:`\u5988\u5988\u7B2C\u4E00\u6B21\u6765\u52A0\u5DDE\uFF0C\u5750 Caltrain \u5230\u5E15\u6D1B\u963F\u5C14\u6258\uFF0C\u53C8\u642D Marguerite \u5230\u6821\u56ED\u3002\u5979\u82F1\u8BED\u8BF4\u5F97\u6162\uFF0C\u65E9\u628A\u8F66\u94B1\u4E00\u5F20\u5F20\u53E0\u597D\u3002\u53F8\u673A\u671D\u5979\u6446\u4E86\u6446\u624B\uFF0C\u5979\u8FD8\u4EE5\u4E3A\u81EA\u5DF1\u4E0A\u9519\u4E86\u8F66\u3002
+
+\u6211\u5728\u4E1C\u4FA7\u62F1\u95E8\u542C\u89C1\u7BB1\u8F6E\u4E00\u91CD\u4E00\u8F7B\u7684\u58F0\u97F3\u3002\u5979\u4E3E\u8D77\u90A3\u51E0\u5F20\u6CA1\u82B1\u6389\u7684\u949E\u7968\uFF0C\u5BA3\u5E03\u4ECA\u5929\u8BF7\u5BA2\u3002\u6211\u4EEC\u8D70\u5230\u5927\u5B66\u5927\u9053\u4E70\u4E86\u4E00\u4EFD\u51B0\u6DC7\u6DCB\uFF0C\u62FF\u4E24\u628A\u5C0F\u52FA\u5750\u5728\u8DEF\u8FB9\uFF0C\u628A\u514D\u8D39\u6821\u8F66\u7684\u8DEF\u7EBF\u56FE\u57AB\u5728\u676F\u5E95\u3002`},{type:"caltrain",number:8,name:"\u534A\u5C9B\u901A\u52E4\u5217\u8F66",room:"quad",spot:"\u5317\u5ECA \xB7 \u8FDE\u7EED\u77F3\u62F1\u4E0B\u7684\u552E\u7968\u673A",title:"\u697C\u4E0A\u7684\u5C0F\u65B9\u7A97",text:`\u9001\u5988\u5988\u53BB\u65E7\u91D1\u5C71\u90A3\u5929\uFF0C\u5E15\u6D1B\u963F\u5C14\u6258\u7AD9\u7684\u6708\u53F0\u6652\u5F97\u53D1\u767D\u3002\u5979\u5728\u8F66\u95E8\u8FB9\u56DE\u5934\uFF0C\u53EB\u6211\u522B\u6025\u7740\u8D70\u3002\u5217\u8F66\u5F00\u52A8\u65F6\uFF0C\u6211\u4E00\u76F4\u76EF\u7740\u4E0B\u9762\u90A3\u6392\u7A97\uFF0C\u6CA1\u627E\u5230\u5979\uFF0C\u5012\u770B\u89C1\u4E00\u4E2A\u5C0F\u7537\u5B69\u51B2\u6211\u62FC\u547D\u6307\u5929\u3002
+
+\u6211\u62AC\u5934\uFF0C\u5988\u5988\u6B63\u8DB4\u5728\u53CC\u5C42\u8F66\u53A2\u4E0A\u6392\u7684\u5C0F\u65B9\u7A97\u4E0A\uFF0C\u4E24\u53EA\u624B\u6BD4\u6210\u4E00\u9897\u6B6A\u6389\u7684\u5FC3\u3002\u540E\u6765\u6BCF\u9022\u7A7F\u8FC7\u5317\u5ECA\uFF0C\u6211\u90FD\u4ECE\u552E\u7968\u673A\u6A21\u578B\u5F80\u4E0A\u6570\u5230\u7B2C\u4E09\u4E2A\u62F1\u53E3\uFF0C\u518D\u671D\u90A3\u91CC\u6325\u4E00\u4E0B\u624B\u3002`},{type:"lea",number:9,name:"\u8389\u5A05",room:"quad",spot:"2 \u53F7\u82B1\u575B \xB7 \u671B\u5411\u6559\u5802\u7684\u77F3\u6CBF",title:"\u6CA1\u753B\u5B8C\u7684\u62F1\u95E8",text:`\u8389\u5A05\u9760\u7740\u4E8C\u53F7\u82B1\u575B\u753B\u7EAA\u5FF5\u6559\u5802\u91D1\u8272\u7684\u9A6C\u8D5B\u514B\u3002\u4E24\u8FB9\u62F1\u95E8\u753B\u5F97\u4E00\u4E1D\u4E0D\u82DF\uFF0C\u6B63\u4E2D\u90A3\u6247\u5374\u53EA\u5269\u4E00\u5757\u767D\u3002\u6211\u4F38\u624B\u5E2E\u5979\u6321\u4F4F\u5348\u540E\u7684\u592A\u9633\uFF0C\u5979\u6307\u7740\u4E00\u5BF9\u6B63\u5728\u53F0\u9636\u4E0B\u5546\u91CF\u7AD9\u4F4D\u7684\u8001\u4EBA\uFF0C\u8BA9\u6211\u518D\u7B49\u4E00\u7B49\u3002
+
+\u8001\u592A\u592A\u638F\u51FA\u4E00\u5F20\u6CDB\u9EC4\u7684\u5408\u5F71\u3002\u4E24\u4EBA\u7167\u7740\u6BD5\u4E1A\u90A3\u5E74\u7684\u59FF\u52BF\u91CD\u65B0\u7AD9\u597D\uFF0C\u8389\u5A05\u8FD9\u624D\u628A\u4ED6\u4EEC\u753B\u8FDB\u4E2D\u95F4\u7684\u95E8\u3002\u6211\u4EEC\u9001\u7ED9\u4ED6\u4EEC\u4E00\u5F20\u590D\u5370\u4EF6\uFF0C\u6362\u56DE\u4E00\u6BB5\u5173\u4E8E\u7B2C\u4E00\u6B21\u7275\u624B\u7684\u91C7\u8BBF\u3002`},{type:"bridge",number:10,name:"\u91D1\u95E8\u5927\u6865",room:"quad",spot:"7 \u53F7\u82B1\u575B \xB7 \u9762\u5411\u5317\u5ECA\u7684\u77F3\u6CBF",title:"\u96FE\u91CC\u7684\u4E24\u5EA7\u5854",text:`\u8389\u5A05\u5E26\u6211\u53BB\u91D1\u95E8\u5927\u6865\u6536\u96C6\u58F0\u97F3\u3002\u96FE\u628A\u6865\u8EAB\u5403\u5149\u4E86\uFF0C\u53EA\u5269\u4E24\u6BB5\u6A59\u7EA2\u8272\u7684\u5854\u5C16\u3002\u6211\u6B63\u5FD9\u7740\u653E\u5927\u624B\u673A\u753B\u9762\uFF0C\u6D77\u5CE1\u91CC\u5FFD\u7136\u4F20\u6765\u957F\u957F\u4E00\u58F0\u96FE\u53F7\u3002\u7B49\u6211\u6309\u4E0B\u5F55\u97F3\u952E\uFF0C\u53EA\u5269\u98CE\u5728\u8BDD\u7B52\u4E0A\u522E\u3002
+
+\u56DE\u6821\u56ED\u540E\uFF0C\u6211\u4EEC\u628A\u5C0F\u6865\u653E\u5728\u4E03\u53F7\u82B1\u575B\u9760\u5317\u7684\u77F3\u6CBF\u4E0A\uFF0C\u8BA9\u4E24\u5EA7\u5854\u5404\u5BF9\u4E00\u6839\u77F3\u67F1\u3002\u8389\u5A05\u5728\u7D20\u63CF\u672C\u4E0A\u753B\u4E86\u4E09\u4E2A\u7A7A\u683C\uFF0C\u95EE\uFF1A\u201C\u4F60\u80FD\u4E0D\u80FD\u505A\u4E00\u53F0\u673A\u5668\uFF0C\u66FF\u4F60\u628A\u521A\u624D\u7684\u4E09\u79D2\u627E\u56DE\u6765\uFF1F\u201D`},{type:"teapot",number:11,name:"\u9752\u82B1\u8336\u58F6",room:"quad",spot:"1 \u53F7\u82B1\u575B \xB7 \u6D77\u67A3\u6811\u65C1\u7684\u4E1C\u4FA7\u77F3\u6CBF",title:"\u58F6\u76D6\u8F6C\u4E86\u4E00\u5708",text:`\u4ECE\u5766\u7EB3\u56FE\u4E66\u9986\u51FA\u6765\uFF0C\u6797\u590F\u548C\u6211\u5728\u4E00\u53F7\u82B1\u575B\u7684\u6D77\u67A3\u6811\u4E0B\u644A\u5F00\u4E86\u8389\u5A05\u7684\u7D20\u63CF\u3002\u6211\u628A\u4ECE\u5510\u4EBA\u8857\u5E26\u56DE\u6765\u7684\u5C0F\u8336\u58F6\u6401\u5728\u4E1C\u4FA7\u77F3\u6CBF\u4E0A\uFF0C\u538B\u4F4F\u753B\u7EB8\u4E00\u89D2\u3002\u58F6\u76D6\u88AB\u98CE\u5439\u5F97\u78D5\u4E86\u4E24\u4E0B\u3002\u6797\u590F\u5728\u91D1\u95E8\u5927\u6865\u65C1\u6DFB\u4E86\u4E2A\u201C\u5618\u201D\u3002
+
+\u6211\u628A\u7EB8\u7FFB\u8FC7\u6765\uFF0C\u7167\u7740\u82B1\u575B\u7684\u5F27\u7EBF\u753B\u4E86\u4E00\u5708\u7BAD\u5934\u3002\u8BA9\u58F0\u97F3\u6CBF\u7740\u5706\u5708\u8D70\uFF0C\u8D70\u6EE1\u4E09\u79D2\u5C31\u76D6\u6389\u6700\u65E9\u7684\u4E00\u683C\u3002\u6797\u590F\u628A\u58F6\u76D6\u5F80\u5706\u5708\u91CC\u8F7B\u8F7B\u4E00\u6309\uFF0C\u53C8\u5728\u6309\u8FC7\u7684\u5730\u65B9\u753B\u4E86\u4E00\u4E2A\u65B9\u65B9\u6B63\u6B63\u7684\u505C\u6B62\u952E\u3002\u90A3\u5F20\u7EB8\u540E\u6765\u6210\u4E86\u6211\u4EEC\u7684\u7B2C\u4E00\u5F20\u539F\u7406\u56FE\u3002`},{type:"lin",number:12,name:"\u6797\u590F",room:"library",spot:"\u767E\u53F6\u7A97\u5149\u6591\u4E0B\u7684\u5706\u684C",title:"\u7B2C\u4E8C\u9053\u5149",text:`\u5B9E\u9A8C\u5BA4\u91CC\u7684\u539F\u578B\u673A\u53EA\u8981\u4E00\u62FF\u8D77\u6765\u5C31\u65AD\u7535\u3002\u6797\u590F\u628A\u5B83\u5E26\u5230\u5706\u684C\u8FB9\uFF0C\u8BA9\u767E\u53F6\u7A97\u7684\u4EAE\u7EB9\u6A2A\u7A7F\u7535\u6C60\u76D6\u3002\u5979\u4E00\u677E\u624B\uFF0C\u7B2C\u4E8C\u9053\u4EAE\u7EB9\u5C31\u9519\u5F00\u4E86\u4E00\u70B9\u3002\u6211\u4EEC\u8FD9\u624D\u53D1\u73B0\uFF0C\u76D6\u5B50\u6709\u4E00\u89D2\u7FD8\u7740\u3002
+
+\u5979\u62BD\u51FA\u7EA2\u53D1\u5361\u5939\u7D27\u7535\u6C60\u76D6\uFF0C\u5F55\u97F3\u673A\u7B2C\u4E00\u6B21\u5B8C\u6574\u7559\u4E0B\u4E86\u6211\u677E\u6C14\u7684\u58F0\u97F3\u3002\u56DE\u5B9E\u9A8C\u5BA4\u540E\uFF0C\u5979\u5F80\u9EC4\u5916\u5957\u4E0A\u7F1D\u4E86\u7B2C\u516D\u9897\u6263\u5B50\uFF0C\u8FD8\u5206\u7ED9\u6211\u4E00\u9897\u3002\u6BD5\u4E1A\u90A3\u5929\uFF0C\u6211\u628A\u5B83\u7F1D\u5728\u767D\u886C\u886B\u8896\u53E3\u3002`},{type:"typewriter",number:13,name:"\u9752\u7EFF\u6253\u5B57\u673A",room:"library",spot:"\u4E66\u5899\u5C3D\u5934\u7684\u957F\u684C",title:"\u9000\u683C\u952E\u574F\u4E86",text:`\u6211\u628A\u6BD5\u4E1A\u8BBA\u6587\u7684\u5F00\u5934\u5220\u4E86\u5341\u4E03\u6B21\u3002\u5468\u8001\u5E08\u501F\u6765\u4E00\u90E8\u9000\u683C\u952E\u574F\u6389\u7684\u6253\u5B57\u673A\uFF0C\u653E\u5728\u5766\u7EB3\u5C3D\u5934\u7684\u957F\u684C\u4E0A\u3002\u4ED6\u62BD\u51FA\u4E00\u5F20\u7EB8\uFF0C\u8BF4\u5148\u5199\uFF0C\u7B49\u51FA\u4E86\u56FE\u4E66\u9986\u518D\u53BB\u6572\u952E\u76D8\u3002
+
+\u6211\u5728\u7EB8\u4E0A\u5199\u201C\u5F55\u4E0B\u80E1\u4F5B\u5854\u7684\u949F\u58F0\u201D\uFF0C\u5FF5\u7ED9\u8001\u5E08\u542C\u65F6\uFF0C\u987A\u5634\u591A\u8BF4\u4E86\u4E24\u4E2A\u5B57\u3002\u4ED6\u62FF\u7EA2\u94C5\u7B14\u628A\u8FD9\u4E24\u4E2A\u5B57\u8865\u56DE\u53BB\uFF0C\u53EB\u6211\u518D\u8BFB\u4E00\u904D\u3002\u201C\u5F55\u4E0B\u80E1\u4F5B\u5854\u7684\u949F\u58F0\u4E4B\u524D\u3002\u201D\u90A3\u5929\u6211\u7EC8\u4E8E\u77E5\u9053\u6458\u8981\u8BE5\u4ECE\u54EA\u91CC\u8D77\u7B14\u3002`},{type:"hourglass",number:14,name:"\u9EC4\u94DC\u6C99\u6F0F",room:"quad",spot:"3 \u53F7\u82B1\u575B \xB7 \u4E24\u682A\u6247\u68D5\u4E0B\u7684\u5317\u4FA7\u77F3\u6CBF",title:"\u4E24\u68F5\u6811\u4E4B\u95F4\u7684\u4E09\u79D2",text:`\u6797\u590F\u628A\u6C99\u6F0F\u653E\u5728\u4E09\u53F7\u82B1\u575B\u5317\u8FB9\u7684\u77F3\u6CBF\u4E0A\u3002\u4ECE\u6211\u8FD9\u8FB9\u770B\uFF0C\u5B83\u6B63\u597D\u5361\u5728\u4E24\u682A\u6247\u68D5\u4E4B\u95F4\u3002\u6211\u60F3\u8BA9\u673A\u5668\u4E00\u76F4\u7559\u5341\u79D2\uFF0C\u6797\u590F\u8BF4\u90A3\u6837\u4F1A\u628A\u6811\u4E0B\u522B\u4EBA\u7684\u79C1\u8BDD\u4E5F\u5E26\u8D70\u3002\u5979\u8BA9\u6211\u76EF\u4F4F\u6C99\u6F0F\uFF0C\u7B49\u5979\u7A81\u7136\u5408\u4E0A\u4E00\u672C\u4E66\u518D\u6309\u952E\u3002
+
+\u6211\u4EEC\u6234\u4E0A\u8033\u673A\u542C\u4E86\u4E09\u6B21\u3002\u4E00\u79D2\u7684\u7248\u672C\u53EA\u6709\u5408\u4E66\u58F0\uFF0C\u5341\u79D2\u7684\u7248\u672C\u8FDE\u6811\u4E0B\u90A3\u4E24\u4E2A\u4EBA\u5728\u7EA6\u54EA\u91CC\u5403\u996D\u90FD\u542C\u5F97\u6E05\u3002\u4E09\u79D2\u90A3\u6BB5\uFF0C\u6070\u597D\u4ECE\u5979\u5C0F\u58F0\u8BF4\u201C\u51C6\u5907\u597D\u6CA1\u201D\u5F00\u59CB\u3002\u6211\u4EEC\u628A\u65CB\u94AE\u505C\u5728\u8FD9\u91CC\uFF0C\u64E6\u6389\u4E86\u5176\u4F59\u4E24\u6BB5\u3002`},{type:"chip",number:15,name:"\u91D1\u811A\u82AF\u7247",room:"library",spot:"\u4E66\u5C55\u53F0\u7684\u65B9\u5F62\u7A7A\u4F4D",title:"\u7B2C\u4E03\u9897\u9EC4\u6263\u5B50",text:`\u7B54\u8FA9\u524D\u4E00\u665A\uFF0C\u6211\u628A\u82AF\u7247\u6837\u677F\u7ACB\u5728\u4E66\u5C55\u53F0\u7684\u7A7A\u5904\uFF0C\u7167\u7740\u4E00\u6392\u6392\u4E66\u810A\u7ED9\u6797\u590F\u8BB2\u5FAA\u73AF\u5185\u5B58\u3002\u5979\u542C\u5B8C\u628A\u8BB2\u7A3F\u5408\u4E0A\uFF0C\u8BF4\u7B2C\u4E8C\u5929\u5C31\u6309\u8FD9\u4E2A\u987A\u5E8F\u6765\u3002
+
+\u7B54\u8FA9\u73B0\u573A\uFF0C\u8BC4\u59D4\u54B3\u4E86\u4E00\u58F0\u3002\u6211\u7B49\u4E86\u4E24\u79D2\u624D\u6309\u952E\u3002\u626C\u58F0\u5668\u5148\u4F20\u51FA\u54B3\u55FD\uFF0C\u63A5\u7740\u4E00\u53E5\u5F88\u8F7B\u7684\u201C\u522B\u6015\u201D\u3002\u7B2C\u4E00\u6392\u7684\u6797\u590F\u628A\u8138\u57CB\u8FDB\u624B\u5FC3\u3002\u90A3\u665A\u6211\u4EEC\u56DE\u5230\u90A3\u6392\u4E66\u524D\uFF0C\u6211\u66FF\u5979\u628A\u7B2C\u4E03\u9897\u9EC4\u6263\u5B50\u7F1D\u4E0A\u4E86\u3002`},{type:"lantern",number:16,name:"\u84DD\u73BB\u7483\u63D0\u706F",room:"church",spot:"\u4E1C\u524D\u5385\u7684\u84DD\u8272\u5F69\u7A97\u4E0B",title:"\u84DD\u73BB\u7483\u91CC\u7684\u5EA7\u4F4D\u8868",text:`\u6BD5\u4E1A\u6F14\u594F\u4F1A\u5F69\u6392\u524D\uFF0C\u4E00\u4F4D\u4E13\u7A0B\u4ECE\u5723\u4F55\u585E\u8D76\u6765\u7684\u7236\u4EB2\u5728\u524D\u5385\u627E\u5EA7\u4F4D\u3002\u7968\u88AB\u6C57\u6D07\u82B1\u4E86\uFF0C\u6211\u4EEC\u501F\u7740\u5F69\u7A97\u4E0B\u7684\u84DD\u73BB\u7483\u63D0\u706F\uFF0C\u624D\u8FA8\u51FA\u90A3\u4E2A\u5FEB\u8981\u6D88\u5931\u7684\u6392\u53F7\u3002
+
+\u7B49\u6211\u4EEC\u8D70\u5230\u957F\u6905\u8FB9\uFF0C\u4ED6\u5973\u513F\u5DF2\u7ECF\u5728\u53F0\u4E0A\u8C03\u5F26\u3002\u6211\u6B63\u60F3\u62DB\u624B\uFF0C\u4ED6\u5374\u628A\u706F\u4E3E\u5230\u80F8\u524D\uFF0C\u6162\u6162\u6643\u4E86\u4E24\u4E0B\u3002\u53F0\u4E0A\u7ACB\u523B\u4F20\u6765\u4E24\u58F0\u8F7B\u8F7B\u7684\u62E8\u5F26\u3002\u5979\u4F4E\u7740\u5934\uFF0C\u5634\u89D2\u5374\u5F2F\u4E86\u8D77\u6765\u3002`},{type:"violin",number:17,name:"\u7425\u73C0\u5C0F\u63D0\u7434",room:"church",spot:"\u7EA2\u6BEF\u5DE6\u8FB9\u7B2C\u4E00\u6392\u6905\u7AEF",title:"\u7A7A\u5F26",text:`\u6B63\u5F0F\u6F14\u594F\u65F6\uFF0C\u59D1\u5A18\u5728\u72EC\u594F\u524D\u65AD\u4E86\u4E00\u6839\u5F26\u3002\u6211\u5750\u5728\u7EA2\u5730\u6BEF\u4E1C\u8FB9\u7684\u7B2C\u4E00\u6392\uFF0C\u542C\u89C1\u65C1\u8FB9\u90A3\u4F4D\u7236\u4EB2\u5438\u4E86\u4E00\u53E3\u5F88\u957F\u7684\u6C14\uFF0C\u4F4E\u58F0\u54FC\u8D77\u4E0B\u4E00\u53E5\u3002\u9644\u8FD1\u7684\u4EBA\u5148\u662F\u7B11\uFF0C\u540E\u6765\u8DDF\u7740\u4ED6\u628A\u6574\u6BB5\u5531\u4E86\u4E0B\u53BB\u3002
+
+\u5979\u6362\u597D\u5F26\uFF0C\u521A\u597D\u8D76\u4E0A\u6700\u540E\u56DB\u5C0F\u8282\u3002\u6563\u573A\u540E\u5979\u6765\u8981\u5F55\u97F3\uFF0C\u7279\u610F\u5631\u5490\u522B\u526A\u6389\u7238\u7238\u5F00\u5934\u90A3\u53E3\u6C14\u3002\u5C0F\u65F6\u5019\u5728\u5723\u4F55\u585E\u5BB6\u91CC\u7EC3\u7434\uFF0C\u7238\u7238\u5C31\u662F\u8FD9\u6837\u66FF\u5979\u6570\u7B2C\u4E00\u62CD\u7684\u3002`},{type:"piano",number:18,name:"\u9ED1\u8272\u4E09\u89D2\u94A2\u7434",room:"church",spot:"\u897F\u4FA7\u5ECA\u5F69\u7A97\u4E0B\u7684\u7434\u53F0",title:"\u4ECE\u8F66\u94C3\u5230\u9ED1\u767D\u952E",text:`\u6BD5\u4E1A\u524D\u6700\u540E\u4E00\u6B21\u7ED9\u5E7F\u64AD\u526A\u7247\uFF0C\u6211\u548C\u9648\u5C7F\u628A\u8033\u673A\u7EBF\u94FA\u5728\u6559\u5802\u897F\u4FA7\u7684\u5F69\u7A97\u4E0B\u3002\u4ED6\u5728\u5C0F\u94A2\u7434\u6A21\u578B\u4E0A\u6BD4\u753B\uFF0C\u60F3\u628A 90 \u53F7\u697C\u524D\u90A3\u53EA\u8FDB\u8FC7\u6C34\u7684\u8F66\u94C3\u6539\u7F16\u6210\u7247\u5C3E\u3002\u7B2C\u4E8C\u4E2A\u97F3\uFF0C\u4ED6\u6545\u610F\u53EA\u6309\u4E86\u4E00\u534A\u3002
+
+\u56DE\u7434\u623F\u5F55\u7684\u65F6\u5019\u6211\u4E00\u542C\u5C31\u7B11\uFF0C\u80F3\u818A\u78B0\u5012\u4E86\u8C31\u67B6\u3002\u6211\u4EEC\u5404\u81EA\u5728\u7EB8\u4E0A\u5199\u4E0B\u8BE5\u7559\u54EA\u4E00\u7248\uFF0C\u6298\u8D77\u6765\u4EA4\u6362\u3002\u4E24\u5F20\u7EB8\u4E0A\u90FD\u753B\u4E86\u4E00\u53EA\u6B6A\u5012\u7684\u8C31\u67B6\u3002`},{type:"zhou",number:19,name:"\u5468\u781A",room:"church",spot:"\u7A79\u9876\u4E0B\u7684\u5929\u4F7F\u8BFB\u7ECF\u53F0\u65C1",title:"\u7A7A\u767D\u7684\u7B2C\u4E00\u5802\u8BFE",text:`\u5468\u8001\u5E08\u9000\u4F11\u524D\u9001\u7ED9\u6211\u4E00\u76D8\u78C1\u5E26\uFF0C\u76D2\u9762\u5199\u7740\u4ED6\u7B2C\u4E00\u6B21\u5728\u65AF\u5766\u798F\u8BB2\u8BFE\u7684\u65E5\u671F\u3002\u6211\u542C\u4E86\u4E00\u9762\uFF0C\u53EA\u6709\u7FFB\u7EB8\u58F0\u548C\u6905\u5B50\u632A\u52A8\u7684\u58F0\u97F3\u3002\u4ED6\u6709\u70B9\u4E0D\u597D\u610F\u601D\u5730\u627F\u8BA4\uFF0C\u5F53\u5E74\u5B9E\u5728\u7D27\u5F20\uFF0C\u4E00\u5F00\u53E3\u5C31\u628A\u5F55\u97F3\u5173\u4E86\u3002
+
+\u5728\u7EAA\u5FF5\u6559\u5802\u7A79\u9876\u4E0B\uFF0C\u4ED6\u5BF9\u7740\u8BFB\u7ECF\u53F0\u53C8\u8BF4\u4E86\u4E00\u6B21\u201C\u540C\u5B66\u4EEC\u597D\u201D\u3002\u6211\u7B49\u4ED6\u8BF4\u5B8C\u624D\u6309\u952E\u3002\u56DE\u5230 KZSU \u7684\u5730\u4E0B\u5BA4\uFF0C\u6211\u628A\u8FD9\u53E5\u8FDF\u4E86\u51E0\u5341\u5E74\u7684\u95EE\u5019\u63A5\u5728\u65E7\u78C1\u5E26\u7684\u7FFB\u9875\u58F0\u540E\u9762\u3002`},{type:"gramophone",number:20,name:"\u7559\u58F0\u673A",room:"church",spot:"\u516B\u89D2\u77F3\u96D5\u8BB2\u575B",title:"\u5531\u9488\u843D\u4E0B\u4E4B\u524D",text:`\u6BD5\u4E1A\u90A3\u5929\uFF0C\u9648\u5C7F\u4ECE\u5E15\u6D1B\u963F\u5C14\u6258\u5E26\u6765\u4E00\u5F20\u523B\u597D\u7684\u5C0F\u5531\u7247\u3002\u5468\u8001\u5E08\u628A\u4FEE\u597D\u7684\u5531\u673A\u6446\u4E0A\u516B\u89D2\u77F3\u53F0\uFF0C\u94DC\u5587\u53ED\u671D\u7740\u7A7A\u957F\u6905\u3002\u5148\u662F\u62F1\u5ECA\u91CC\u4E09\u4E0B\u6572\u95E8\u3001\u4E09\u4E0B\u56DE\u58F0\uFF0C\u63A5\u7740\u6709\u534A\u6708\u6E7E\u7684\u98CE\u3001\u901A\u52E4\u5217\u8F66\u7684\u6C7D\u7B1B\u3001\u6797\u590F\u7684\u201C\u522B\u6015\u201D\u3002\u6700\u540E\uFF0C\u80E1\u4F5B\u5854\u7684\u949F\u624D\u54CD\u8D77\u6765\u3002
+
+\u5988\u5988\u95EE\uFF0C\u80FD\u4E0D\u80FD\u5E26\u5979\u53BB\u770B\u770B\u8FD9\u4E9B\u58F0\u97F3\u4F4F\u7684\u5730\u65B9\u3002\u6211\u7275\u7740\u5979\u8D70\u51FA\u6559\u5802\uFF0C\u56DE\u5230\u516D\u53F7\u82B1\u575B\u7684\u77F3\u6CBF\u8FB9\uFF0C\u628A\u6536\u97F3\u673A\u7684\u6307\u9488\u62E8\u56DE\u4E86 90.1\u3002`}]};var u="memova.stanford.lang";function y(){if(typeof window>"u")return process.env.WALK_LANG==="zh"?"zh":"en";let e=new URL(location.href).searchParams.get("lang");if(["en","zh","zh-CN"].includes(e))return e==="en"?"en":"zh";try{return localStorage.getItem(u)==="zh"?"zh":"en"}catch{return"en"}}var a=y()==="en",s=(e,t)=>a?e:t;function m(){let e=new URL(location.href),t=a?"zh":"en";try{localStorage.setItem(u,t)}catch{}if(e.searchParams.set("lang",t),!document.querySelector("#splash").hidden){let o=document.querySelector("#splash").dataset.choice;o&&e.searchParams.set("item",o)}location.replace(e.href)}var k=window.walkIcons=h,w=i[a?"en":"zh"],r=e=>document.querySelector(e),d=r("#splash"),l=r("#bootGrid");if(!a){document.documentElement.lang="zh-CN",document.title="\u8BB0\u5FC6\u5BAB\u6BBF \xB7 Stanford Walk \xB7 Memova";for(let e of document.querySelectorAll("[data-zh]"))e.textContent=e.dataset.zh;for(let e of document.querySelectorAll("[data-aria-zh]"))e.setAttribute("aria-label",e.dataset.ariaZh)}for(let e of document.querySelectorAll(".language"))a||(e.textContent="English",e.lang="en",e.setAttribute("aria-label","Switch to English")),e.onclick=m;var v=a?{quad:"Main Quad",library:"Tanner Library",church:"Memorial Church"}:{quad:"\u4E3B\u5EAD\u9662",library:"\u56FE\u4E66\u9986",church:"\u7EAA\u5FF5\u6559\u5802"},I=e=>String(e.number).padStart(2,"0")+"\u3000"+e.name;for(let[e,t]of Object.entries(v)){let o=w.filter(n=>n.room===e),c=document.createElement("section");c.innerHTML="<h3>"+t+" <small>"+o.length+s(""," \u4EF6")+"</small></h3><div>"+o.map(n=>'<button data-start="'+n.number+'" title="'+n.spot+'"><img src="'+k[n.type]+'" alt=""><span>'+n.name+"</span></button>").join("")+"</div>",l.append(c)}var x=r("#bootChoice");function b(e){let t=w[e-1];if(t){d.dataset.choice=e;for(let o of l.querySelectorAll("button"))o.setAttribute("aria-pressed",String(Number(o.dataset.start)===e));if(x.textContent=I(t)+" \xB7 "+t.spot,d.dataset.error){let o=r("#bootStory");o.hidden=!1,o.textContent=t.title+`
+
+`+t.text,o.scrollIntoView({block:"nearest"})}}}l.onclick=e=>b(Number(e.target.closest("button")?.dataset.start));var p=new URL(location.href);p.searchParams.has("item")&&b(Number(p.searchParams.get("item")));window.addEventListener("error",e=>{e.target?.tagName==="SCRIPT"&&e.target.src&&(d.dataset.error="true",r("#progress").textContent=s("3D is unavailable. Choose an object to read, or refresh to try again.","\u4E09\u7EF4\u573A\u666F\u672A\u8F7D\u5165\uFF0C\u53EF\u76F4\u63A5\u70B9\u9009\u7269\u4EF6\u9605\u8BFB\uFF0C\u6216\u5237\u65B0\u91CD\u8BD5\u3002"))},!0);})();
+</script><script defer src="./walk-adb8e9f11394.js"></script>
+</body></html>
+
+<!--
+MIT License
+
+Copyright (c) 2023 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+
+<!--
+Salamander Grand Piano V3 — Alexander Holm
+https://archive.org/details/SalamanderGrandPianoV3
+https://github.com/sfzinstruments/SalamanderGrandPiano
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+29 single piano-note recordings in the MP3 conversion distributed by Tone.js,
+taken from https://github.com/Tonejs/audio/tree/869b6f8d9cddb47d966238c012041480b1ce517a/salamander
+MP3 bytes unchanged. The player shortens, transposes, filters, layers and
+spatializes these samples to perform the arrangements in scores.js.
+
+-->
+
+<!--
+# 记忆物件的钢琴选段
+
+每个物件固定对应一首乐曲，让再次听见的旋律也能成为回忆线索。29 个片段保留多声部伴奏，时长在 19.7 到 25.6 秒之间。
+
+## 乐谱来源
+
+以下 28 条 Mutopia 曲目页均将对应版本标为 [Public Domain](https://www.mutopiaproject.org/legal.html#publicdomain)。从曲目页提供的 MIDI 读取音高、声部及起止时间，按表中范围取材。小提琴对应的卡农用手写的钢琴缩编。表中时间按原 MIDI 从零开始的四分音符数计，包含起点，排除终点。部分乐句另配了终止和弦或延长尾音。
+
+|物件 ID|作品|秒|乐谱与维护者|取材范围|
+|---|---|---:|---|---|
+|`radio`|贝多芬《致爱丽丝》WoO 59|22.8|[Mutopia 931](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931) · Stelios Samelis|0–12，0–11.75。原曲首句复奏，第二遍收弱|
+|`chen`|莫扎特《A大调奏鸣曲 · 主题》K.331, I|24.7|[Mutopia 614](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=614) · Stelios Samelis|0–23.5|
+|`bicycle`|乔普林《演艺人》|22.4|[Mutopia 263](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263) · Chris Sawer|7.5–38.5。跳过引子，从主题弱起开始|
+|`camera`|舒曼《异国和异国的人们》Op.15 No.1|19.8|[Mutopia 354](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354) · Ying-Chun Liu|0–16|
+|`whale`|舒伯特《鳟鱼》D.550|20.6|[Mutopia 502](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=502) · Maurizio Tomasi|11.5–36。独唱及钢琴合并，突出歌唱旋律|
+|`sailboat`|门德尔松《威尼斯船歌》Op.30 No.6|23.5|[Mutopia 1741](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1741) · Ryan Prince|12.5–33。从引子转入主题，尾音停在升 F 小调|
+|`suitcase`|肖邦《B小调圆舞曲》Op.69 No.2|24.2|[Mutopia 511](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=511) · Roland Goretzki|0–46|
+|`train`|莫扎特《土耳其进行曲》K.331, III|25.2|[Mutopia 108](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108) · Rune Zedeler and Chris Sawer|0–48|
+|`lea`|萨蒂《第一号吉姆诺佩第》|23.9|[Mutopia 37](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37) · Evin Robertson|9–30。保留旋律进入前的一小节|
+|`eiffel`|德彪西《月光》L.75, III|23.9|[Mutopia 1778](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778) · Keith OHara|0.5–18|
+|`teapot`|肖邦《A大调前奏曲》Op.28 No.7|23|[Mutopia 470](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=470) · Magnus Lewis-Smith|0–24|
+|`lin`|肖邦《黑键练习曲》Op.10 No.5|20.9|[Mutopia 926](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=926) · Roland Goretzki|0–32|
+|`typewriter`|柴科夫斯基《木偶兵进行曲》Op.39 No.5|19.7|[Mutopia 1806](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1806) · Anonymous|0–32|
+|`hourglass`|肖邦《雨滴前奏曲》Op.28 No.15|20.6|[Mutopia 471](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=471) · Magnus Lewis-Smith|0–14.88|
+|`chip`|巴赫《F大调二部创意曲》BWV 779|21.7|[Mutopia 61](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=61) · Allen Garvin|0.5–33。双声部对答，以属调的终止式停顿|
+|`lantern`|巴赫《C大调前奏曲》BWV 846|19.7|[Mutopia 5](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5) · Tobias Erbsland|0–16|
+|`violin`|帕赫贝尔《D大调卡农》P.37|23.4|[IMSLP 作品目录](https://imslp.org/wiki/Canon_and_Gigue_in_D_major_%28Pachelbel%2C_Johann%29)|固定低音及主题模仿。钢琴缩编，低音型与两支追逐的上声部|
+|`piano`|贝多芬《月光奏鸣曲》Op.27 No.2, I|25.5|[Mutopia 2101](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2101) · Jeffrey Olson|0–16。参照 F. Tárrega 与 J. J. Olson 的双吉他改编，移回升 C 小调，补写钢琴低音八度及尾句|
+|`zhou`|贝多芬《悲怆奏鸣曲 · 柔板》Op.13, II|25.6|[Mutopia 295](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295) · Chris Sawer|0–16|
+|`gramophone`|舒曼《梦幻曲》Op.15 No.7|24.8|[Mutopia 504](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504) · Ying-Chun Liu|0–17|
+|`caltrain`|乔普林《枫叶拉格》|22.6|[Mutopia 23](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=23) · Chris Sawer|0–32|
+|`bridge`|舒伯特《降A大调即兴曲》D.935 No.2|21|[Mutopia 1195](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1195) · Ph. Raynaud|2–26|
+|`journal`|柴科夫斯基《一月 · 炉边》Op.37a No.1|22.5|[Mutopia 1171](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1171) · Till Rettig|0–21|
+|`telescope`|德彪西《第一首阿拉伯风格曲》L.66 No.1|21.7|[Mutopia 1777](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1777) · Keith OHara|0–36|
+|`globe`|舒伯特《第一军队进行曲》D.733 No.1|22|[Mutopia 1545](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1545) · Ph. Raynaud|4–48。四手联弹声部浓缩|
+|`clock`|格里格《山魔王的宫殿》Op.46 No.4|19.8|[Mutopia 1888](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888) · Coyau|100–132。主题第二轮，低于 MIDI 30 的低音移高八度|
+|`lamp`|舒伯特《降G大调即兴曲》D.899 No.3|24.4|[Mutopia 1193](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1193) · Ph. Raynaud|8–40|
+|`cage`|舒伯特《摇篮曲》D.498|20.9|[Mutopia 1040](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1040) · Shogo Mori|0–16。独唱与伴奏合并，保留高声部|
+|`sunflower`|乔普林与海登《向日葵慢舞曲》|25.3|[Mutopia 465](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=465) · Daniel Škarda|7–38.5。[1901 年版封面](https://tile.loc.gov/storage-services/public/music/musihas-200033280/musihas-200033280.pdf)列明两位作曲者 Scott Joplin 和 Scott Hayden|
+
+## 修改与播放
+
+直接编辑 `scores.js` 即可，无需下载原谱。每组四数依次是起音位置、MIDI 键号、按键时值、声部力度百分比。起音位置和时值以每四分音符 96 格记录。合并同一时刻的同音后，保留较长时值。
+
+`play` 按每曲八个力度标记做插值。每个触键方案分别设定时值、踏板延留、和弦展开、速度伸缩及音量。回放前会在同键复奏前释放前一个音，乐句末留约 0.86 秒给琴弦衰减。
+
+本表只涵盖乐谱。播放使用独立的钢琴单音采样，没有嵌入第三方演奏的整曲录音。采样来源与许可见 [钢琴素材说明](assets/piano/NOTICE.txt)。
+
+-->
+
+<!--
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+
+<!--
+MIT License
+
+Copyright (c) 2016-2025 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+
+<!--
+Stanford Open Campus Map - NOTICE
+
+Licence: ODbL 1.0 for the database, DbCL 1.0 for its contents (see LICENCE.txt). Commercial use is allowed.
+
+What this means for you, in short:
+- You may copy, use, modify and share the model for any purpose, including commercial games, apps, renders and films.
+- Credit "© OpenStreetMap contributors" and this project wherever you use it publicly (see ATTRIBUTION.txt).
+- A game, image or video made with the model is a Produced Work. It may have any licence. It must carry the attribution notice.
+- If you publicly share a modified version of the database (for example, edited or added buildings as data), share it under ODbL 1.0.
+- Keep this notice and the licence with copies of the database.
+
+Third-party material:
+- No photographs or photo-derived textures from third parties are in this release. The Memorial Church facade mosaic and the Cantor Arts Center panels are drawn approximations made for this project (tools/release/art).
+- Signs and lettering on some buildings (for example Stanford Health Care, Bloomingdale's and the STANFORD label at Avery Aquatic Center) are approximate reproductions of what is on the real buildings. The names and logos are trademarks of their owners. This release grants no trademark rights.
+- "Stanford" names the place modelled. The project is not affiliated with or endorsed by Stanford University.
+
+No warranty. The model is provided "as is". See section 7 of the ODbL.
+
+-->
+
+<!--
+Stanford Open Campus Map, model release.
+
+The database (the model release: geometry, positions, attributes and metadata) is made available under the Open Database License 1.0 (ODbL), full text below. Any rights in the individual contents of the database (meshes, textures, materials, tree prototypes and all other contents) are licensed under the Database Contents License 1.0 (DbCL), full text below.
+
+================================================================
+## ODC Open Database License (ODbL)
+
+### Preamble
+
+The Open Database License (ODbL) is a license agreement intended to
+allow users to freely share, modify, and use this Database while
+maintaining this same freedom for others. Many databases are covered by
+copyright, and therefore this document licenses these rights. Some
+jurisdictions, mainly in the European Union, have specific rights that
+cover databases, and so the ODbL addresses these rights, too. Finally,
+the ODbL is also an agreement in contract for users of this Database to
+act in certain ways in return for accessing this Database.
+
+Databases can contain a wide variety of types of content (images,
+audiovisual material, and sounds all in the same database, for example),
+and so the ODbL only governs the rights over the Database, and not the
+contents of the Database individually. Licensors should use the ODbL
+together with another license for the contents, if the contents have a
+single set of rights that uniformly covers all of the contents. If the
+contents have multiple sets of different rights, Licensors should
+describe what rights govern what contents together in the individual
+record or in some other way that clarifies what rights apply. 
+
+Sometimes the contents of a database, or the database itself, can be
+covered by other rights not addressed here (such as private contracts,
+trade mark over the name, or privacy rights / data protection rights
+over information in the contents), and so you are advised that you may
+have to consult other documents or clear other rights before doing
+activities not covered by this License.
+
+------
+
+The Licensor (as defined below) 
+
+and 
+
+You (as defined below) 
+
+agree as follows: 
+
+### 1.0 Definitions of Capitalised Words
+
+"Collective Database" - Means this Database in unmodified form as part
+of a collection of independent databases in themselves that together are
+assembled into a collective whole. A work that constitutes a Collective
+Database will not be considered a Derivative Database.
+
+"Convey" - As a verb, means Using the Database, a Derivative Database,
+or the Database as part of a Collective Database in any way that enables
+a Person to make or receive copies of the Database or a Derivative
+Database.  Conveying does not include interaction with a user through a
+computer network, or creating and Using a Produced Work, where no
+transfer of a copy of the Database or a Derivative Database occurs.
+"Contents" - The contents of this Database, which includes the
+information, independent works, or other material collected into the
+Database. For example, the contents of the Database could be factual
+data or works such as images, audiovisual material, text, or sounds.
+
+"Database" - A collection of material (the Contents) arranged in a
+systematic or methodical way and individually accessible by electronic
+or other means offered under the terms of this License.
+
+"Database Directive" - Means Directive 96/9/EC of the European
+Parliament and of the Council of 11 March 1996 on the legal protection
+of databases, as amended or succeeded.
+
+"Database Right" - Means rights resulting from the Chapter III ("sui
+generis") rights in the Database Directive (as amended and as transposed
+by member states), which includes the Extraction and Re-utilisation of
+the whole or a Substantial part of the Contents, as well as any similar
+rights available in the relevant jurisdiction under Section 10.4. 
+
+"Derivative Database" - Means a database based upon the Database, and
+includes any translation, adaptation, arrangement, modification, or any
+other alteration of the Database or of a Substantial part of the
+Contents. This includes, but is not limited to, Extracting or
+Re-utilising the whole or a Substantial part of the Contents in a new
+Database.
+
+"Extraction" - Means the permanent or temporary transfer of all or a
+Substantial part of the Contents to another medium by any means or in
+any form.
+
+"License" - Means this license agreement and is both a license of rights
+such as copyright and Database Rights and an agreement in contract.
+
+"Licensor" - Means the Person that offers the Database under the terms
+of this License. 
+
+"Person" - Means a natural or legal person or a body of persons
+corporate or incorporate.
+
+"Produced Work" -  a work (such as an image, audiovisual material, text,
+or sounds) resulting from using the whole or a Substantial part of the
+Contents (via a search or other query) from this Database, a Derivative
+Database, or this Database as part of a Collective Database.  
+
+"Publicly" - means to Persons other than You or under Your control by
+either more than 50% ownership or by the power to direct their
+activities (such as contracting with an independent consultant). 
+
+"Re-utilisation" - means any form of making available to the public all
+or a Substantial part of the Contents by the distribution of copies, by
+renting, by online or other forms of transmission.
+
+"Substantial" - Means substantial in terms of quantity or quality or a
+combination of both. The repeated and systematic Extraction or
+Re-utilisation of insubstantial parts of the Contents may amount to the
+Extraction or Re-utilisation of a Substantial part of the Contents.
+
+"Use" - As a verb, means doing any act that is restricted by copyright
+or Database Rights whether in the original medium or any other; and
+includes without limitation distributing, copying, publicly performing,
+publicly displaying, and preparing derivative works of the Database, as
+well as modifying the Database as may be technically necessary to use it
+in a different mode or format. 
+
+"You" - Means a Person exercising rights under this License who has not
+previously violated the terms of this License with respect to the
+Database, or who has received express permission from the Licensor to
+exercise rights under this License despite a previous violation.
+
+Words in the singular include the plural and vice versa.
+
+### 2.0 What this License covers
+
+2.1. Legal effect of this document. This License is:
+
+  a. A license of applicable copyright and neighbouring rights;
+
+  b. A license of the Database Right; and
+
+  c. An agreement in contract between You and the Licensor.
+
+2.2 Legal rights covered. This License covers the legal rights in the
+Database, including:
+
+  a. Copyright. Any copyright or neighbouring rights in the Database.
+  The copyright licensed includes any individual elements of the
+  Database, but does not cover the copyright over the Contents
+  independent of this Database. See Section 2.4 for details. Copyright
+  law varies between jurisdictions, but is likely to cover: the Database
+  model or schema, which is the structure, arrangement, and organisation
+  of the Database, and can also include the Database tables and table
+  indexes; the data entry and output sheets; and the Field names of
+  Contents stored in the Database;
+
+  b. Database Rights. Database Rights only extend to the Extraction and
+  Re-utilisation of the whole or a Substantial part of the Contents.
+  Database Rights can apply even when there is no copyright over the
+  Database. Database Rights can also apply when the Contents are removed
+  from the Database and are selected and arranged in a way that would
+  not infringe any applicable copyright; and
+
+  c. Contract. This is an agreement between You and the Licensor for
+  access to the Database. In return you agree to certain conditions of
+  use on this access as outlined in this License. 
+
+2.3 Rights not covered. 
+
+  a. This License does not apply to computer programs used in the making
+  or operation of the Database; 
+
+  b. This License does not cover any patents over the Contents or the
+  Database; and
+
+  c. This License does not cover any trademarks associated with the
+  Database. 
+
+2.4 Relationship to Contents in the Database. The individual items of
+the Contents contained in this Database may be covered by other rights,
+including copyright, patent, data protection, privacy, or personality
+rights, and this License does not cover any rights (other than Database
+Rights or in contract) in individual Contents contained in the Database.
+For example, if used on a Database of images (the Contents), this
+License would not apply to copyright over individual images, which could
+have their own separate licenses, or one single license covering all of
+the rights over the images.  
+
+### 3.0 Rights granted
+
+3.1 Subject to the terms and conditions of this License, the Licensor
+grants to You a worldwide, royalty-free, non-exclusive, terminable (but
+only under Section 9) license to Use the Database for the duration of
+any applicable copyright and Database Rights. These rights explicitly
+include commercial use, and do not exclude any field of endeavour. To
+the extent possible in the relevant jurisdiction, these rights may be
+exercised in all media and formats whether now known or created in the
+future. 
+
+The rights granted cover, for example:
+
+  a. Extraction and Re-utilisation of the whole or a Substantial part of
+  the Contents;
+
+  b. Creation of Derivative Databases;
+
+  c. Creation of Collective Databases;
+
+  d. Creation of temporary or permanent reproductions by any means and
+  in any form, in whole or in part, including of any Derivative
+  Databases or as a part of Collective Databases; and
+
+  e. Distribution, communication, display, lending, making available, or
+  performance to the public by any means and in any form, in whole or in
+  part, including of any Derivative Database or as a part of Collective
+  Databases.
+
+3.2 Compulsory license schemes. For the avoidance of doubt:
+
+  a. Non-waivable compulsory license schemes. In those jurisdictions in
+  which the right to collect royalties through any statutory or
+  compulsory licensing scheme cannot be waived, the Licensor reserves
+  the exclusive right to collect such royalties for any exercise by You
+  of the rights granted under this License;
+
+  b. Waivable compulsory license schemes. In those jurisdictions in
+  which the right to collect royalties through any statutory or
+  compulsory licensing scheme can be waived, the Licensor waives the
+  exclusive right to collect such royalties for any exercise by You of
+  the rights granted under this License; and,
+
+  c. Voluntary license schemes. The Licensor waives the right to collect
+  royalties, whether individually or, in the event that the Licensor is
+  a member of a collecting society that administers voluntary licensing
+  schemes, via that society, from any exercise by You of the rights
+  granted under this License.
+
+3.3 The right to release the Database under different terms, or to stop
+distributing or making available the Database, is reserved. Note that
+this Database may be multiple-licensed, and so You may have the choice
+of using alternative licenses for this Database. Subject to Section
+10.4, all other rights not expressly granted by Licensor are reserved.
+
+### 4.0 Conditions of Use
+
+4.1 The rights granted in Section 3 above are expressly made subject to
+Your complying with the following conditions of use. These are important
+conditions of this License, and if You fail to follow them, You will be
+in material breach of its terms.
+
+4.2 Notices. If You Publicly Convey this Database, any Derivative
+Database, or the Database as part of a Collective Database, then You
+must: 
+
+  a. Do so only under the terms of this License or another license
+  permitted under Section 4.4;
+
+  b. Include a copy of this License (or, as applicable, a license
+  permitted under Section 4.4) or its Uniform Resource Identifier (URI)
+  with the Database or Derivative Database, including both in the
+  Database or Derivative Database and in any relevant documentation; and
+
+  c. Keep intact any copyright or Database Right notices and notices
+  that refer to this License.
+
+  d. If it is not possible to put the required notices in a particular
+  file due to its structure, then You must include the notices in a
+  location (such as a relevant directory) where users would be likely to
+  look for it.
+
+4.3 Notice for using output (Contents). Creating and Using a Produced
+Work does not require the notice in Section 4.2. However, if you
+Publicly Use a Produced Work, You must include a notice associated with
+the Produced Work reasonably calculated to make any Person that uses,
+views, accesses, interacts with, or is otherwise exposed to the Produced
+Work aware that Content was obtained from the Database, Derivative
+Database, or the Database as part of a Collective Database, and that it
+is available under this License.
+
+  a. Example notice. The following text will satisfy notice under
+  Section 4.3:
+
+        Contains information from DATABASE NAME, which is made available
+        here under the Open Database License (ODbL).
+
+DATABASE NAME should be replaced with the name of the Database and a
+hyperlink to the URI of the Database. "Open Database License" should
+contain a hyperlink to the URI of the text of this License. If
+hyperlinks are not possible, You should include the plain text of the
+required URI's with the above notice.
+ 
+4.4 Share alike. 
+
+  a. Any Derivative Database that You Publicly Use must be only under
+  the terms of: 
+
+    i. This License;
+
+    ii. A later version of this License similar in spirit to this
+      License; or
+
+    iii. A compatible license. 
+
+  If You license the Derivative Database under one of the licenses
+  mentioned in (iii), You must comply with the terms of that license. 
+
+  b. For the avoidance of doubt, Extraction or Re-utilisation of the
+  whole or a Substantial part of the Contents into a new database is a
+  Derivative Database and must comply with Section 4.4. 
+
+  c. Derivative Databases and Produced Works.  A Derivative Database is
+  Publicly Used and so must comply with Section 4.4. if a Produced Work
+  created from the Derivative Database is Publicly Used.
+
+  d. Share Alike and additional Contents. For the avoidance of doubt,
+  You must not add Contents to Derivative Databases under Section 4.4 a
+  that are incompatible with the rights granted under this License. 
+
+  e. Compatible licenses. Licensors may authorise a proxy to determine
+  compatible licenses under Section 4.4 a iii. If they do so, the
+  authorised proxy's public statement of acceptance of a compatible
+  license grants You permission to use the compatible license.
+
+
+4.5 Limits of Share Alike.  The requirements of Section 4.4 do not apply
+in the following:
+
+  a. For the avoidance of doubt, You are not required to license
+  Collective Databases under this License if You incorporate this
+  Database or a Derivative Database in the collection, but this License
+  still applies to this Database or a Derivative Database as a part of
+  the Collective Database; 
+
+  b. Using this Database, a Derivative Database, or this Database as
+  part of a Collective Database to create a Produced Work does not
+  create a Derivative Database for purposes of  Section 4.4; and
+
+  c. Use of a Derivative Database internally within an organisation is
+  not to the public and therefore does not fall under the requirements
+  of Section 4.4.
+
+4.6 Access to Derivative Databases. If You Publicly Use a Derivative
+Database or a Produced Work from a Derivative Database, You must also
+offer to recipients of the Derivative Database or Produced Work a copy
+in a machine readable form of:
+
+  a. The entire Derivative Database; or
+
+  b. A file containing all of the alterations made to the Database or
+  the method of making the alterations to the Database (such as an
+  algorithm), including any additional Contents, that make up all the
+  differences between the Database and the Derivative Database.
+
+The Derivative Database (under a.) or alteration file (under b.) must be
+available at no more than a reasonable production cost for physical
+distributions and free of charge if distributed over the internet.
+
+4.7 Technological measures and additional terms
+
+  a. This License does not allow You to impose (except subject to
+  Section 4.7 b.)  any terms or any technological measures on the
+  Database, a Derivative Database, or the whole or a Substantial part of
+  the Contents that alter or restrict the terms of this License, or any
+  rights granted under it, or have the effect or intent of restricting
+  the ability of any person to exercise those rights.
+
+  b. Parallel distribution. You may impose terms or technological
+  measures on the Database, a Derivative Database, or the whole or a
+  Substantial part of the Contents (a "Restricted Database") in
+  contravention of Section 4.7 a. only if You also make a copy of the
+  Database or a Derivative Database available to the recipient of the
+  Restricted Database:
+
+    i. That is available without additional fee;
+
+    ii. That is available in a medium that does not alter or restrict
+    the terms of this License, or any rights granted under it, or have
+    the effect or intent of restricting the ability of any person to
+    exercise those rights (an "Unrestricted Database"); and
+
+    iii. The Unrestricted Database is at least as accessible to the
+    recipient as a practical matter as the Restricted Database.
+
+  c. For the avoidance of doubt, You may place this Database or a
+  Derivative Database in an authenticated environment, behind a
+  password, or within a similar access control scheme provided that You
+  do not alter or restrict the terms of this License or any rights
+  granted under it or have the effect or intent of restricting the
+  ability of any person to exercise those rights. 
+
+4.8 Licensing of others. You may not sublicense the Database. Each time
+You communicate the Database, the whole or Substantial part of the
+Contents, or any Derivative Database to anyone else in any way, the
+Licensor offers to the recipient a license to the Database on the same
+terms and conditions as this License. You are not responsible for
+enforcing compliance by third parties with this License, but You may
+enforce any rights that You have over a Derivative Database. You are
+solely responsible for any modifications of a Derivative Database made
+by You or another Person at Your direction. You may not impose any
+further restrictions on the exercise of the rights granted or affirmed
+under this License.
+
+### 5.0 Moral rights
+
+5.1 Moral rights. This section covers moral rights, including any rights
+to be identified as the author of the Database or to object to treatment
+that would otherwise prejudice the author's honour and reputation, or
+any other derogatory treatment:
+
+  a. For jurisdictions allowing waiver of moral rights, Licensor waives
+  all moral rights that Licensor may have in the Database to the fullest
+  extent possible by the law of the relevant jurisdiction under Section
+  10.4; 
+
+  b. If waiver of moral rights under Section 5.1 a in the relevant
+  jurisdiction is not possible, Licensor agrees not to assert any moral
+  rights over the Database and waives all claims in moral rights to the
+  fullest extent possible by the law of the relevant jurisdiction under
+  Section 10.4; and
+
+  c. For jurisdictions not allowing waiver or an agreement not to assert
+  moral rights under Section 5.1 a and b, the author may retain their
+  moral rights over certain aspects of the Database.
+
+Please note that some jurisdictions do not allow for the waiver of moral
+rights, and so moral rights may still subsist over the Database in some
+jurisdictions.
+
+### 6.0 Fair dealing, Database exceptions, and other rights not affected 
+
+6.1 This License does not affect any rights that You or anyone else may
+independently have under any applicable law to make any use of this
+Database, including without limitation:
+
+  a. Exceptions to the Database Right including: Extraction of Contents
+  from non-electronic Databases for private purposes, Extraction for
+  purposes of illustration for teaching or scientific research, and
+  Extraction or Re-utilisation for public security or an administrative
+  or judicial procedure. 
+
+  b. Fair dealing, fair use, or any other legally recognised limitation
+  or exception to infringement of copyright or other applicable laws. 
+
+6.2 This License does not affect any rights of lawful users to Extract
+and Re-utilise insubstantial parts of the Contents, evaluated
+quantitatively or qualitatively, for any purposes whatsoever, including
+creating a Derivative Database (subject to other rights over the
+Contents, see Section 2.4). The repeated and systematic Extraction or
+Re-utilisation of insubstantial parts of the Contents may however amount
+to the Extraction or Re-utilisation of a Substantial part of the
+Contents.
+
+### 7.0 Warranties and Disclaimer
+
+7.1 The Database is licensed by the Licensor "as is" and without any
+warranty of any kind, either express, implied, or arising by statute,
+custom, course of dealing, or trade usage. Licensor specifically
+disclaims any and all implied warranties or conditions of title,
+non-infringement, accuracy or completeness, the presence or absence of
+errors, fitness for a particular purpose, merchantability, or otherwise.
+Some jurisdictions do not allow the exclusion of implied warranties, so
+this exclusion may not apply to You.
+
+### 8.0 Limitation of liability
+
+8.1 Subject to any liability that may not be excluded or limited by law,
+the Licensor is not liable for, and expressly excludes, all liability
+for loss or damage however and whenever caused to anyone by any use
+under this License, whether by You or by anyone else, and whether caused
+by any fault on the part of the Licensor or not. This exclusion of
+liability includes, but is not limited to, any special, incidental,
+consequential, punitive, or exemplary damages such as loss of revenue,
+data, anticipated profits, and lost business. This exclusion applies
+even if the Licensor has been advised of the possibility of such
+damages.
+
+8.2 If liability may not be excluded by law, it is limited to actual and
+direct financial loss to the extent it is caused by proved negligence on
+the part of the Licensor.
+
+### 9.0 Termination of Your rights under this License
+
+9.1 Any breach by You of the terms and conditions of this License
+automatically terminates this License with immediate effect and without
+notice to You. For the avoidance of doubt, Persons who have received the
+Database, the whole or a Substantial part of the Contents, Derivative
+Databases, or the Database as part of a Collective Database from You
+under this License will not have their licenses terminated provided
+their use is in full compliance with this License or a license granted
+under Section 4.8 of this License.  Sections 1, 2, 7, 8, 9 and 10 will
+survive any termination of this License.
+
+9.2 If You are not in breach of the terms of this License, the Licensor
+will not terminate Your rights under it. 
+
+9.3 Unless terminated under Section 9.1, this License is granted to You
+for the duration of applicable rights in the Database. 
+
+9.4 Reinstatement of rights. If you cease any breach of the terms and
+conditions of this License, then your full rights under this License
+will be reinstated:
+
+  a. Provisionally and subject to permanent termination until the 60th
+  day after cessation of breach; 
+
+  b. Permanently on the 60th day after cessation of breach unless
+  otherwise reasonably notified by the Licensor; or
+
+  c.  Permanently if reasonably notified by the Licensor of the
+  violation, this is the first time You have received notice of
+  violation of this License from  the Licensor, and You cure the
+  violation prior to 30 days after your receipt of the notice.
+
+Persons subject to permanent termination of rights are not eligible to
+be a recipient and receive a license under Section 4.8.
+
+9.5 Notwithstanding the above, Licensor reserves the right to release
+the Database under different license terms or to stop distributing or
+making available the Database. Releasing the Database under different
+license terms or stopping the distribution of the Database will not
+withdraw this License (or any other license that has been, or is
+required to be, granted under the terms of this License), and this
+License will continue in full force and effect unless terminated as
+stated above.
+
+### 10.0 General
+
+10.1 If any provision of this License is held to be invalid or
+unenforceable, that must not affect the validity or enforceability of
+the remainder of the terms and conditions of this License and each
+remaining provision of this License shall be valid and enforced to the
+fullest extent permitted by law. 
+
+10.2 This License is the entire agreement between the parties with
+respect to the rights granted here over the Database. It replaces any
+earlier understandings, agreements or representations with respect to
+the Database. 
+
+10.3 If You are in breach of the terms of this License, You will not be
+entitled to rely on the terms of this License or to complain of any
+breach by the Licensor. 
+
+10.4 Choice of law. This License takes effect in and will be governed by
+the laws of the relevant jurisdiction in which the License terms are
+sought to be enforced. If the standard suite of rights granted under
+applicable copyright law and Database Rights in the relevant
+jurisdiction includes additional rights not granted under this License,
+these additional rights are granted in this License in order to meet the
+terms of this License.
+
+================================================================
+Database Contents License (DbCL)
+
+The Licensor and You agree as follows:
+
+1.0 Definitions of Capitalised Words
+
+The definitions of the Open Database License (ODbL) 1.0 are incorporated by reference into the Database Contents License.
+
+2.0 Rights granted and Conditions of Use<
+
+2.1 Rights granted. The Licensor grants to You a worldwide,
+royalty-free, non-exclusive, perpetual, irrevocable copyright license to
+do any act that is restricted by copyright over anything within the
+Contents, whether in the original medium or any other. These rights
+explicitly include commercial use, and do not exclude any field of
+endeavour. These rights include, without limitation, the right to
+sublicense the work.
+
+2.2 Conditions of Use. You must comply with the ODbL.
+
+2.3 Relationship to Databases and ODbL. This license does not cover any
+Database Rights, Database copyright, or contract over the Contents as
+part of the Database. Please see the ODbL covering the Database for more
+details about Your rights and obligations.
+
+2.4 Non-assertion of copyright over facts. The Licensor takes the
+position that factual information is not covered by copyright. The DbCL
+grants you permission for any information having copyright contained in
+the Contents.
+
+3.0 Warranties, disclaimer, and limitation of liability
+
+3.1 The Contents are licensed by the Licensor “as is” and without any
+warranty of any kind, either express or implied, whether of title, of
+accuracy, of the presence of absence of errors, of fitness for purpose,
+or otherwise. Some jurisdictions do not allow the exclusion of implied
+warranties, so this exclusion may not apply to You.
+
+3.2 Subject to any liability that may not be excluded or limited by law,
+the Licensor is not liable for, and expressly excludes, all liability
+for loss or damage however and whenever caused to anyone by any use
+under this License, whether by You or by anyone else, and whether caused
+by any fault on the part of the Licensor or not. This exclusion of
+liability includes, but is not limited to, any special, incidental,
+consequential, punitive, or exemplary damages. This exclusion applies
+even if the Licensor has been advised of the possibility of such
+damages.
+
+3.3 If liability may not be excluded by law, it is limited to actual and
+direct financial loss to the extent it is caused by proved negligence on
+the part of the Licensor.
+
+-->
+
+<!--
+Stanford Open Campus Map - attribution
+
+Required credit for any public use (database or Produced Work, such as a game, render or video):
+
+  Contains data from the Stanford Open Campus Map and © OpenStreetMap contributors, ODbL 1.0.
+  https://www.openstreetmap.org/copyright
+
+Sources in this database:
+- OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0): building footprints, ids and names; roads, paths, parking, landscape surfaces and water. Building ids w<id> and r<id> are OSM way and relation ids.
+- USGS 3D Elevation Program (3DEP) lidar, Santa Clara County 2020, and the USGS 1 m DEM: terrain and building heights. Public domain (U.S. Government work). Credit requested by USGS: "U.S. Geological Survey, 3D Elevation Program".
+- Stanford University campus map: names and 3 building footprints (Raikes, Taube Pavilion, Barnum Center).
+- Stanford University planting inventory: positions and species of about 8,500 trees, and shrub beds and lawn areas.
+- Esri World Imagery was used as a visual reference. Some ground colour classes and some markings and outlines were derived from it.
+- Everything else (building facades, roofs, details, materials, procedural textures, drawn art, tree models) was made for this project and is licensed as part of the database under ODbL 1.0 / DbCL 1.0.
+
+This is an unofficial model. It is not affiliated with or endorsed by Stanford University.
+
+-->
