@@ -605,7 +605,7 @@ export function renderTermsOfServiceSnapshot(page, headerMarkup) {
 
 function renderSeoShellNav(headerMarkup) {
   if (headerMarkup) return headerMarkup;
-  return `<header class="memova-seo-shell__nav"><a class="memova-seo-shell__brand" href="/" aria-label="Memova home">${renderBrandImages()}</a><div class="memova-seo-shell__nav-group"><nav class="memova-seo-shell__nav-links" aria-label="Primary"><a href="/#experience">Experience Memova</a><a href="/#privacy">Privacy &amp; offline</a><a href="/#pro">Memova Pro</a><a href="/journal/">Blog</a><a href="/mcp/">MCP</a></nav><a class="memova-seo-shell__nav-cta memova-download-button" href="https://apps.apple.com/us/app/memova-ai/id6796284954" target="_blank" rel="noopener noreferrer">Download the app</a></div></header>`;
+  return `<header class="memova-seo-shell__nav"><a class="memova-seo-shell__brand" href="/" aria-label="Memova home">${renderBrandImages()}</a><div class="memova-seo-shell__nav-group"><nav class="memova-seo-shell__nav-links" aria-label="Primary"><a href="/#experience">Experience Memova</a><a href="/#privacy">Privacy &amp; offline</a><a href="/#pro">Memova Pro</a><a href="/journal/">Blog</a><a href="/about/">About Us</a><a href="/mcp/">MCP</a></nav><a class="memova-seo-shell__nav-cta memova-download-button" href="https://apps.apple.com/us/app/memova-ai/id6796284954" target="_blank" rel="noopener noreferrer">Download the app</a></div></header>`;
 }
 
 function renderHomeSnapshot(page, headerMarkup) {
@@ -680,11 +680,11 @@ export function renderPageHtml(template, page, options = {}) {
     <meta property="og:url" content="${escapeAttribute(canonical)}" />
     <meta property="og:image" content="${escapeAttribute(SOCIAL_IMAGE)}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <style id="${SEO_SHELL_STYLE_ID}">${options.journalMarkup ? "html, body { min-height: 100%; margin: 0; background: #fff; }" : SEO_SHELL_STYLES}</style>
+    <style id="${SEO_SHELL_STYLE_ID}">${options.pageMarkup ? "html, body { min-height: 100%; margin: 0; background: #fff; }" : SEO_SHELL_STYLES}</style>
     <script id="memova-structured-data" type="application/ld+json">${structuredData}</script>
     ${page.path === "/privacy" || page.path === "/terms" ? renderLegalLanguageBootstrap(page.path) : ""}`;
-  const snapshot = options.journalMarkup
-    ? `<div id="root"><div class="memova-seo-shell memova-seo-journal-shell" data-seo-snapshot="true" data-seo-shell-version="${SEO_SHELL_VERSION}" data-page-summary="${escapeAttribute(page.summary)}">${options.journalMarkup}</div></div>`
+  const snapshot = options.pageMarkup
+    ? `<div id="root"><div class="memova-seo-shell ${page.path === "/about" ? "memova-seo-about-shell" : "memova-seo-journal-shell"}" data-seo-snapshot="true" data-seo-shell-version="${SEO_SHELL_VERSION}" data-page-summary="${escapeAttribute(page.summary)}">${options.pageMarkup}</div></div>`
     : page.path === "/privacy"
       ? renderPrivacyPolicySnapshot(page, options.headerMarkup)
       : page.path === "/terms"
@@ -836,7 +836,7 @@ export function writePrivateSpaShells(template, destinationDir, options = {}) {
 export async function generateSeoPages() {
   const templatePath = path.join(outputDir, "index.html");
   const template = fs.readFileSync(templatePath, "utf8");
-  // Reuse the real Journal components without shipping a second design or an
+  // Reuse the About and Journal components without shipping a second design or an
   // extra server runtime. Client CSS is already included by Vite in the head.
   const journalRendererPath = path.join(projectRoot, "dist", "ssr", "journal.mjs");
   await build({
@@ -851,7 +851,7 @@ export async function generateSeoPages() {
     define: { "import.meta.env": "{}" },
     tsconfig: path.join(projectRoot, "tsconfig.json"),
   });
-  const { renderJournalSnapshot, renderSiteHeaderSnapshot } = await import(pathToFileURL(journalRendererPath).href);
+  const { renderPageSnapshot, renderSiteHeaderSnapshot } = await import(pathToFileURL(journalRendererPath).href);
 
   for (const page of sitePages.filter(candidate => candidate.index)) {
     const destination =
@@ -865,11 +865,8 @@ export async function generateSeoPages() {
           "utf8"
         )
       : template;
-    const journalMarkup = page.path === "/journal" || page.path.startsWith("/journal/")
-      ? renderJournalSnapshot(page.path)
-      : undefined;
     fs.writeFileSync(destination, renderPageHtml(pageTemplate, page, {
-      journalMarkup,
+      pageMarkup: renderPageSnapshot(page.path),
       headerMarkup: renderSiteHeaderSnapshot(page.path),
     }));
   }

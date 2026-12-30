@@ -8,6 +8,7 @@ describe("SPA navigation route selection", () => {
     for (const path of [
       "/framework-preview",
       "/agent-memory",
+      "/about/",
       "/journal",
       "/journal/why-we-changed-our-onboarding-story",
       "/product-journal",

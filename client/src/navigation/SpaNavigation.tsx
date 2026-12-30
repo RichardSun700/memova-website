@@ -7,6 +7,7 @@ const SPA_PATHS = new Set([
   "/ios",
   "/agent-memory",
   "/how-it-works",
+  "/about",
   "/journal",
   "/product-journal",
   "/user-cases",

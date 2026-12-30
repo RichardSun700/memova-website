@@ -229,7 +229,8 @@ export function LegalPage({ markdown, currentPath }: LegalPageProps) {
       <footer className="border-t border-[#DCEBF6] bg-white/75 py-7">
         <div className="container flex flex-col items-center justify-between gap-4 md:flex-row">
           <a href={withLegalLanguage("/", language)} aria-label={`Memova ${copy.home}`}><MemovaBrand compact /></a>
-          <nav className="flex flex-wrap justify-center gap-6 text-[11px] font-semibold text-[#626A79]" aria-label={copy.navigation}>
+          <nav className="flex flex-wrap justify-center gap-x-4 gap-y-2 whitespace-nowrap text-[11px] font-semibold text-[#626A79] md:gap-x-6" aria-label={language === "zh" ? "页脚导航" : "Footer navigation"}>
+            <a href={withLegalLanguage("/about/", language)}>{language === "zh" ? "关于我们" : "About Us"}</a>
             <a href={withLegalLanguage("/support/", language)}>{copy.support}</a>
             <a href="mailto:hello@memova.ai">hello@memova.ai</a>
             <a href={withLegalLanguage("/privacy/", language)}>{copy.privacy}</a>

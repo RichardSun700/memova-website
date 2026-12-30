@@ -497,6 +497,7 @@ function FooterSection({ copy, lang }) {
         </a>
         <nav aria-label={copy.footerSupport}>
           <a href={BLOG_PAGE_URL}>{lang === "zh" ? "博客" : "Blog"}</a>
+          <a href={lang === "zh" ? "/about/?lang=zh" : "/about/"}>{lang === "zh" ? "关于我们" : "About Us"}</a>
           <a href={MCP_OVERVIEW_URL} aria-label={lang === "zh" ? "插件与 MCP · 查看完整连接指南" : "Plugins & MCP · Open the complete connection guide"}>MCP</a>
           <a href="/privacy/">
             {copy.footerPrivacy}

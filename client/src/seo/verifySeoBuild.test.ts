@@ -29,20 +29,48 @@ describe("SEO build verification", () => {
 
   it("keeps all migrated route first paints on the same site and shared navigation", () => {
     const outputDir = path.resolve(process.cwd(), "dist/public");
-    for (const file of ["index.html", "journal/index.html", "journal/rewind-on-an-older-apple-watch/index.html", "mcp/index.html", "privacy/index.html", "privacy.html", "terms/index.html", "support/index.html", "login.html", "profile.html", "connected-clients.html", "mcp/oauth/consent.html"]) {
+    for (const file of ["index.html", "about/index.html", "journal/index.html", "journal/rewind-on-an-older-apple-watch/index.html", "mcp/index.html", "privacy/index.html", "privacy.html", "terms/index.html", "support/index.html", "login.html", "profile.html", "connected-clients.html", "mcp/oauth/consent.html"]) {
       const { document } = parseHTML(fs.readFileSync(path.join(outputDir, file), "utf8"));
       const header = document.querySelector("header.memova-watch-header");
       expect(header, file).toBeTruthy();
-      expect(header!.querySelectorAll(".mw-desktop-nav a"), file).toHaveLength(5);
-      for (const href of ["/journal/", "/mcp/"]) {
+      expect(header!.querySelectorAll(".mw-desktop-nav a"), file).toHaveLength(6);
+      for (const href of ["/journal/", "/about/", "/mcp/"]) {
         const link = header!.querySelector(`a[href="${href}"]`)!;
         expect(link, `${file} ${href}`).toBeTruthy();
         expect(link.getAttribute("target"), `${file} ${href}`).toBeNull();
       }
       expect(header!.querySelector('a[href^="/login"], a[href^="/mcp/login"]'), file).toBeNull();
       expect(header!.querySelector('a[href^="https://memova.ai"]'), file).toBeNull();
+      if (file === "index.html" || file.startsWith("journal/")) {
+        expect(document.querySelector('footer a[href="/about/"]')?.textContent, file).toBe("About Us");
+      }
       expect(document.querySelector(".five-header, .memova-seo-legal__header"), file).toBeNull();
     }
+  });
+
+  it("serves both founders, their profile links and the released app before JavaScript", () => {
+    const output = path.resolve(process.cwd(), "dist/public");
+    const html = fs.readFileSync(path.join(output, "about/index.html"), "utf8");
+    const { document } = parseHTML(html);
+    const main = document.querySelector("main")!;
+    expect(main.querySelector("h1")?.textContent).toBe("About Memova");
+    expect(main.textContent).toContain("MEMOVA LLC");
+    expect(main.textContent).toContain("available on the App Store");
+    expect(main.querySelector('a[href="/#experience"]')).toBeTruthy();
+    expect(main.querySelector('a[href="https://apps.apple.com/us/app/memova-ai/id6796284954"]')).toBeTruthy();
+    const members = main.querySelectorAll(".about-founders li");
+    expect(members).toHaveLength(2);
+    expect(members[0].textContent).toContain("Mingyu Sun");
+    expect(members[0].textContent).toContain("Chief Executive Officer");
+    expect(members[0].querySelector('a[href="https://www.linkedin.com/in/mingyusun1"]')).toBeTruthy();
+    expect(members[1].textContent).toContain("Tianwei Du");
+    expect(members[1].textContent).toContain("Chief Science Officer");
+    expect(members[1].querySelector('a[href="https://www.linkedin.com/in/tianweidu"]')).toBeTruthy();
+    expect(members[1].querySelector('a[href="https://www.drdutianwei.com/"]')).toBeTruthy();
+    const schema = JSON.parse(document.querySelector("#memova-structured-data")!.textContent!);
+    expect(schema["@type"]).toBe("AboutPage");
+    expect(schema.mainEntity.founder.map((p: { name: string }) => p.name)).toEqual(["Mingyu Sun", "Tianwei Du"]);
+    expect(fs.readFileSync(path.join(output, "sitemap.xml"), "utf8")).toContain("<loc>https://memova.ai/about/</loc>");
   });
 
   it("serves the Blog and Avery’s complete article before JavaScript while excluding retired articles", () => {

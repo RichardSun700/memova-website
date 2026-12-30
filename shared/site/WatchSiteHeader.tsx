@@ -35,6 +35,7 @@ export default function WatchSiteHeader({ language = "en", onLanguageChange, hom
     ["privacy", section("privacy"), L("隐私与离线", "Privacy & offline")],
     ["pro", section("pro"), "Memova Pro"],
     ["journal", local("/journal/"), L("博客", "Blog")],
+    ["about", local("/about/"), L("关于我们", "About Us")],
     ["mcp", local("/mcp/"), "MCP"],
   ];
   useEffect(() => {

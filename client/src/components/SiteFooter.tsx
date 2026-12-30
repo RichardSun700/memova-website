@@ -12,7 +12,13 @@ export default function SiteFooter() {
           <a href={local("/")} aria-label="Memova home" className="flex items-center">
             <MemovaBrand compact />
           </a>
-          <div className="flex items-center gap-6">
+          <nav className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 whitespace-nowrap md:gap-x-6" aria-label={L("页脚导航", "Footer navigation")}>
+            <a
+              href={local("/about/")}
+              className="text-[11px] font-semibold text-[#626A79] transition-colors hover:text-[#566CE5]"
+            >
+              {L("关于我们", "About Us")}
+            </a>
             <a
               href={local("/support/")}
               className="text-[11px] font-semibold text-[#626A79] transition-colors hover:text-[#566CE5]"
@@ -37,7 +43,7 @@ export default function SiteFooter() {
             >
               {L("服务条款", "Terms")}
             </a>
-          </div>
+          </nav>
           <p className="text-[10px] font-semibold text-[#6B86E8]">
             © 2026 MEMOVA LLC
           </p>

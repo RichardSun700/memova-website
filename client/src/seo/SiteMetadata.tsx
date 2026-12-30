@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "wouter";
+import { aboutCopy } from "@/content/about";
 import { getLegalPageMetadata, useLegalLanguage } from "./legalLanguage";
 import {
   SOCIAL_IMAGE,
@@ -22,16 +23,18 @@ function setMeta(selector: string, attributes: Record<string, string>) {
 export default function SiteMetadata() {
   const [location] = useLocation();
   const language = useLegalLanguage();
-  const legalLanguage = getLegalPageMetadata(location, language) ? language : null;
+  const localized = getSitePage(location).path === "/about"
+    ? { ...aboutCopy[language], htmlLang: language === "zh" ? "zh-CN" : "en-US" }
+    : getLegalPageMetadata(location, language);
+  const { title, description, htmlLang = "en-US" } = localized ?? {};
 
   useEffect(() => {
     const originalPage = getSitePage(location);
-    const legal = getLegalPageMetadata(location, legalLanguage || "en");
-    const page = legal ? { ...originalPage, title: legal.title, description: legal.description } : originalPage;
+    const page = title && description ? { ...originalPage, title, description } : originalPage;
     const canonicalUrl = getCanonicalUrl(page);
 
     document.title = page.title;
-    document.documentElement.lang = legal?.htmlLang || "en-US";
+    document.documentElement.lang = htmlLang;
     setMeta('meta[name="description"]', { name: "description", content: page.description });
     setMeta('meta[name="robots"]', {
       name: "robots",
@@ -68,8 +71,8 @@ export default function SiteMetadata() {
       jsonLd.type = "application/ld+json";
       document.head.appendChild(jsonLd);
     }
-    jsonLd.textContent = JSON.stringify(getStructuredData(page, legal?.htmlLang || "en-US"));
-  }, [location, legalLanguage]);
+    jsonLd.textContent = JSON.stringify(getStructuredData(page, htmlLang));
+  }, [location, title, description, htmlLang]);
 
   return null;
 }
