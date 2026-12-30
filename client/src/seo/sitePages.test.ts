@@ -93,6 +93,21 @@ describe("sitePages", () => {
     expect(alias.index).toBe(true);
   });
 
+  it("keeps founder names and profile links together in both About locales", () => {
+    const about = getSitePage("/about/");
+    expect(getStructuredData(about, "zh-CN")).toMatchObject({
+      "@type": "AboutPage",
+      inLanguage: "zh-CN",
+      mainEntity: {
+        legalName: "MEMOVA LLC",
+        founder: [
+          { name: "孙明雨", jobTitle: "联合创始人兼首席执行官", sameAs: ["https://www.linkedin.com/in/mingyusun1"] },
+          { name: "杜天蔚", jobTitle: "联合创始人兼首席科学官", sameAs: ["https://www.linkedin.com/in/tianweidu", "https://www.drdutianwei.com/"] },
+        ],
+      },
+    });
+  });
+
   it("publishes the Product Journal as a crawlable standalone experience", () => {
     expect(getSitePage("/product-journal")).toMatchObject({
       path: "/product-journal",

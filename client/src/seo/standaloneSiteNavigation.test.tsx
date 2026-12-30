@@ -26,9 +26,10 @@ describe("standalone site navigation", () => {
     const document = renderHeader(props);
     const desktop = document.querySelector(".mw-desktop-nav")!;
     const mobile = document.querySelector(".mw-mobile-nav")!;
-    const expected = [...chapters, journal, mcp];
+    const about = "language" in props && props.language === "zh" ? "/about/?lang=zh" : "/about/";
+    const expected = [...chapters, journal, about, mcp];
     expect(hrefs(desktop)).toEqual(expected);
-    expect(hrefs(mobile).slice(0, 5)).toEqual(expected);
+    expect(hrefs(mobile).slice(0, expected.length)).toEqual(expected);
     expect(document.querySelector(".mw-brand")?.getAttribute("href")).toBe(brand);
     expect(document.querySelector(".mw-signin")).toBeNull();
     expect(document.querySelector('header a[href^="/login"], header a[href^="/mcp/login"]')).toBeNull();
@@ -43,7 +44,7 @@ describe("standalone site navigation", () => {
     const internalLinks = Array.from(document.querySelectorAll("a")).filter(link =>
       new URL(link.getAttribute("href")!, previewUrl).origin === new URL(previewUrl).origin
     );
-    expect(internalLinks).toHaveLength(11);
+    expect(internalLinks).toHaveLength(2 * expected.length + 1);
     for (const link of internalLinks) {
       const href = link.getAttribute("href")!;
       expect(href.startsWith("/") || href.startsWith("#")).toBe(true);
@@ -54,11 +55,23 @@ describe("standalone site navigation", () => {
     }
   });
 
+  it.each([
+    ["en", "/about/", "About Us"],
+    ["zh", "/about/?lang=zh", "关于我们"],
+  ] as const)("marks About Us as the active page in both %s menus", (language, href, label) => {
+    const document = renderHeader({ language, current: "about" });
+    for (const menu of [".mw-desktop-nav", ".mw-mobile-nav"]) {
+      const link = document.querySelector(`${menu} a[aria-current="page"]`);
+      expect(link?.getAttribute("href")).toBe(href);
+      expect(link?.textContent).toBe(label);
+    }
+  });
+
   it("shows the watch chapters and localized labels without the legacy marketing menu", () => {
     const english = renderHeader();
     const chinese = renderHeader({ language: "zh" });
-    expect(english.querySelector(".mw-desktop-nav")?.textContent).toBe("Experience MemovaPrivacy & offlineMemova ProBlogMCP");
-    expect(chinese.querySelector(".mw-desktop-nav")?.textContent).toBe("体验 Memova隐私与离线Memova Pro博客MCP");
+    expect(english.querySelector(".mw-desktop-nav")?.textContent).toBe("Experience MemovaPrivacy & offlineMemova ProBlogAbout UsMCP");
+    expect(chinese.querySelector(".mw-desktop-nav")?.textContent).toBe("体验 Memova隐私与离线Memova Pro博客关于我们MCP");
     for (const document of [english, chinese]) {
       expect(document.querySelector("[aria-current]")).toBeNull();
       expect(document.querySelector("header")?.textContent).not.toMatch(/How It Works|Agent Memory|Use Cases|Work Style|Product demo|Pricing/);

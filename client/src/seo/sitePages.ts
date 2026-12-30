@@ -1,3 +1,4 @@
+import { aboutCopy, founders } from "../content/about";
 import { journalEntries } from "../content/journalEntries";
 import { BRAND_DESCRIPTION, HOMEPAGE_METADATA, SITE_URL, getBrandEntities } from "./brandIdentity";
 export { SITE_URL, SOCIAL_IMAGE } from "./brandIdentity";
@@ -45,6 +46,21 @@ const publicPages: SitePage[] = [
       title: "The Apple Watch voice recorder that remembers your day",
       intro:
         "Tap to record on Apple Watch. Keep going with the screen off. Transcribe and search offline on iPhone. Find the original words.",
+    },
+  },
+  {
+    path: "/about",
+    title: aboutCopy.en.title,
+    description: aboutCopy.en.description,
+    index: true,
+    changeFrequency: "monthly",
+    priority: 0.7,
+    summary: aboutCopy.en.intro,
+    schemaType: "AboutPage",
+    hero: {
+      eyebrow: "MEMOVA LLC",
+      title: aboutCopy.en.title,
+      intro: aboutCopy.en.intro,
     },
   },
   {
@@ -268,6 +284,22 @@ export function getStructuredData(page: SitePage, language = "en-US") {
     publisher: { "@id": organization["@id"] },
     ...(page.path === "/privacy" ? { about: { "@id": app["@id"] } } : {}),
   };
+
+  if (page.schemaType === "AboutPage") {
+    const locale = language.startsWith("zh") ? "zh" : "en";
+    return {
+      ...base,
+      mainEntity: {
+        ...organization,
+        founder: founders.map(person => ({
+          "@type": "Person",
+          name: person[locale].name,
+          jobTitle: person[locale].role,
+          sameAs: person.website ? [person.linkedin, person.website] : [person.linkedin],
+        })),
+      },
+    };
+  }
 
   if (page.schemaType === "Article") {
     const entry = journalEntries.find(entry => page.path === `/journal/${entry.slug}`);

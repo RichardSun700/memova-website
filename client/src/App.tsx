@@ -2,6 +2,7 @@ import { Toaster } from "@/components/ui/sonner";
 import AnalyticsTracker from "@/analytics/AnalyticsTracker";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/contexts/AuthContext";
+import About from "@/pages/About";
 import ConnectedClients from "@/pages/ConnectedClients";
 import { PrivacyPolicyPage, TermsOfServicePage } from "@/pages/LegalPage";
 import Login from "@/pages/Login";
@@ -70,6 +71,7 @@ function Router() {
       <Route path={"/journal/:slug"}>
         {params => <JournalArticle slug={params.slug} />}
       </Route>
+      <Route path={"/about"} component={About} />
       <Route path={"/journal"} component={Journal} />
       <Route path={"/product-journal"} component={ProductJournalRoute} />
       <Route path={"/use-cases/:slug"}>
